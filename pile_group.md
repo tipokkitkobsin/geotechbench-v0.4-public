@@ -5,8 +5,8 @@
 ---
 ### PG-706-11dfc56a9a71
 
-- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`
+- Source: dual_implementation
 
 **Problem**
 
@@ -16,6 +16,8 @@ The stated single-pile capacity is Q_u = 750 kN. The piles are embedded 12 m bel
 
 Quantify q_all_kn, the allowable group capacity in kN, plus a verdict on adequacy under the applied load. Neglect negative skin friction and cap bearing.
 
+Group capacity: apply the Converse–Labarre efficiency η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns, to the sum of the single-pile capacities; compare it with block failure, L_g·B_g·9·s_u,tip + 2(L_g + B_g)·L·s_u,side, and take the smaller.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -24,11 +26,10 @@ Quantify q_all_kn, the allowable group capacity in kN, plus a verdict on adequac
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PG-706-1cbf16bed847
 
-- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`
+- Source: dual_implementation
 
 **Problem**
 
@@ -38,6 +39,8 @@ A single pile's ultimate capacity Q_u is 650 kN. The piles are embedded 10.5 m b
 
 Evaluate the group verdict — adequate or not — plus q_all_kn, the allowable capacity (kN). Neglect negative skin friction and cap bearing.
 
+Group capacity: apply the Converse–Labarre efficiency η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns, to the sum of the single-pile capacities; compare it with block failure, L_g·B_g·9·s_u,tip + 2(L_g + B_g)·L·s_u,side, and take the smaller.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -46,17 +49,18 @@ Evaluate the group verdict — adequate or not — plus q_all_kn, the allowable 
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PG-706-4ddc28798542
 
-- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`
+- Source: dual_implementation
 
 **Problem**
 
 Report the allowable group capacity q_all_kn in kN, and the verdict — whether the group is adequate for the applied load for the group below.
 
 The foundation uses 3 rows and 3 columns of 0.4 m diameter piles, spaced 1.3 m apart. Away from the group, a lone pile's ultimate capacity comes to 800 kN. The piles are embedded 12.5 m below the cap. Design undrained strengths: 40 kPa along the perimeter, 90 kPa below the toe. The required factor of safety is 3. The cap must carry 1523.12 kN. With LL 40 and PI 18, the deposit holds 26 percent moisture. Neglect negative skin friction and cap bearing.
+
+Group capacity: apply the Converse–Labarre efficiency η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns, to the sum of the single-pile capacities; compare it with block failure, L_g·B_g·9·s_u,tip + 2(L_g + B_g)·L·s_u,side, and take the smaller.
 
 **Answer**
 
@@ -66,11 +70,10 @@ The foundation uses 3 rows and 3 columns of 0.4 m diameter piles, spaced 1.3 m a
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### PG-706-5ccf3ee99e19
 
-- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`
+- Source: dual_implementation
 
 **Problem**
 
@@ -80,6 +83,8 @@ A single pile's ultimate capacity Q_u is 900 kN. The piles are embedded 12.5 m b
 
 Evaluate the allowable group capacity q_all_kn (kN) with the verdict: adequate or not for the applied load. Neglect negative skin friction and cap bearing.
 
+Group capacity: apply the Converse–Labarre efficiency η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns, to the sum of the single-pile capacities; compare it with block failure, L_g·B_g·9·s_u,tip + 2(L_g + B_g)·L·s_u,side, and take the smaller.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -88,11 +93,10 @@ Evaluate the allowable group capacity q_all_kn (kN) with the verdict: adequate o
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### PG-706-c64fcbee26b2
 
-- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`
+- Source: dual_implementation
 
 **Problem**
 
@@ -102,6 +106,8 @@ Q_u for one pile, isolated from the group, is 1550 kN. The piles are embedded 16
 
 Quantify the allowable capacity q_all_kn in kN and the verdict for the group under its applied load. Neglect negative skin friction and cap bearing.
 
+Group capacity: apply the Converse–Labarre efficiency η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns, to the sum of the single-pile capacities; compare it with block failure, L_g·B_g·9·s_u,tip + 2(L_g + B_g)·L·s_u,side, and take the smaller.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -110,17 +116,18 @@ Quantify the allowable capacity q_all_kn in kN and the verdict for the group und
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PG-706-c6b5dcf36120
 
-- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`
+- Source: dual_implementation
 
 **Problem**
 
 Each pile, tested alone, carries an ultimate axial capacity Q_u of 850 kN. The piles are embedded 18 m below the cap. For the shaft the undrained strength is 95 kPa along the perimeter; at the base it rises to 100 kPa below the toe. Group capacity is assessed at FS = 2. The cap must carry 6303.75 kN. Moisture content runs 38 percent against a liquid limit of 58 and PI of 30. 1.7 m spacing governs a 4x4 group of 0.35 m diameter driven piles.
 
 Find the allowable group capacity q_all_kn (kN) with the verdict: adequate or not for the applied load. Neglect negative skin friction and cap bearing.
+
+Group capacity: apply the Converse–Labarre efficiency η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns, to the sum of the single-pile capacities; compare it with block failure, L_g·B_g·9·s_u,tip + 2(L_g + B_g)·L·s_u,side, and take the smaller.
 
 **Answer**
 
@@ -130,17 +137,18 @@ Find the allowable group capacity q_all_kn (kN) with the verdict: adequate or no
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PG-706-c6b6efca2288
 
-- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`
+- Source: dual_implementation
 
 **Problem**
 
 Q_u for one pile, isolated from the group, is 1050 kN. The piles are embedded 14.5 m below the cap. Design undrained strengths: 35 kPa along the perimeter, 105 kPa below the toe. Group capacity is assessed at FS = 2.5. The cap must carry 3499.51 kN. Atterberg tests give a liquid limit of 37 and a plasticity index of 16; water content is 24 percent. Grid spacing of 1.7 m center to center sets out 4 rows and 3 columns of 0.35 m piles.
 
 Find the allowable capacity q_all_kn in kN and the verdict for the group under its applied load. Neglect negative skin friction and cap bearing.
+
+Group capacity: apply the Converse–Labarre efficiency η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns, to the sum of the single-pile capacities; compare it with block failure, L_g·B_g·9·s_u,tip + 2(L_g + B_g)·L·s_u,side, and take the smaller.
 
 **Answer**
 
@@ -150,17 +158,18 @@ Find the allowable capacity q_all_kn in kN and the verdict for the group under i
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### PG-706-d56bd38d9847
 
-- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`
+- Source: dual_implementation
 
 **Problem**
 
 Q_u for one pile, isolated from the group, is 750 kN. The piles are embedded 14.5 m below the cap. Undrained strength runs 25 kPa along the perimeter, then 90 kPa below the toe. Group capacity is assessed at FS = 2.5. The cap must carry 2418.2 kN. With LL 34 and PI 14, the deposit holds 22 percent moisture. Piles of 0.45 m diameter are driven in a 3-by-4 pattern, 1.9 m apart center to center.
 
 Find the group verdict — adequate or not — plus q_all_kn, the allowable capacity (kN). Neglect negative skin friction and cap bearing.
+
+Group capacity: apply the Converse–Labarre efficiency η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns, to the sum of the single-pile capacities; compare it with block failure, L_g·B_g·9·s_u,tip + 2(L_g + B_g)·L·s_u,side, and take the smaller.
 
 **Answer**
 
@@ -170,17 +179,18 @@ Find the group verdict — adequate or not — plus q_all_kn, the allowable capa
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### PG-706-ec094c91567d
 
-- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-706`; family: `pilegroup_v03.capacity_verdict`
+- Source: dual_implementation
 
 **Problem**
 
 Report the group verdict — adequate or not — plus q_all_kn, the allowable capacity (kN) for the group below.
 
 Driven piles, 0.5 m in diameter and 2 m on centers, fill out a 4-row by 5-column pattern under the cap. 700 kN is the ultimate capacity a pile develops on its own. The piles are embedded 12 m below the cap. su = 60 kPa along the perimeter, su = 55 kPa below the toe — the two design strengths for the block check. A safety factor of 3 converts ultimate to allowable. The cap must carry 4069.35 kN. su = 60 kPa accompanies LL 55 and PI 28. Neglect negative skin friction and cap bearing.
+
+Group capacity: apply the Converse–Labarre efficiency η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns, to the sum of the single-pile capacities; compare it with block failure, L_g·B_g·9·s_u,tip + 2(L_g + B_g)·L·s_u,side, and take the smaller.
 
 **Answer**
 
@@ -190,11 +200,10 @@ Driven piles, 0.5 m in diameter and 2 m on centers, fill out a 4-row by 5-column
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PG-707-1272850fa321
 
-- Template: `PG-707`; family: `pilegroup_v03.required_spacing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-707`; family: `pilegroup_v03.required_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -204,6 +213,8 @@ Spacing is to be set so η comes to exactly 0.72.
 
 Evaluate in m, the required spacing s_req_m. Neglect negative skin friction and cap bearing.
 
+Group efficiency: Converse–Labarre, η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -211,17 +222,18 @@ Evaluate in m, the required spacing s_req_m. Neglect negative skin friction and 
 | `s_req_m` | 1.09089 | m | ±2 % |
 
 ---
-
 ### PG-707-269f428ca473
 
-- Template: `PG-707`; family: `pilegroup_v03.required_spacing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-707`; family: `pilegroup_v03.required_spacing`
+- Source: dual_implementation
 
 **Problem**
 
 Spacing is to be set so η comes to exactly 0.8. 4 by 3 piles, 0.45 m across, need a center-to-center spacing that hits a stated efficiency.
 
 Find in m, the required spacing s_req_m. Neglect negative skin friction and cap bearing.
+
+Group efficiency: Converse–Labarre, η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns.
 
 **Answer**
 
@@ -230,11 +242,10 @@ Find in m, the required spacing s_req_m. Neglect negative skin friction and cap 
 | `s_req_m` | 1.99585 | m | ±2 % |
 
 ---
-
 ### PG-707-28bf16afe1ad
 
-- Template: `PG-707`; family: `pilegroup_v03.required_spacing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-707`; family: `pilegroup_v03.required_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -244,6 +255,8 @@ The target Converse-Labarre efficiency is 0.79.
 
 Evaluate the necessary pile spacing s_req_m in m. Neglect negative skin friction and cap bearing.
 
+Group efficiency: Converse–Labarre, η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -251,11 +264,10 @@ Evaluate the necessary pile spacing s_req_m in m. Neglect negative skin friction
 | `s_req_m` | 1.37681 | m | ±2 % |
 
 ---
-
 ### PG-707-2f3e1ac4b3cb
 
-- Template: `PG-707`; family: `pilegroup_v03.required_spacing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-707`; family: `pilegroup_v03.required_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -265,6 +277,8 @@ A group efficiency of 0.85 is required.
 
 Evaluate the required center-to-center spacing s_req_m, in m. Neglect negative skin friction and cap bearing.
 
+Group efficiency: Converse–Labarre, η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -272,17 +286,18 @@ Evaluate the required center-to-center spacing s_req_m, in m. Neglect negative s
 | `s_req_m` | 2.8832 | m | ±2 % |
 
 ---
-
 ### PG-707-4cef9870460c
 
-- Template: `PG-707`; family: `pilegroup_v03.required_spacing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-707`; family: `pilegroup_v03.required_spacing`
+- Source: dual_implementation
 
 **Problem**
 
 Report in m, the required spacing s_req_m for the group below.
 
 Spacing is the unknown for a 2x3 group of 0.5 m diameter piles. The target Converse-Labarre efficiency is 0.8. Neglect negative skin friction and cap bearing.
+
+Group efficiency: Converse–Labarre, η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns.
 
 **Answer**
 
@@ -291,17 +306,18 @@ Spacing is the unknown for a 2x3 group of 0.5 m diameter piles. The target Conve
 | `s_req_m` | 1.81171 | m | ±2 % |
 
 ---
-
 ### PG-707-8c994e0e27c6
 
-- Template: `PG-707`; family: `pilegroup_v03.required_spacing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-707`; family: `pilegroup_v03.required_spacing`
+- Source: dual_implementation
 
 **Problem**
 
 Spacing is to be set so η comes to exactly 0.76. A 3-by-2 group of 0.4 m diameter piles has its spacing left to be set by the target efficiency below.
 
 Find the necessary pile spacing s_req_m in m. Neglect negative skin friction and cap bearing.
+
+Group efficiency: Converse–Labarre, η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns.
 
 **Answer**
 
@@ -310,17 +326,18 @@ Find the necessary pile spacing s_req_m in m. Neglect negative skin friction and
 | `s_req_m` | 1.19448 | m | ±2 % |
 
 ---
-
 ### PG-707-c75f5d5d873a
 
-- Template: `PG-707`; family: `pilegroup_v03.required_spacing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-707`; family: `pilegroup_v03.required_spacing`
+- Source: dual_implementation
 
 **Problem**
 
 Report the required center-to-center spacing s_req_m, in m for the group below.
 
 The cap will carry 2 rows and 3 columns of 0.4 m diameter piles; the spacing is still open. The required efficiency, η, is 0.83. Neglect negative skin friction and cap bearing.
+
+Group efficiency: Converse–Labarre, η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns.
 
 **Answer**
 
@@ -329,11 +346,10 @@ The cap will carry 2 rows and 3 columns of 0.4 m diameter piles; the spacing is 
 | `s_req_m` | 1.71696 | m | ±2 % |
 
 ---
-
 ### PG-707-d8d20daca78a
 
-- Template: `PG-707`; family: `pilegroup_v03.required_spacing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-707`; family: `pilegroup_v03.required_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -341,6 +357,8 @@ The target Converse-Labarre efficiency is 0.79. The cap will carry 3 rows and 2 
 
 Find in m, the required spacing s_req_m. Neglect negative skin friction and cap bearing.
 
+Group efficiency: Converse–Labarre, η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -348,11 +366,10 @@ Find in m, the required spacing s_req_m. Neglect negative skin friction and cap 
 | `s_req_m` | 1.54891 | m | ±2 % |
 
 ---
-
 ### PG-707-fa6bb5609de8
 
-- Template: `PG-707`; family: `pilegroup_v03.required_spacing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-707`; family: `pilegroup_v03.required_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -360,6 +377,8 @@ Report the required center-to-center spacing s_req_m, in m for the group below.
 
 A group of 4 rows by 4 columns of piles, each 0.45 m in diameter, is to be spaced for a target efficiency. Spacing is to be set so η comes to exactly 0.73. Neglect negative skin friction and cap bearing.
 
+Group efficiency: Converse–Labarre, η = 1 − θ[(n − 1)m + (m − 1)n]/(90mn), with θ = arctan(d/s) in degrees, m rows and n columns.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -367,203 +386,211 @@ A group of 4 rows by 4 columns of piles, each 0.45 m in diameter, is to be space
 | `s_req_m` | 1.54891 | m | ±2 % |
 
 ---
-
 ### PG-708-0d951d7211a4
 
-- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`
+- Source: dual_implementation
 
 **Problem**
 
-The sand is silty sand, corrected blow count N' = 28. The allowable settlement is 2.38 in. Dimensions: 11 ft width, 29 ft embedment; loading: 5 ksf net pressure.
+The sand is silty sand, corrected blow count N' = 28. The allowable settlement is 0.6 in. Dimensions: 11 ft width, 29 ft embedment; loading: 5 ksf net pressure.
 
 Find s_in, the settlement in inches, and the pass-or-fail verdict for the allowable. Neglect negative skin friction and cap bearing.
+
+Take the group settlement from Meyerhof's (1976) relation for sand: s = c·p_f·√B·I/N′, with s in inches, p_f the net pressure in ksf, B the group width in ft, c = 1 for clean sand and 2 for silty sand, and I = 1 − D/(8B), not less than 0.5, where D is the full embedment depth.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `s_in` | 3.17664 | in | ±2 % |
+| `s_in` | 0.794159 | in | ±2 % |
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PG-708-37d7bbe9578d
 
-- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`
+- Source: dual_implementation
 
 **Problem**
 
 The group's footprint measures 19.5 ft across and its piles reach 20 ft below grade, loaded to 5.25 ksf net.
 
-The clean sand bearing the group shows N' = 18. The allowable settlement is 3.82 in.
+The clean sand bearing the group shows N' = 18. The allowable settlement is 0.95 in.
 
 Quantify the group settlement s_in (in), and the verdict — whether it stays within the allowable. Neglect negative skin friction and cap bearing.
+
+Take the group settlement from Meyerhof's (1976) relation for sand: s = c·p_f·√B·I/N′, with s in inches, p_f the net pressure in ksf, B the group width in ft, c = 1 for clean sand and 2 for silty sand, and I = 1 − D/(8B), not less than 0.5, where D is the full embedment depth.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `s_in` | 4.49137 | in | ±2 % |
+| `s_in` | 1.12284 | in | ±2 % |
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PG-708-4849dcbd4583
 
-- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`
+- Source: dual_implementation
 
 **Problem**
 
 Report the settlement verdict — adequate or not — plus s_in, in inches for the group below.
 
-The group's footprint measures 12 ft across and its piles reach 21 ft below grade, loaded to 4.25 ksf net. Average corrected SPT N' is 15 in the silty sand below the group. The tolerable settlement is 7.05 in. Neglect negative skin friction and cap bearing.
+The group's footprint measures 12 ft across and its piles reach 21 ft below grade, loaded to 4.25 ksf net. Average corrected SPT N' is 15 in the silty sand below the group. The tolerable settlement is 1.76 in. Neglect negative skin friction and cap bearing.
+
+Take the group settlement from Meyerhof's (1976) relation for sand: s = c·p_f·√B·I/N′, with s in inches, p_f the net pressure in ksf, B the group width in ft, c = 1 for clean sand and 2 for silty sand, and I = 1 − D/(8B), not less than 0.5, where D is the full embedment depth.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `s_in` | 6.13435 | in | ±2 % |
+| `s_in` | 1.53359 | in | ±2 % |
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### PG-708-5c819ef13cc1
 
-- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`
+- Source: dual_implementation
 
 **Problem**
 
 Report s_in, the settlement in inches, and the pass-or-fail verdict for the allowable for the group below.
 
-Dimensions: 16 ft width, 38 ft embedment; loading: 3.25 ksf net pressure. The sand is silty sand, corrected blow count N' = 30. 2.07 in is the allowable settlement. Neglect negative skin friction and cap bearing.
+Dimensions: 16 ft width, 38 ft embedment; loading: 3.25 ksf net pressure. The sand is silty sand, corrected blow count N' = 30. 0.52 in is the allowable settlement. Neglect negative skin friction and cap bearing.
+
+Take the group settlement from Meyerhof's (1976) relation for sand: s = c·p_f·√B·I/N′, with s in inches, p_f the net pressure in ksf, B the group width in ft, c = 1 for clean sand and 2 for silty sand, and I = 1 − D/(8B), not less than 0.5, where D is the full embedment depth.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `s_in` | 2.4375 | in | ±2 % |
+| `s_in` | 0.609375 | in | ±2 % |
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PG-708-5e032d459e54
 
-- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`
+- Source: dual_implementation
 
 **Problem**
 
 The group's footprint measures 16 ft across and its piles reach 28 ft below grade, loaded to 5 ksf net.
 
-The clean sand bearing the group shows N' = 19. A settlement limit of 3.78 in applies.
+The clean sand bearing the group shows N' = 19. A settlement limit of 0.95 in applies.
 
 Quantify a settlement s_in (in units of inches) and the verdict it produces. Neglect negative skin friction and cap bearing.
+
+Take the group settlement from Meyerhof's (1976) relation for sand: s = c·p_f·√B·I/N′, with s in inches, p_f the net pressure in ksf, B the group width in ft, c = 1 for clean sand and 2 for silty sand, and I = 1 − D/(8B), not less than 0.5, where D is the full embedment depth.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `s_in` | 3.28947 | in | ±2 % |
+| `s_in` | 0.822368 | in | ±2 % |
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### PG-708-9399271502df
 
-- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`
+- Source: dual_implementation
 
 **Problem**
 
 Report a settlement s_in (in units of inches) and the verdict it produces for the group below.
 
-Dimensions: 12.5 ft width, 47 ft embedment; loading: 3.75 ksf net pressure. Below the toes the deposit is clean sand, with N' averaging 15. The allowable settlement is 2.34 in. Neglect negative skin friction and cap bearing.
+Dimensions: 12.5 ft width, 47 ft embedment; loading: 3.75 ksf net pressure. Below the toes the deposit is clean sand, with N' averaging 15. The allowable settlement is 0.59 in. Neglect negative skin friction and cap bearing.
+
+Take the group settlement from Meyerhof's (1976) relation for sand: s = c·p_f·√B·I/N′, with s in inches, p_f the net pressure in ksf, B the group width in ft, c = 1 for clean sand and 2 for silty sand, and I = 1 − D/(8B), not less than 0.5, where D is the full embedment depth.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `s_in` | 1.87383 | in | ±2 % |
+| `s_in` | 0.468458 | in | ±2 % |
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### PG-708-97d7283c5e48
 
-- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`
+- Source: dual_implementation
 
 **Problem**
 
-Below the toes the deposit is clean sand, with N' averaging 26. The allowable settlement is 2.03 in. The pile group's plan width is 13.5 ft, embedded 21 ft, under a net design pressure of 5.25 ksf.
+Below the toes the deposit is clean sand, with N' averaging 26. The allowable settlement is 0.51 in. The pile group's plan width is 13.5 ft, embedded 21 ft, under a net design pressure of 5.25 ksf.
 
 Find the settlement verdict — adequate or not — plus s_in, in inches. Neglect negative skin friction and cap bearing.
+
+Take the group settlement from Meyerhof's (1976) relation for sand: s = c·p_f·√B·I/N′, with s in inches, p_f the net pressure in ksf, B the group width in ft, c = 1 for clean sand and 2 for silty sand, and I = 1 − D/(8B), not less than 0.5, where D is the full embedment depth.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `s_in` | 2.39061 | in | ±2 % |
+| `s_in` | 0.597652 | in | ±2 % |
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PG-708-9eed2c3d73b8
 
-- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`
+- Source: dual_implementation
 
 **Problem**
 
-Below the toes the deposit is clean sand, with N' averaging 18. Settlement must not exceed 2.48 in. Net pressure on the group is 2.5 ksf; width is 20 ft and embedment is 21 ft.
+Below the toes the deposit is clean sand, with N' averaging 18. Settlement must not exceed 0.62 in. Net pressure on the group is 2.5 ksf; width is 20 ft and embedment is 21 ft.
 
 Find the settlement verdict — adequate or not — plus s_in, in inches. Neglect negative skin friction and cap bearing.
+
+Take the group settlement from Meyerhof's (1976) relation for sand: s = c·p_f·√B·I/N′, with s in inches, p_f the net pressure in ksf, B the group width in ft, c = 1 for clean sand and 2 for silty sand, and I = 1 − D/(8B), not less than 0.5, where D is the full embedment depth.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `s_in` | 2.15843 | in | ±2 % |
+| `s_in` | 0.539607 | in | ±2 % |
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### PG-708-dc4898502f19
 
-- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `dual_implementation`
+- Template: `PG-708`; family: `pilegroup_v03.meyerhof_verdict`
+- Source: dual_implementation
 
 **Problem**
 
 Group width B = 9 ft, embedment D = 40 ft, net pressure p_f = 6 ksf.
 
-N' averages 38 in the clean sand bearing stratum. A settlement limit of 1.33 in applies.
+N' averages 38 in the clean sand bearing stratum. A settlement limit of 0.33 in applies.
 
 Evaluate in inches, the settlement s_in, and whether it passes the allowable — the verdict. Neglect negative skin friction and cap bearing.
+
+Take the group settlement from Meyerhof's (1976) relation for sand: s = c·p_f·√B·I/N′, with s in inches, p_f the net pressure in ksf, B the group width in ft, c = 1 for clean sand and 2 for silty sand, and I = 1 − D/(8B), not less than 0.5, where D is the full embedment depth.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `s_in` | 0.947368 | in | ±2 % |
+| `s_in` | 0.236842 | in | ±2 % |
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### T4P-PG-01-02418a05284c
 
-- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`
+- Source: dual_implementation
 
 **Problem**
 
 Under the cap stand 3 rows of 3 piles, 18 m in length and 0.3 m wide. The designer weighs a centre-to-centre spacing of 0.75 m (2.5 d) against 1.05 m (3.5 d), the same both ways. The deposit is soft normally consolidated clay (γ_sat = 17.6 kN/m³) with s_u equal to 0.25 times the vertical effective stress. Pore water is hydrostatic from the surface downward; γ_w = 9.81 kN/m³. The cap underside and the pile heads are at ground level. The cap is 0.9 m thick, cast in concrete of unit weight 25 kN/m³. Report a gross capacity, with no deduction for the weight of the cap.
 
-Block analysis rules for this office. Plan: block plan B_g = L_g measured across the outer faces of the piles. Sides: unit side resistance equal to the average s_u over the pile length. Base: Skempton's q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, where L is the pile length, and the base s_u at a depth B_g/3 below the pile toes. Water: γ_w = 9.81 kN/m³. Report Q_block_s2 (tighter grid) and Q_block_s3 (looser grid): the limit load of the pile block, kN. Neglect negative skin friction and cap bearing.
+Block analysis rules for this office. Plan: block plan B_g = L_g measured across the outer faces of the piles. Sides: unit side resistance equal to the average s_u over the pile length. Base: q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, where L is the pile length, and the base s_u at a depth B_g/3 below the pile toes. Water: γ_w = 9.81 kN/m³. Report Q_block_s2 (tighter grid) and Q_block_s3 (looser grid): the limit load of the pile block, kN. Neglect negative skin friction and cap bearing.
 
 **Answer**
 
@@ -573,18 +600,17 @@ Block analysis rules for this office. Plan: block plan B_g = L_g measured across
 | `Q_block_s3` | 5084.94 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-01-0df48f3e61a2
 
-- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`
+- Source: dual_implementation
 
 **Problem**
 
 Drawings show the cap 0.9 m thick in concrete weighing 25 kN/m³. Quote it as a gross capacity, with no deduction for the weight of the cap. Square pattern, 3 x 3 piles; every pile is 17 m long with diameter 0.45 m. Option one puts neighbouring piles 1.125 m apart (2.5 diameters); option two opens that to 1.8 m (4 diameters), in each case on a square grid.
 The deposit is medium stiff normally consolidated clay (γ_sat = 19.2 kN/m³) with s_u equal to 0.25 times the vertical effective stress. The site is flat and the groundwater level coincides with it (γ_w = 9.81 kN/m³). The heads finish at ground level, so the full length is embedded.
 
-Neglect negative skin friction and cap bearing. Treat the group as a block: block plan B_g = L_g measured across the outer faces of the piles, unit side resistance equal to the average s_u over the pile length, and Skempton's q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, with the base s_u at a depth B_g/3 below the pile toes and L the pile length; γ_w = 9.81 kN/m³. Compute the two block capacities, in kN, labelled Q_block_s2 (smaller spacing) and Q_block_s3 (larger spacing).
+Neglect negative skin friction and cap bearing. Treat the group as a block: block plan B_g = L_g measured across the outer faces of the piles, unit side resistance equal to the average s_u over the pile length, and q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, with the base s_u at a depth B_g/3 below the pile toes and L the pile length; γ_w = 9.81 kN/m³. Compute the two block capacities, in kN, labelled Q_block_s2 (smaller spacing) and Q_block_s3 (larger spacing).
 
 **Answer**
 
@@ -594,17 +620,16 @@ Neglect negative skin friction and cap bearing. Treat the group as a block: bloc
 | `Q_block_s3` | 11217.6 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-01-1f65d33b567c
 
-- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`
+- Source: dual_implementation
 
 **Problem**
 
 Piles 0.5 m in diameter and 8 m long are set out 3 to a side in a square. Check the group twice: once with the piles 1.25 m apart (2.5 diameters), once 2 m apart (4 diameters). Floating piles: the soft clay (normally consolidated, 16.2 kN/m³ saturated) continues far below them, its s_u being 0.28 of the effective overburden. Water rises to the ground surface in every borehole; γ_w = 9.81 kN/m³. No part of any pile stands above the ground. The reinforced concrete cap (24 kN/m³) will be 0.9 m deep. What is wanted is the gross capacity, with no deduction for the weight of the cap.
 
-Treat the group as a block: block plan B_g = L_g measured across the outer faces of the piles, unit side resistance equal to the average s_u over the pile length, and Skempton's q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, with the base s_u at a depth B_g/3 below the pile toes and L the pile length; γ_w = 9.81 kN/m³. Report Q_block_s2 and Q_block_s3, the block limit capacity in kN at the closer and at the wider spacing. Neglect negative skin friction and cap bearing.
+Treat the group as a block: block plan B_g = L_g measured across the outer faces of the piles, unit side resistance equal to the average s_u over the pile length, and q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, with the base s_u at a depth B_g/3 below the pile toes and L the pile length; γ_w = 9.81 kN/m³. Report Q_block_s2 and Q_block_s3, the block limit capacity in kN at the closer and at the wider spacing. Neglect negative skin friction and cap bearing.
 
 **Answer**
 
@@ -614,17 +639,16 @@ Treat the group as a block: block plan B_g = L_g measured across the outer faces
 | `Q_block_s3` | 3401.72 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-01-5720cfc11a09
 
-- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`
+- Source: dual_implementation
 
 **Problem**
 
 Ground conditions: a thick soft clay with γ_sat 17 kN/m³, never preloaded, whose strength grows with depth as 0.25 σ'_v. Water rises to the ground surface in every borehole; γ_w = 9.81 kN/m³. The cap underside and the pile heads are at ground level.
 
-Pile length 11 m, pile diameter 0.55 m, layout 4 x 4 in plan. Spacing, both directions: either 2.5 d = 1.375 m or 4 d = 2.2 m. Drawings show the cap 1.4 m thick in concrete weighing 25 kN/m³. What is wanted is the gross capacity, with no deduction for the weight of the cap. Block analysis rules for this office. Plan: block plan B_g = L_g measured across the outer faces of the piles. Sides: unit side resistance equal to the average s_u over the pile length. Base: Skempton's q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, where L is the pile length, and the base s_u at a depth B_g/3 below the pile toes. Water: γ_w = 9.81 kN/m³.
+Pile length 11 m, pile diameter 0.55 m, layout 4 x 4 in plan. Spacing, both directions: either 2.5 d = 1.375 m or 4 d = 2.2 m. Drawings show the cap 1.4 m thick in concrete weighing 25 kN/m³. What is wanted is the gross capacity, with no deduction for the weight of the cap. Block analysis rules for this office. Plan: block plan B_g = L_g measured across the outer faces of the piles. Sides: unit side resistance equal to the average s_u over the pile length. Base: q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, where L is the pile length, and the base s_u at a depth B_g/3 below the pile toes. Water: γ_w = 9.81 kN/m³.
 
 Determine Q_block_s2 and Q_block_s3, the block limit capacity in kN at the closer and at the wider spacing. Neglect negative skin friction and cap bearing.
 
@@ -636,17 +660,16 @@ Determine Q_block_s2 and Q_block_s3, the block limit capacity in kN at the close
 | `Q_block_s3` | 11435.2 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-01-909a8e0ac944
 
-- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`
+- Source: dual_implementation
 
 **Problem**
 
 Piles 0.4 m in diameter and 11 m long are set out 4 to a side in a square. Two layouts are compared, the piles at 3 diameters (1.2 m) or at 4 diameters (1.6 m) centre to centre in both directions. Soil: medium stiff clay, normally consolidated, γ_sat 19.6 kN/m³, strength ratio s_u/σ'_v = 0.32; the piles do not reach a firmer layer. Water rises to the ground surface in every borehole; γ_w = 9.81 kN/m³. The piles start at the ground surface. Drawings show the cap 1 m thick in concrete weighing 23.5 kN/m³. Give the gross capacity, with no deduction for the weight of the cap.
 
-Skempton's q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit gives the base term (L is the pile length), read with the base s_u at a depth B_g/3 below the pile toes; the sides carry a unit side resistance equal to the average s_u over the pile length; the block plan B_g = L_g measured across the outer faces of the piles. γ_w = 9.81 kN/m³. Report how much the block can carry at its limit under each layout: Q_block_s2 when the piles are closer, Q_block_s3 when they are wider apart, both in kN. Neglect negative skin friction and cap bearing.
+q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit gives the base term (L is the pile length), read with the base s_u at a depth B_g/3 below the pile toes; the sides carry a unit side resistance equal to the average s_u over the pile length; the block plan B_g = L_g measured across the outer faces of the piles. γ_w = 9.81 kN/m³. Report how much the block can carry at its limit under each layout: Q_block_s2 when the piles are closer, Q_block_s3 when they are wider apart, both in kN. Neglect negative skin friction and cap bearing.
 
 **Answer**
 
@@ -656,17 +679,16 @@ Skempton's q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit gi
 | `Q_block_s3` | 11555.1 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-01-be4b2ee3d60e
 
-- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`
+- Source: dual_implementation
 
 **Problem**
 
 No firm stratum lies within reach: the toes end in the same medium stiff clay, normally consolidated, saturated unit weight 17.4 kN/m³, s_u/σ'_v of 0.26. The clay is saturated from the surface down, the phreatic level being at grade; use γ_w = 9.81 kN/m³. The cap underside and the pile heads are at ground level.
 
-The foundation uses 4 x 4 piles of diameter 0.55 m, each 18 m long. Spacing, both directions: either 3 d = 1.65 m or 4 d = 2.2 m. Cap thickness 1.3 m; concrete unit weight 24 kN/m³. The capacity asked for is the gross capacity, with no deduction for the weight of the cap. Block analysis rules for this office. Plan: block plan B_g = L_g measured across the outer faces of the piles. Sides: unit side resistance equal to the average s_u over the pile length. Base: Skempton's q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, where L is the pile length, and the base s_u at a depth B_g/3 below the pile toes. Water: γ_w = 9.81 kN/m³.
+The foundation uses 4 x 4 piles of diameter 0.55 m, each 18 m long. Spacing, both directions: either 3 d = 1.65 m or 4 d = 2.2 m. Cap thickness 1.3 m; concrete unit weight 24 kN/m³. The capacity asked for is the gross capacity, with no deduction for the weight of the cap. Block analysis rules for this office. Plan: block plan B_g = L_g measured across the outer faces of the piles. Sides: unit side resistance equal to the average s_u over the pile length. Base: q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, where L is the pile length, and the base s_u at a depth B_g/3 below the pile toes. Water: γ_w = 9.81 kN/m³.
 
 Determine Q_block_s2 (tighter grid) and Q_block_s3 (looser grid): the limit load of the pile block, kN. Neglect negative skin friction and cap bearing.
 
@@ -678,17 +700,16 @@ Determine Q_block_s2 (tighter grid) and Q_block_s3 (looser grid): the limit load
 | `Q_block_s3` | 24069.9 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-01-c0e1455c0143
 
-- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`
+- Source: dual_implementation
 
 **Problem**
 
 The piles float in medium stiff normally consolidated clay, γ_sat = 18.5 kN/m³, whose undrained strength is s_u = 0.26 σ'_v at every depth. The site is flat and the groundwater level coincides with it (γ_w = 9.81 kN/m³). The cap underside and the pile heads are at ground level.
 
-Square pattern, 4 x 4 piles; every pile is 12 m long with diameter 0.4 m. Option one puts neighbouring piles 1 m apart (2.5 diameters); option two opens that to 1.6 m (4 diameters), in each case on a square grid. Cap thickness 1.1 m; concrete unit weight 25 kN/m³. Report a gross capacity, with no deduction for the weight of the cap. For the block take the block plan B_g = L_g measured across the outer faces of the piles; take a unit side resistance equal to the average s_u over the pile length; for the base use Skempton's q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, L being the pile length, with the base s_u at a depth B_g/3 below the pile toes. Take γ_w = 9.81 kN/m³.
+Square pattern, 4 x 4 piles; every pile is 12 m long with diameter 0.4 m. Option one puts neighbouring piles 1 m apart (2.5 diameters); option two opens that to 1.6 m (4 diameters), in each case on a square grid. Cap thickness 1.1 m; concrete unit weight 25 kN/m³. Report a gross capacity, with no deduction for the weight of the cap. For the block take the block plan B_g = L_g measured across the outer faces of the piles; take a unit side resistance equal to the average s_u over the pile length; for the base use q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, L being the pile length, with the base s_u at a depth B_g/3 below the pile toes. Take γ_w = 9.81 kN/m³.
 
 Determine the block limit capacity (kN) at each spacing, Q_block_s2 for the closer and Q_block_s3 for the wider. Neglect negative skin friction and cap bearing.
 
@@ -700,11 +721,10 @@ Determine the block limit capacity (kN) at each spacing, Q_block_s2 for the clos
 | `Q_block_s3` | 9385.95 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-01-cc8912055974
 
-- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`
+- Source: dual_implementation
 
 **Problem**
 
@@ -712,7 +732,7 @@ Wanted: the limit resistance of the group acting as a block, Q_block_s2 and Q_bl
 
 The deposit is soft normally consolidated clay (γ_sat = 15.9 kN/m³) with s_u equal to 0.24 times the vertical effective stress. Pore water is hydrostatic from the surface downward; γ_w = 9.81 kN/m³. Treat the pile heads as level with the ground surface. 9 bored piles, arranged 3 by 3, measure 0.35 m across and reach 13 m down. Check the group twice: once with the piles 1.05 m apart (3 diameters), once 1.225 m apart (3.5 diameters). Drawings show the cap 0.9 m thick in concrete weighing 24 kN/m³. Quote it as a gross capacity, with no deduction for the weight of the cap.
 
-Assume the whole group fails as one block. Its block plan B_g = L_g measured across the outer faces of the piles; its unit side resistance equal to the average s_u over the pile length; Skempton's q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit (pile length L) governs the base, using the base s_u at a depth B_g/3 below the pile toes; γ_w = 9.81 kN/m³. Neglect negative skin friction and cap bearing.
+Assume the whole group fails as one block. Its block plan B_g = L_g measured across the outer faces of the piles; its unit side resistance equal to the average s_u over the pile length; q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit (pile length L) governs the base, using the base s_u at a depth B_g/3 below the pile toes; γ_w = 9.81 kN/m³. Neglect negative skin friction and cap bearing.
 
 **Answer**
 
@@ -722,18 +742,17 @@ Assume the whole group fails as one block. Its block plan B_g = L_g measured acr
 | `Q_block_s3` | 2711.87 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-01-d2cde12a15a1
 
-- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-01`; family: `v04_public.pile_group.block_two_spacings`
+- Source: dual_implementation
 
 **Problem**
 
 For the record, the cap depth is 1.3 m and the concrete 25 kN/m³. Quote it as a gross capacity, with no deduction for the weight of the cap. The foundation uses 4 x 4 piles of diameter 0.5 m, each 18 m long. Spacing, both directions: either 2.5 d = 1.25 m or 4 d = 2 m.
 Floating piles: the soft clay (normally consolidated, 16.3 kN/m³ saturated) continues far below them, its s_u being 0.25 of the effective overburden. Groundwater stands at ground level (γ_w = 9.81 kN/m³). The heads finish at ground level, so the full length is embedded.
 
-Neglect negative skin friction and cap bearing. Treat the group as a block: block plan B_g = L_g measured across the outer faces of the piles, unit side resistance equal to the average s_u over the pile length, and Skempton's q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, with the base s_u at a depth B_g/3 below the pile toes and L the pile length; γ_w = 9.81 kN/m³. Compute two capacities in kN: Q_block_s2 (closer spacing) and Q_block_s3 (wider spacing), each the limit capacity of the block.
+Neglect negative skin friction and cap bearing. Treat the group as a block: block plan B_g = L_g measured across the outer faces of the piles, unit side resistance equal to the average s_u over the pile length, and q_bL = 5 s_u (1 + 0.2 B_g/L_g)(1 + L/(12 B_g)) with no upper limit, with the base s_u at a depth B_g/3 below the pile toes and L the pile length; γ_w = 9.81 kN/m³. Compute two capacities in kN: Q_block_s2 (closer spacing) and Q_block_s3 (wider spacing), each the limit capacity of the block.
 
 **Answer**
 
@@ -743,11 +762,10 @@ Neglect negative skin friction and cap bearing. Treat the group as a block: bloc
 | `Q_block_s3` | 17042.7 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-02-17693b0d015c
 
-- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -766,13 +784,14 @@ Assume a rigid cap, pile load Q_i = V/n + M x_i/Σx_j², with x_i measured from 
 | `n_piles_required` | 25 | piles | ±1 % |
 
 ---
-
 ### T4P-PG-02-1d057deb8fc4
 
-- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`
+- Source: dual_implementation
 
 **Problem**
+
+
 
 Through its rigid cap the group must resist 3930 kN of vertical load while 4400 kN·m of moment acts about one axis. Drilled shafts 0.8 m wide reach 22 m deep. None may be pulled, and none may be pushed beyond 1150 kN; centres sit 2.8 m apart, 3.5 shaft diameters. Take a rigid cap, pile load Q_i = V/n + M x_i/Σx_j², x_i measured from the group centroid in the direction the moment acts. The trial layouts are square, 2 x 2, 3 x 3, 4 x 4 or 5 x 5, all at the stated spacing; a layout works when no pile exceeds the allowable load and none is in tension.
 
@@ -787,13 +806,14 @@ Determine the largest pile load (kN) for the 2 x 2 layout (Q_max_layout_a) and f
 | `n_piles_required` | 9 | piles | ±1 % |
 
 ---
-
 ### T4P-PG-02-644b9c70bc6f
 
-- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`
+- Source: dual_implementation
 
 **Problem**
+
+
 
 Through its rigid cap the group must resist 970 kN of vertical load while 1280 kN·m of moment acts about one axis. The bored piles are 1.1 m in diameter and 18 m long; each may carry at most 600 kN in compression and none may be in tension. Every layout spaces them at 3 diameters (3.3 m) both ways. The trial layouts are square, 2 x 2, 3 x 3, 4 x 4 or 5 x 5, all at the stated spacing. Use a rigid cap, pile load Q_i = V/n + M x_i/Σx_j² (x_i measured from the group centroid in the direction the moment acts); a layout works when no pile exceeds the allowable load and none is in tension.
 
@@ -808,11 +828,10 @@ Determine for the 2 x 2 group the worst pile load Q_max_layout_a, for the 3 x 3 
 | `n_piles_required` | 4 | piles | ±1 % |
 
 ---
-
 ### T4P-PG-02-9a5646f5ba00
 
-- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -829,11 +848,10 @@ Here a layout works when no pile exceeds the allowable load and none is in tensi
 | `n_piles_required` | 9 | piles | ±1 % |
 
 ---
-
 ### T4P-PG-02-9d6fa6ed9be2
 
-- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -850,11 +868,10 @@ Take a rigid cap, pile load Q_i = V/n + M x_i/Σx_j², x_i measured from the gro
 | `n_piles_required` | 9 | piles | ±1 % |
 
 ---
-
 ### T4P-PG-02-aa63c5bf68cd
 
-- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -872,11 +889,10 @@ Neglect negative skin friction and cap bearing. Distribute the loads as for a ri
 | `n_piles_required` | 25 | piles | ±1 % |
 
 ---
-
 ### T4P-PG-02-ce310d99e6ea
 
-- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -895,11 +911,10 @@ The trial layouts are square, 2 x 2, 3 x 3, 4 x 4 or 5 x 5, all at the stated sp
 | `n_piles_required` | 16 | piles | ±1 % |
 
 ---
-
 ### T4P-PG-02-e6eb29d05f89
 
-- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -917,11 +932,10 @@ Neglect negative skin friction and cap bearing. The trial layouts are square, 2 
 | `n_piles_required` | 25 | piles | ±1 % |
 
 ---
-
 ### T4P-PG-02-fcee86dec881
 
-- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-02`; family: `v04_public.pile_group.rigid_cap_layouts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -940,11 +954,10 @@ Rules: rigid cap, pile load Q_i = V/n + M x_i/Σx_j²; x_i measured from the gro
 | `n_piles_required` | 9 | piles | ±1 % |
 
 ---
-
 ### T4P-PG-03-383320765260
 
-- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`
+- Source: dual_implementation
 
 **Problem**
 
@@ -964,11 +977,10 @@ Neglect negative skin friction. Combine cap and piles by the Randolph (1983) pil
 | `w_avg` | 25.9031 | mm | ±2 % |
 
 ---
-
 ### T4P-PG-03-5cada111ac63
 
-- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`
+- Source: dual_implementation
 
 **Problem**
 
@@ -989,11 +1001,10 @@ Determine five values: k_raft, alpha_rp, k_piled_raft, cap_share (share of the t
 | `w_avg` | 5.77679 | mm | ±2 % |
 
 ---
-
 ### T4P-PG-03-791c3e7a84c2
 
-- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1012,11 +1023,10 @@ Combine cap and piles by the Randolph (1983) piled-raft relations with α_rp = l
 | `w_avg` | 15.3639 | mm | ±2 % |
 
 ---
-
 ### T4P-PG-03-9d3ccb07a6cc
 
-- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1036,11 +1046,10 @@ Neglect negative skin friction. Use the Randolph (1983) piled-raft relations wit
 | `w_avg` | 46.5452 | mm | ±2 % |
 
 ---
-
 ### T4P-PG-03-c03549a595e1
 
-- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1059,11 +1068,10 @@ Use the Randolph (1983) piled-raft relations with α_rp = ln(2r_m/d_r)/ln(2r_m/d
 | `w_avg` | 25.1213 | mm | ±2 % |
 
 ---
-
 ### T4P-PG-03-c32eb17702d3
 
-- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1082,11 +1090,10 @@ Work with G read at the depth B(1 − 0.5 B/L) below the cap underside, G = (G/s
 | `w_avg` | 24.4917 | mm | ±2 % |
 
 ---
-
 ### T4P-PG-03-ca1e756daa2a
 
-- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1106,11 +1113,10 @@ Neglect negative skin friction. Apply the Randolph (1983) piled-raft relations w
 | `w_avg` | 24.3002 | mm | ±2 % |
 
 ---
-
 ### T4P-PG-03-e1412a90ce58
 
-- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1129,11 +1135,10 @@ Method: the Randolph (1983) piled-raft relations with α_rp = ln(2r_m/d_r)/ln(2r
 | `w_avg` | 33.2977 | mm | ±2 % |
 
 ---
-
 ### T4P-PG-03-ec416a608091
 
-- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-03`; family: `v04_public.pile_group.piled_raft`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1154,11 +1159,10 @@ Method: the Randolph (1983) piled-raft relations with α_rp = ln(2r_m/d_r)/ln(2r
 | `w_avg` | 36.0949 | mm | ±2 % |
 
 ---
-
 ### T4P-PG-04-13fdcafdcfe6
 
-- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1175,11 +1179,10 @@ Neglect negative skin friction and cap bearing. The client's standard says to ch
 | `Q_group` | 9160.95 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-04-213de833d47e
 
-- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1196,11 +1199,10 @@ Neglect negative skin friction and cap bearing. Follow the specification: check 
 | `Q_group` | 15860.4 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-04-229c68e0f102
 
-- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1218,11 +1220,10 @@ Follow the specification: check block failure only when the spacing is less than
 | `Q_group` | 14269.7 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-04-2a4c57585e79
 
-- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1239,11 +1240,10 @@ Neglect negative skin friction and cap bearing. Design rule: check block failure
 | `Q_group` | 12612.7 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-04-4812f989f1e2
 
-- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1261,11 +1261,10 @@ Determine the group efficiency (efficiency) and the ultimate group capacity Q_gr
 | `Q_group` | 7251.57 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-04-487884a47533
 
-- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1283,11 +1282,10 @@ Determine the group efficiency (efficiency) and the ultimate group capacity Q_gr
 | `Q_group` | 13323.8 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-04-709122505d92
 
-- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1304,11 +1302,10 @@ Neglect negative skin friction and cap bearing. Follow the specification: check 
 | `Q_group` | 28749.6 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-04-89783d235cc2
 
-- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1325,11 +1322,10 @@ Neglect negative skin friction and cap bearing. Follow the specification: check 
 | `Q_group` | 11334.7 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-04-b80c89e40440
 
-- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-04`; family: `v04_public.pile_group.efficiency_spacing_rule`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1345,11 +1341,10 @@ Take the single-pile ultimate capacity α s_u π d L on the shaft plus 9 s_u π 
 | `Q_group` | 8064.63 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-05-285397468cbb
 
-- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1366,11 +1361,10 @@ Neglect negative skin friction and cap bearing. Take the group capacity equal to
 | `Q_group` | 2025.02 | kips | ±2 % |
 
 ---
-
 ### T4P-PG-05-3b0b30fb2ef3
 
-- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1388,11 +1382,10 @@ Use the single-pile ultimate capacity α s_u π d L on the shaft plus 9 s_u π d
 | `Q_group` | 8257.59 | kips | ±2 % |
 
 ---
-
 ### T4P-PG-05-7bf37c8b130e
 
-- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1410,11 +1403,10 @@ Search over square trial layouts 2 x 2, 3 x 3 and so on, all at the stated spaci
 | `Q_group` | 5551.38 | kips | ±2 % |
 
 ---
-
 ### T4P-PG-05-99ce00b4a911
 
-- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1431,11 +1423,10 @@ Neglect negative skin friction and cap bearing. Search over square trial layouts
 | `Q_group` | 2275.23 | kips | ±2 % |
 
 ---
-
 ### T4P-PG-05-a0c62d08aacf
 
-- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1451,11 +1442,10 @@ Recall that a layout works when its group capacity divided by the factor of safe
 | `Q_group` | 1076.53 | kips | ±2 % |
 
 ---
-
 ### T4P-PG-05-b3e838633f2a
 
-- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1471,11 +1461,10 @@ Take the group capacity equal to the lesser of η n Q_u and the block capacity, 
 | `Q_group` | 1643.18 | kips | ±2 % |
 
 ---
-
 ### T4P-PG-05-cbb6a5c00037
 
-- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1493,11 +1482,10 @@ Determine n_piles and the ultimate group capacity Q_group (kips, not divided by 
 | `Q_group` | 941.964 | kips | ±2 % |
 
 ---
-
 ### T4P-PG-05-e217d72131fc
 
-- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1513,11 +1501,10 @@ Use the single-pile ultimate capacity α s_u π d L on the shaft plus 9 s_u π d
 | `Q_group` | 2009.31 | kips | ±2 % |
 
 ---
-
 ### T4P-PG-05-f843e626f007
 
-- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-05`; family: `v04_public.pile_group.layout_search_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1535,11 +1522,10 @@ Determine two values: n_piles (smallest square layout that works) and Q_group, i
 | `Q_group` | 5910.38 | kips | ±2 % |
 
 ---
-
 ### T4P-PG-06-0779ec7b72fb
 
-- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1555,11 +1541,10 @@ Neglect negative skin friction and cap bearing. Follow the classical route: an e
 | `settlement` | 255.833 | mm | ±4 % |
 
 ---
-
 ### T4P-PG-06-2d5de3260f57
 
-- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1575,11 +1560,10 @@ Neglect negative skin friction and cap bearing. Model the group as an equivalent
 | `settlement` | 179.568 | mm | ±4 % |
 
 ---
-
 ### T4P-PG-06-359de9021f64
 
-- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1596,11 +1580,10 @@ Model the group as an equivalent raft at two-thirds of the pile length below the
 | `settlement` | 103.526 | mm | ±4 % |
 
 ---
-
 ### T4P-PG-06-674e93b557df
 
-- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1617,11 +1600,10 @@ Use an equivalent raft at two-thirds of the pile length below the surface, its p
 | `settlement` | 70.5022 | mm | ±4 % |
 
 ---
-
 ### T4P-PG-06-694cfddd2e1c
 
-- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1638,11 +1620,10 @@ Model the group as an equivalent raft at two-thirds of the pile length below the
 | `settlement` | 117.255 | mm | ±4 % |
 
 ---
-
 ### T4P-PG-06-77e6c401d786
 
-- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1658,11 +1639,10 @@ Neglect negative skin friction and cap bearing. Assumptions: equivalent raft at 
 | `settlement` | 84.3793 | mm | ±4 % |
 
 ---
-
 ### T4P-PG-06-a8fab7fa8df2
 
-- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1677,11 +1657,10 @@ For the compression of each clay use C_r up to σ'_p and C_c beyond it, with the
 | `settlement` | 67.3352 | mm | ±4 % |
 
 ---
-
 ### T4P-PG-06-c982500bab53
 
-- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1698,11 +1677,10 @@ For the compression of each clay use C_r up to σ'_p and C_c beyond it, with the
 | `settlement` | 102.871 | mm | ±4 % |
 
 ---
-
 ### T4P-PG-06-f780ada64ce8
 
-- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-06`; family: `v04_public.pile_group.equivalent_raft_two_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1718,11 +1696,10 @@ Neglect negative skin friction and cap bearing. Model the group as an equivalent
 | `settlement` | 147.967 | mm | ±4 % |
 
 ---
-
 ### T4P-PG-07-0e99112d07e1
 
-- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1739,11 +1716,10 @@ Neglect negative skin friction and cap bearing. Use the block capacity 2L(B + Z)
 | `Q_group_at_s` | 18568.4 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-07-18c89a0fca66
 
-- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1760,11 +1736,10 @@ Neglect negative skin friction and cap bearing. Take the single-pile ultimate ca
 | `Q_group_at_s` | 20502 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-07-43362d6ce123
 
-- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1782,11 +1757,10 @@ Definitions: unit efficiency where the block capacity equals the sum of the sing
 | `Q_group_at_s` | 8950.53 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-07-58aeced1dab9
 
-- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1804,11 +1778,10 @@ Compare the block capacity 2L(B + Z)c̄_u + B Z s_u N_c, s_u that of the clay at
 | `Q_group_at_s` | 12175.3 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-07-902cd38899b5
 
-- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1825,11 +1798,10 @@ Neglect negative skin friction and cap bearing. Here c̄_u the thickness-weighte
 | `Q_group_at_s` | 30035 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-07-a2a8c362fbaa
 
-- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1846,11 +1818,10 @@ Neglect negative skin friction and cap bearing. Definitions: unit efficiency whe
 | `Q_group_at_s` | 20596.8 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-07-b6856ae0c2b7
 
-- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1868,11 +1839,10 @@ Determine s_over_d_unit_efficiency (dimensionless) and Q_group_at_s (kN) for the
 | `Q_group_at_s` | 19510.5 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-07-eb5816e11afe
 
-- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1889,11 +1859,10 @@ Neglect negative skin friction and cap bearing. Compare the block capacity 2L(B 
 | `Q_group_at_s` | 39644.4 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-07-edc1d0117e8b
 
-- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-07`; family: `v04_public.pile_group.unit_efficiency_spacing`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1909,11 +1878,10 @@ With the single-pile ultimate capacity Σ α_i s_ui π d h_i over the layers plu
 | `Q_group_at_s` | 27740.9 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-08-37e3eade99a1
 
-- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1931,11 +1899,10 @@ Determine two values: z_neutral (m below the pile head) and dragload (kN per pil
 | `dragload` | 818.009 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-08-53e86cfd21ef
 
-- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1952,11 +1919,10 @@ Neglect cap bearing. Conventions: depths measured from the pile head at the top 
 | `dragload` | 700.467 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-08-76f6536c8770
 
-- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1972,11 +1938,10 @@ Conventions: depths measured from the pile head at the top of the fill; each pil
 | `dragload` | 304.559 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-08-8906384be393
 
-- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1993,11 +1958,10 @@ Neglect cap bearing. Analyse by the unified approach. Find the neutral plane at 
 | `dragload` | 952.71 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-08-89d85e3ec06d
 
-- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2014,11 +1978,10 @@ Neglect cap bearing. Locate the neutral plane at the depth where the permanent l
 | `dragload` | 773.876 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-08-8f6b4e577cbe
 
-- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2036,11 +1999,10 @@ With each pile treated on its own, without group interaction and depths measured
 | `dragload` | 339.183 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-08-a10a7f3c3305
 
-- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2057,11 +2019,10 @@ Neglect cap bearing. Conventions: depths measured from the pile head at the top 
 | `dragload` | 538.762 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-08-bd6067d56b6f
 
-- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2077,11 +2038,10 @@ Use the neutral plane at the depth where the permanent load plus the negative sh
 | `dragload` | 544.975 | kN | ±2 % |
 
 ---
-
 ### T4P-PG-08-c8436d687b97
 
-- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PG-08`; family: `v04_public.pile_group.neutral_plane`
+- Source: dual_implementation
 
 **Problem**
 

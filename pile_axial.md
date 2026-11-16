@@ -5,8 +5,8 @@
 ---
 ### GT-013
 
-- Template: `GT-013`; family: `gt_cited.fhwa_ex_9_1`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 9-1, pp. 9-28 to 9-29
+- Template: `GT-013`; family: `gt_cited.fhwa_ex_9_1`
+- Source: FHWA NHI-06-089 (2006), Example 9-1, pp. 9-28 to 9-29
 
 **Problem**
 
@@ -19,11 +19,10 @@ A pile is driven through an upper sand layer and a soft clay layer into a bearin
 | `q_ult_tons` | 100 | tons | ±1 % |
 
 ---
-
 ### GT-014
 
-- Template: `GT-014`; family: `gt_cited.fhwa_ex_9_1`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 9-1, pp. 9-28 to 9-29
+- Template: `GT-014`; family: `gt_cited.fhwa_ex_9_1`
+- Source: FHWA NHI-06-089 (2006), Example 9-1, pp. 9-28 to 9-29
 
 **Problem**
 
@@ -36,11 +35,10 @@ A pile is driven through an upper sand layer and a soft clay layer into a bearin
 | `q_driving_tons` | 125 | tons | ±0.5 % |
 
 ---
-
 ### GT-015
 
-- Template: `GT-015`; family: `gt_cited.fhwa_ex_9_3`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 9-3, pp. 9-58 to 9-59
+- Template: `GT-015`; family: `gt_cited.fhwa_ex_9_3`
+- Source: FHWA NHI-06-089 (2006), Example 9-3, pp. 9-58 to 9-59
 
 **Problem**
 
@@ -53,11 +51,10 @@ Determine the required pile length to resist a 40 tons load with a safety factor
 | `q_u_tons` | 80 | tons | ±1 % |
 
 ---
-
 ### GT-016
 
-- Template: `GT-016`; family: `gt_cited.fhwa_ex_9_3`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 9-3, pp. 9-58 to 9-59
+- Template: `GT-016`; family: `gt_cited.fhwa_ex_9_3`
+- Source: FHWA NHI-06-089 (2006), Example 9-3, pp. 9-58 to 9-59
 
 **Problem**
 
@@ -70,11 +67,10 @@ Determine the required pile length to resist a 40 tons load with a safety factor
 | `d_2_ft` | 32 | ft | ±1 % |
 
 ---
-
 ### GT-017
 
-- Template: `GT-017`; family: `gt_cited.fhwa_ex_9_3`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 9-3, pp. 9-58 to 9-59
+- Template: `GT-017`; family: `gt_cited.fhwa_ex_9_3`
+- Source: FHWA NHI-06-089 (2006), Example 9-3, pp. 9-58 to 9-59
 
 **Problem**
 
@@ -87,11 +83,10 @@ Determine the required pile length to resist a 40 tons load with a safety factor
 | `total_length_ft` | 42 | ft | ±1 % |
 
 ---
-
 ### GT-018
 
-- Template: `GT-018`; family: `gt_cited.fhwa_ex_9_4`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 9-4, p. 9-111
+- Template: `GT-018`; family: `gt_cited.fhwa_ex_9_4`
+- Source: FHWA NHI-06-089 (2006), Example 9-4, p. 9-111
 
 **Problem**
 
@@ -104,11 +99,10 @@ A 14 inch square concrete pile is to be driven to a driving capacity of 225 kips
 | `sigma_comp_allow_psi` | 2700 | psi | ±0.5 % |
 
 ---
-
 ### GT-019
 
-- Template: `GT-019`; family: `gt_cited.fhwa_ex_9_4`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 9-4, p. 9-111
+- Template: `GT-019`; family: `gt_cited.fhwa_ex_9_4`
+- Source: FHWA NHI-06-089 (2006), Example 9-4, p. 9-111
 
 **Problem**
 
@@ -121,11 +115,10 @@ A 14 inch square concrete pile is to be driven to a driving capacity of 225 kips
 | `sigma_tens_allow_psi` | 890 | psi | ±0.5 % |
 
 ---
-
 ### GT-020
 
-- Template: `GT-020`; family: `gt_cited.fhwa_ex_9_6`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 9-6, p. 9-139
+- Template: `GT-020`; family: `gt_cited.fhwa_ex_9_6`
+- Source: FHWA NHI-06-089 (2006), Example 9-6, p. 9-139
 
 **Problem**
 
@@ -138,11 +131,10 @@ A straight-sided drilled shaft with a diameter of 3.0 ft and a depth of penetrat
 | `sigma_v_eff_tsf` | 1.769 | tsf | ±0.5 % |
 
 ---
-
 ### GT-021
 
-- Template: `GT-021`; family: `gt_cited.fhwa_ex_9_6`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 9-6, p. 9-139
+- Template: `GT-021`; family: `gt_cited.fhwa_ex_9_6`
+- Source: FHWA NHI-06-089 (2006), Example 9-6, p. 9-139
 
 **Problem**
 
@@ -155,11 +147,10 @@ A straight-sided drilled shaft with a diameter of 3.0 ft and a depth of penetrat
 | `beta` | 0.64 | - | ±1 % |
 
 ---
-
 ### GT-022
 
-- Template: `GT-022`; family: `gt_cited.fhwa_ex_9_6`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 9-6, p. 9-139
+- Template: `GT-022`; family: `gt_cited.fhwa_ex_9_6`
+- Source: FHWA NHI-06-089 (2006), Example 9-6, p. 9-139
 
 **Problem**
 
@@ -172,11 +163,10 @@ A straight-sided drilled shaft with a diameter of 3.0 ft and a depth of penetrat
 | `delta_q_s_tons` | 192 | tons | ±1 % |
 
 ---
-
 ### M4P-021
 
-- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
+- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
 
 **Problem**
 
@@ -190,11 +180,10 @@ Figure 10-5 shows the idealized subsurface profile (Step 1), soil properties (St
 | `sigma_v_eff_layer2_psf` | 2288.4 | psf | ±0.5 % |
 
 ---
-
 ### M4P-022
 
-- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
+- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
 
 **Problem**
 
@@ -208,11 +197,10 @@ Figure 10-5 shows the idealized subsurface profile (Step 1), soil properties (St
 | `phi_layer2_deg` | 41 | degrees | ±1.22 % |
 
 ---
-
 ### M4P-023
 
-- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
+- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
 
 **Problem**
 
@@ -226,11 +214,10 @@ Figure 10-5 shows the idealized subsurface profile (Step 1), soil properties (St
 | `sigma_p_layer2_psf` | 13890 | psf | ±0.5 % |
 
 ---
-
 ### M4P-024
 
-- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
+- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
 
 **Problem**
 
@@ -244,11 +231,10 @@ Figure 10-5 shows the idealized subsurface profile (Step 1), soil properties (St
 | `k0_layer2` | 1.13 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-025
 
-- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
+- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
 
 **Problem**
 
@@ -262,11 +248,10 @@ Figure 10-5 shows the idealized subsurface profile (Step 1), soil properties (St
 | `beta_layer2` | 0.98 | dimensionless | ±1 % |
 
 ---
-
 ### M4P-026
 
-- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
+- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
 
 **Problem**
 
@@ -280,11 +265,10 @@ Figure 10-5 shows the idealized subsurface profile (Step 1), soil properties (St
 | `f_sn_layer2_psf` | 2248 | psf | ±1.3 % |
 
 ---
-
 ### M4P-027
 
-- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
+- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
 
 **Problem**
 
@@ -298,11 +282,10 @@ Figure 10-5 shows the idealized subsurface profile (Step 1), soil properties (St
 | `r_sn_layer2_kips` | 635.6 | kips | ±1.3 % |
 
 ---
-
 ### M4P-029
 
-- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
+- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
 
 **Problem**
 
@@ -316,11 +299,10 @@ Figure 10-5 shows the idealized subsurface profile (Step 1), soil properties (St
 | `capacity_demand_ratio` | 1.12 | dimensionless | ±1 % |
 
 ---
-
 ### M4P-031
 
-- Template: `fhwa-gec-10__ex-10-2`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-2, p. 10-13, 10-18
+- Template: `fhwa-gec-10__ex-10-2`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-2, p. 10-13, 10-18
 
 **Problem**
 
@@ -333,11 +315,10 @@ Consider the soil profile and trial drilled shaft dimensions of Illustrative Exa
 | `sigma_vo_eff_psf` | 3697 | psf | ±0.5 % |
 
 ---
-
 ### M4P-032
 
-- Template: `fhwa-gec-10__ex-10-2`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-2, p. 10-13, 10-18
+- Template: `fhwa-gec-10__ex-10-2`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-2, p. 10-13, 10-18
 
 **Problem**
 
@@ -350,11 +331,10 @@ Consider the soil profile and trial drilled shaft dimensions of Illustrative Exa
 | `su_ciuc_psf` | 2571 | psf | ±0.5 % |
 
 ---
-
 ### M4P-033
 
-- Template: `fhwa-gec-10__ex-10-2`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-2, p. 10-13, 10-18
+- Template: `fhwa-gec-10__ex-10-2`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-2, p. 10-13, 10-18
 
 **Problem**
 
@@ -367,11 +347,10 @@ Consider the soil profile and trial drilled shaft dimensions of Illustrative Exa
 | `alpha` | 0.44 | dimensionless | ±1.14 % |
 
 ---
-
 ### M4P-034
 
-- Template: `fhwa-gec-10__ex-10-2`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-2, p. 10-13, 10-18
+- Template: `fhwa-gec-10__ex-10-2`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-2, p. 10-13, 10-18
 
 **Problem**
 
@@ -384,11 +363,10 @@ Consider the soil profile and trial drilled shaft dimensions of Illustrative Exa
 | `f_sn_psf` | 1131 | psf | ±0.5 % |
 
 ---
-
 ### M4P-035
 
-- Template: `fhwa-gec-10__ex-10-2`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-2, p. 10-13, 10-18
+- Template: `fhwa-gec-10__ex-10-2`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-2, p. 10-13, 10-18
 
 **Problem**
 
@@ -401,11 +379,10 @@ Consider the soil profile and trial drilled shaft dimensions of Illustrative Exa
 | `r_sn_kips` | 479.7 | kips | ±0.5 % |
 
 ---
-
 ### M4P-041
 
-- Template: `fhwa-gec-10__ex-10-3`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-3, p. 10-13, 10-20
+- Template: `fhwa-gec-10__ex-10-3`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-3, p. 10-13, 10-20
 
 **Problem**
 
@@ -418,11 +395,10 @@ For the soil profile and trial drilled shaft of Illustrative Example 10-1 as sho
 | `q_bn_ksf` | 23.1 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-042
 
-- Template: `fhwa-gec-10__ex-10-3`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-3, p. 10-13, 10-20
+- Template: `fhwa-gec-10__ex-10-3`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-3, p. 10-13, 10-20
 
 **Problem**
 
@@ -435,11 +411,10 @@ For the soil profile and trial drilled shaft of Illustrative Example 10-1 as sho
 | `r_bn_kips` | 453.6 | kips | ±0.5 % |
 
 ---
-
 ### M4P-051
 
-- Template: `fhwa-gec-10__ex-10-6`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-6, p. 10-13, 10-33, 10-34, 10-35
+- Template: `fhwa-gec-10__ex-10-6`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-6, p. 10-13, 10-33, 10-34, 10-35
 
 **Problem**
 
@@ -452,11 +427,10 @@ In this example, the trial drilled shaft design introduced as Example 10-1 and u
 | `shaft_weight_kips` | 121.6 | kips | ±0.5 % |
 
 ---
-
 ### M4P-052
 
-- Template: `fhwa-gec-10__ex-10-6`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-6, p. 10-13, 10-33, 10-34, 10-35
+- Template: `fhwa-gec-10__ex-10-6`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-6, p. 10-13, 10-33, 10-34, 10-35
 
 **Problem**
 
@@ -469,11 +443,10 @@ In this example, the trial drilled shaft design introduced as Example 10-1 and u
 | `r_service_plus_w_kips` | 1642.5 | kips | ±0.5 % |
 
 ---
-
 ### M4P-053
 
-- Template: `fhwa-gec-10__ex-10-6`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-6, p. 10-13, 10-33, 10-34, 10-35
+- Template: `fhwa-gec-10__ex-10-6`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-6, p. 10-13, 10-33, 10-34, 10-35
 
 **Problem**
 
@@ -486,11 +459,10 @@ In this example, the trial drilled shaft design introduced as Example 10-1 and u
 | `r_service_kips` | 1521 | kips | ±0.5 % |
 
 ---
-
 ### M4P-054
 
-- Template: `fhwa-gec-10__ex-10-6`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-6, p. 10-13, 10-33, 10-34, 10-35
+- Template: `fhwa-gec-10__ex-10-6`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-6, p. 10-13, 10-33, 10-34, 10-35
 
 **Problem**
 
@@ -503,11 +475,10 @@ In this example, the trial drilled shaft design introduced as Example 10-1 and u
 | `normalized_displacement_pct` | 0.31 | percent | ±2.3 % |
 
 ---
-
 ### M4P-055
 
-- Template: `fhwa-gec-10__ex-10-6`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-6, p. 10-13, 10-33, 10-34, 10-35
+- Template: `fhwa-gec-10__ex-10-6`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-6, p. 10-13, 10-33, 10-34, 10-35
 
 **Problem**
 
@@ -520,11 +491,10 @@ In this example, the trial drilled shaft design introduced as Example 10-1 and u
 | `settlement_in` | 0.19 | inch | ±2.64 % |
 
 ---
-
 ### M4P-071
 
-- Template: `fhwa-gec-12-vol1__eq-7-85`; family: `manual_v04.fhwa-gec-12-vol1`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 12 - Design and Construction of Driven Pile Foundations, Volume I (FHWA-NHI-16-009) (2016), Eq 7-85, p. 390, 391
+- Template: `fhwa-gec-12-vol1__eq-7-85`; family: `manual_v04.fhwa-gec-12-vol1`
+- Source: Geotechnical Engineering Circular No. 12 - Design and Construction of Driven Pile Foundations, Volume I (FHWA-NHI-16-009) (2016), Eq 7-85, p. 390, 391
 
 **Problem**
 
@@ -537,11 +507,10 @@ An example calculation for determining Rndr is illustrated in Equation 7-85 base
 | `r_n_kips` | 308 | kips | ±0.5 % |
 
 ---
-
 ### M4P-072
 
-- Template: `fhwa-gec-12-vol1__eq-7-85`; family: `manual_v04.fhwa-gec-12-vol1`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 12 - Design and Construction of Driven Pile Foundations, Volume I (FHWA-NHI-16-009) (2016), Eq 7-85, p. 390, 391
+- Template: `fhwa-gec-12-vol1__eq-7-85`; family: `manual_v04.fhwa-gec-12-vol1`
+- Source: Geotechnical Engineering Circular No. 12 - Design and Construction of Driven Pile Foundations, Volume I (FHWA-NHI-16-009) (2016), Eq 7-85, p. 390, 391
 
 **Problem**
 
@@ -554,11 +523,10 @@ An example calculation for determining Rndr is illustrated in Equation 7-85 base
 | `r_ndr_kips` | 512 | kips | ±0.5 % |
 
 ---
-
 ### M4P-171
 
-- Template: `fhwa-nhi-06-089__ex-9-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 9-2, p. 9-46
+- Template: `fhwa-nhi-06-089__ex-9-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 9-2, p. 9-46
 
 **Problem**
 
@@ -571,11 +539,10 @@ Determine the ultimate geotechnical pile capacity, Qu, for the 1 sq ft precast c
 | `rs_tons` | 40.1 | tons | ±0.5 % |
 
 ---
-
 ### M4P-172
 
-- Template: `fhwa-nhi-06-089__ex-9-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 9-2, p. 9-46
+- Template: `fhwa-nhi-06-089__ex-9-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 9-2, p. 9-46
 
 **Problem**
 
@@ -588,11 +555,10 @@ Determine the ultimate geotechnical pile capacity, Qu, for the 1 sq ft precast c
 | `rt_eq_9_7a_tons` | 18.75 | tons | ±0.5 % |
 
 ---
-
 ### M4P-173
 
-- Template: `fhwa-nhi-06-089__ex-9-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 9-2, p. 9-46
+- Template: `fhwa-nhi-06-089__ex-9-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 9-2, p. 9-46
 
 **Problem**
 
@@ -605,11 +571,10 @@ Determine the ultimate geotechnical pile capacity, Qu, for the 1 sq ft precast c
 | `rt_tons` | 5 | tons | ±10 % |
 
 ---
-
 ### M4P-174
 
-- Template: `fhwa-nhi-06-089__ex-9-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 9-2, p. 9-46
+- Template: `fhwa-nhi-06-089__ex-9-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 9-2, p. 9-46
 
 **Problem**
 
@@ -622,11 +587,10 @@ Determine the ultimate geotechnical pile capacity, Qu, for the 1 sq ft precast c
 | `qu_tons` | 45.1 | tons | ±0.5 % |
 
 ---
-
 ### M4P-201
 
-- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
+- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
 
 **Problem**
 
@@ -641,11 +605,10 @@ Given: The subsurface profile and soil properties shown below. Required: Determi
 | `rs_gravel_tons` | 9.9 | tons | ±1 % |
 
 ---
-
 ### M4P-202
 
-- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
+- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
 
 **Problem**
 
@@ -659,11 +622,10 @@ Given: The subsurface profile and soil properties shown below. Required: Determi
 | `rt_max_tons` | 267 | tons | ±0.5 % |
 
 ---
-
 ### M4P-203
 
-- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
+- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
 
 **Problem**
 
@@ -676,11 +638,10 @@ Given: The subsurface profile and soil properties shown below. Required: Determi
 | `srd_tons` | 171.1 | tons | ±0.5 % |
 
 ---
-
 ### M4P-204
 
-- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
+- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
 
 **Problem**
 
@@ -695,11 +656,10 @@ Given: The subsurface profile and soil properties shown below. Required: Determi
 | `rs_gravel_tons` | 14.7 | tons | ±0.5 % |
 
 ---
-
 ### M4P-205
 
-- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
+- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
 
 **Problem**
 
@@ -713,11 +673,10 @@ Given: The subsurface profile and soil properties shown below. Required: Determi
 | `rt_max_tons` | 58.1 | tons | ±0.5 % |
 
 ---
-
 ### M4P-206
 
-- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
+- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
 
 **Problem**
 
@@ -730,11 +689,10 @@ Given: The subsurface profile and soil properties shown below. Required: Determi
 | `srd_tons` | 280.5 | tons | ±0.5 % |
 
 ---
-
 ### M4P-207
 
-- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
+- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
 
 **Problem**
 
@@ -750,11 +708,10 @@ Given: The subsurface profile and soil properties shown below. Required: Determi
 | `srd_tons` | 221.2 | tons | ±0.5 % |
 
 ---
-
 ### M4P-209
 
-- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
+- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
 
 **Problem**
 
@@ -772,11 +729,10 @@ Given: The subsurface profile and soil properties shown below. Required: Determi
 | `srd_tons` | 344.7 | tons | ±0.5 % |
 
 ---
-
 ### M4P-251
 
-- Template: `navfac-dm7-02__ch5-fig-8-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch5 Fig 8 example, p. 7.2-233
+- Template: `navfac-dm7-02__ch5-fig-8-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch5 Fig 8 example, p. 7.2-233
 
 **Problem**
 
@@ -790,11 +746,10 @@ Figure 8, Example Problem - Batter Pile Group as Guy Anchorage. A guy pull P = 9
 | `sigma_v_el33_ksf` | 1.98 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-252
 
-- Template: `navfac-dm7-02__ch5-fig-8-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch5 Fig 8 example, p. 7.2-233
+- Template: `navfac-dm7-02__ch5-fig-8-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch5 Fig 8 example, p. 7.2-233
 
 **Problem**
 
@@ -807,11 +762,10 @@ Figure 8, Example Problem - Batter Pile Group as Guy Anchorage. A guy pull P = 9
 | `q_ult_kips` | 138 | kips | ±0.5 % |
 
 ---
-
 ### M4P-253
 
-- Template: `navfac-dm7-02__ch5-fig-8-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch5 Fig 8 example, p. 7.2-233
+- Template: `navfac-dm7-02__ch5-fig-8-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch5 Fig 8 example, p. 7.2-233
 
 **Problem**
 
@@ -824,11 +778,10 @@ Figure 8, Example Problem - Batter Pile Group as Guy Anchorage. A guy pull P = 9
 | `fs_compression` | 3.9 | dimensionless | ±1.29 % |
 
 ---
-
 ### M4P-254
 
-- Template: `navfac-dm7-02__ch5-fig-8-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch5 Fig 8 example, p. 7.2-233
+- Template: `navfac-dm7-02__ch5-fig-8-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch5 Fig 8 example, p. 7.2-233
 
 **Problem**
 
@@ -841,11 +794,10 @@ Figure 8, Example Problem - Batter Pile Group as Guy Anchorage. A guy pull P = 9
 | `t_ult_kips` | 54.31 | kips | ±0.9 % |
 
 ---
-
 ### M4P-255
 
-- Template: `navfac-dm7-02__ch5-fig-8-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch5 Fig 8 example, p. 7.2-233
+- Template: `navfac-dm7-02__ch5-fig-8-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch5 Fig 8 example, p. 7.2-233
 
 **Problem**
 
@@ -858,11 +810,10 @@ Figure 8, Example Problem - Batter Pile Group as Guy Anchorage. A guy pull P = 9
 | `fs_tension` | 4.3 | dimensionless | ±1.17 % |
 
 ---
-
 ### M4P-281
 
-- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
+- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
 
 **Problem**
 
@@ -876,11 +827,10 @@ A 1.5-ft diameter straight concrete drilled shaft is to be constructed 30 ft dee
 | `sigma_l_ksf` | 2.4 | ksf | ±2.09 % |
 
 ---
-
 ### M4P-282
 
-- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
+- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
 
 **Problem**
 
@@ -893,11 +843,10 @@ A 1.5-ft diameter straight concrete drilled shaft is to be constructed 30 ft dee
 | `dr_percent` | 59 | percent | ±1 % |
 
 ---
-
 ### M4P-283
 
-- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
+- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
 
 **Problem**
 
@@ -910,11 +859,10 @@ A 1.5-ft diameter straight concrete drilled shaft is to be constructed 30 ft dee
 | `q_bu_hansen_ksf` | 214 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-284
 
-- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
+- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
 
 **Problem**
 
@@ -929,11 +877,10 @@ A 1.5-ft diameter straight concrete drilled shaft is to be constructed 30 ft dee
 | `q_bu_vesic_ksf` | 88.9 | ksf | ±2.9 % |
 
 ---
-
 ### M4P-285
 
-- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
+- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
 
 **Problem**
 
@@ -947,11 +894,10 @@ A 1.5-ft diameter straight concrete drilled shaft is to be constructed 30 ft dee
 | `q_bu_general_shear_ksf` | 113.4 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-286
 
-- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
+- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
 
 **Problem**
 
@@ -965,11 +911,10 @@ A 1.5-ft diameter straight concrete drilled shaft is to be constructed 30 ft dee
 | `f_s_sand_ksf` | 0.5 | ksf | ±10 % |
 
 ---
-
 ### M4P-288
 
-- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
+- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
 
 **Problem**
 
@@ -985,11 +930,10 @@ A 1.5-ft diameter straight concrete drilled shaft is to be constructed 30 ft dee
 | `q_u_kips` | 292 | kips | ±0.5 % |
 
 ---
-
 ### M4P-289
 
-- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
+- Template: `usace-em-1110-1-1905__5-2c-drilled-shaft-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-2c drilled shaft example, p. 5-11, 5-16, 5-17, 5-18, 5-19, 5-20
 
 **Problem**
 
@@ -1002,11 +946,10 @@ A 1.5-ft diameter straight concrete drilled shaft is to be constructed 30 ft dee
 | `q_a_kips` | 97 | kips | ±1 % |
 
 ---
-
 ### M4P-291
 
-- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
+- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
 
 **Problem**
 
@@ -1019,11 +962,10 @@ A steel circular 1.5-ft diameter closed end pipe pile is to be driven 30 ft thro
 | `q_bu_meyerhof_ksf` | 123.5 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-292
 
-- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
+- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
 
 **Problem**
 
@@ -1036,11 +978,10 @@ A steel circular 1.5-ft diameter closed end pipe pile is to be driven 30 ft thro
 | `q_bu_nordlund_ksf` | 96.5 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-293
 
-- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
+- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
 
 **Problem**
 
@@ -1053,11 +994,10 @@ A steel circular 1.5-ft diameter closed end pipe pile is to be driven 30 ft thro
 | `q_bu_cpt_meyerhof_ksf` | 123.5 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-294
 
-- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
+- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
 
 **Problem**
 
@@ -1070,11 +1010,10 @@ A steel circular 1.5-ft diameter closed end pipe pile is to be driven 30 ft thro
 | `q_bu_cpt_bg_ksf` | 60 | ksf | ±8.34 % |
 
 ---
-
 ### M4P-295
 
-- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
+- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
 
 **Problem**
 
@@ -1087,11 +1026,10 @@ A steel circular 1.5-ft diameter closed end pipe pile is to be driven 30 ft thro
 | `f_s_clay_alpha_ksf` | 1.2 | ksf | ±4.17 % |
 
 ---
-
 ### M4P-296
 
-- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
+- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
 
 **Problem**
 
@@ -1104,11 +1042,10 @@ A steel circular 1.5-ft diameter closed end pipe pile is to be driven 30 ft thro
 | `f_s_clay_lambda_ksf` | 1.57 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-297
 
-- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
+- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
 
 **Problem**
 
@@ -1121,11 +1058,10 @@ A steel circular 1.5-ft diameter closed end pipe pile is to be driven 30 ft thro
 | `f_s_sand_beta_ksf` | 1.7 | ksf | ±2.95 % |
 
 ---
-
 ### M4P-298
 
-- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
+- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
 
 **Problem**
 
@@ -1139,11 +1075,10 @@ A steel circular 1.5-ft diameter closed end pipe pile is to be driven 30 ft thro
 | `f_s_sand_nordlund_ksf` | 1.6 | ksf | ±3.13 % |
 
 ---
-
 ### M4P-299
 
-- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
+- Template: `usace-em-1110-1-1905__5-7e-driven-pipe-pile-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), 5-7e driven pipe pile example, p. 5-16, 5-55, 5-61, 5-62, 5-63, 5-64, 5-65, 5-66, 5-67
 
 **Problem**
 
@@ -1159,11 +1094,10 @@ A steel circular 1.5-ft diameter closed end pipe pile is to be driven 30 ft thro
 | `q_u_kips` | 342 | kips | ±0.5 % |
 
 ---
-
 ### M4P-301
 
-- Template: `usace-em-1110-1-1905__figure-5-21-cpt-tip-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), Figure 5-21 CPT tip example, p. 5-55, 5-56
+- Template: `usace-em-1110-1-1905__figure-5-21-cpt-tip-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), Figure 5-21 CPT tip example, p. 5-55, 5-56
 
 **Problem**
 
@@ -1176,11 +1110,10 @@ CPT 1978 FHWA-Schmertmann method (modified). End bearing capacity may be estimat
 | `q_c1_ksf` | 172 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-302
 
-- Template: `usace-em-1110-1-1905__figure-5-21-cpt-tip-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), Figure 5-21 CPT tip example, p. 5-55, 5-56
+- Template: `usace-em-1110-1-1905__figure-5-21-cpt-tip-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), Figure 5-21 CPT tip example, p. 5-55, 5-56
 
 **Problem**
 
@@ -1193,11 +1126,10 @@ CPT 1978 FHWA-Schmertmann method (modified). End bearing capacity may be estimat
 | `q_c2_ksf` | 153.75 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-303
 
-- Template: `usace-em-1110-1-1905__figure-5-21-cpt-tip-example`; family: `manual_v04.usace-em-1110-1-1905`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-1-1905 Bearing Capacity of Soils (1992), Figure 5-21 CPT tip example, p. 5-55, 5-56
+- Template: `usace-em-1110-1-1905__figure-5-21-cpt-tip-example`; family: `manual_v04.usace-em-1110-1-1905`
+- Source: EM 1110-1-1905 Bearing Capacity of Soils (1992), Figure 5-21 CPT tip example, p. 5-55, 5-56
 
 **Problem**
 
@@ -1210,11 +1142,10 @@ CPT 1978 FHWA-Schmertmann method (modified). End bearing capacity may be estimat
 | `q_bu_ksf` | 162.9 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-612
 
-- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`; dataset version 0.4.0
-- Source: tier `manual_v04`; Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
+- Template: `fhwa-gec-10__ex-10-1`; family: `manual_v04.fhwa-gec-10`
+- Source: Geotechnical Engineering Circular No. 10 - Drilled Shafts: Construction Procedures and LRFD Design Methods (FHWA-NHI-18-024) (2018), Ex 10-1, p. 10-12, 10-13, 10-14, 10-29
 
 **Problem**
 
@@ -1228,11 +1159,10 @@ Figure 10-5 shows the idealized subsurface profile (Step 1), soil properties (St
 | `kp_layer2` | 4.81 | dimensionless | ±1 % |
 
 ---
-
 ### M4P-627
 
-- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
+- Template: `fhwa-nhi-06-089__ex-a.8-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.8 (Apple Freeway), p. A.8-2, A.8-3, A.8-4, A.8-5, A.8-6, A.8-7, A.8-8, A.8-9, A.8-10, A.8-11
 
 **Problem**
 
@@ -1246,19 +1176,20 @@ Given: The subsurface profile and soil properties shown below. Required: Determi
 | `srd_fill_tons` | 71.7 | tons | ±0.5 % |
 
 ---
-
 ### PL-305-496cf7d14b5d
 
-- Template: `PL-305`; family: `pile_v02.cased_three_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-305`; family: `pile_v02.cased_three_layer`
+- Source: published_example
 
 **Problem**
 
 Driven to 13.25 m, the closed-ended pile measures 0.45 m in diameter. Boring logs place the water table 4 m below the surface.
 
-The cased top length, 2.75 m, contributes nothing in friction though its 18 kN/m3 fill still loads the pile. Beneath it the lower clay runs 5 m at 17 kN/m3, under 5.5 m of sand at 19.5 kN/m3. Carry beta = 0.45 in the sand and 0.4 in the clay into the shaft resistance and Nt = 13 into the toe. Allowable capacity is assessed at FS = 2.
+The cased top length, 2.75 m, contributes nothing in friction though its 18 kN/m3 fill still loads the pile. Beneath it the sand runs 5.5 m at 19.5 kN/m3, and the clay beneath that runs 5 m at 17 kN/m3. Carry beta = 0.45 in the sand and 0.4 in the clay into the shaft resistance and Nt = 13 into the toe. Allowable capacity is assessed at FS = 2.
 
 Quantify the resistance breakdown in kN — shaft q_shaft_kn, toe q_toe_kn, allowable q_all_kn. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per layer, with σ′v at the mid-depth of the whole sand layer and of the whole clay layer (do not split a layer at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1269,17 +1200,18 @@ Quantify the resistance breakdown in kN — shaft q_shaft_kn, toe q_toe_kn, allo
 | `q_all_kn` | 498.85 | kN | ±2 % |
 
 ---
-
 ### PL-305-55fda3c26e82
 
-- Template: `PL-305`; family: `pile_v02.cased_three_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-305`; family: `pile_v02.cased_three_layer`
+- Source: published_example
 
 **Problem**
 
-Friction is zero across the first 2.5 m (cased); fill unit weight there is 16.5 kN/m3. Beneath it the lower clay runs 7.5 m at 18.5 kN/m3, under 4 m of sand at 18.5 kN/m3. The calculation uses beta = 0.37 in the sand and 0.25 in the clay plus a toe value Nt = 17. The safety factor for this check is 2.5. Groundwater stands 5 m down. A closed-ended driven pile 0.5 m in diameter is embedded 14 m below the ground surface.
+Friction is zero across the first 2.5 m (cased); fill unit weight there is 16.5 kN/m3. Beneath it the sand runs 4 m at 18.5 kN/m3, and the clay beneath that runs 7.5 m at 18.5 kN/m3. The calculation uses beta = 0.37 in the sand and 0.25 in the clay plus a toe value Nt = 17. The safety factor for this check is 2.5. Groundwater stands 5 m down. A closed-ended driven pile 0.5 m in diameter is embedded 14 m below the ground surface.
 
 Find q_shaft_kn, q_toe_kn, and the allowable capacity q_all_kn, each in kN. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per layer, with σ′v at the mid-depth of the whole sand layer and of the whole clay layer (do not split a layer at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1290,17 +1222,18 @@ Find q_shaft_kn, q_toe_kn, and the allowable capacity q_all_kn, each in kN. Negl
 | `q_all_kn` | 450.849 | kN | ±2 % |
 
 ---
-
 ### PL-305-5740e1217ebe
 
-- Template: `PL-305`; family: `pile_v02.cased_three_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-305`; family: `pile_v02.cased_three_layer`
+- Source: published_example
 
 **Problem**
 
 Report the pile's shaft component q_shaft_kn, toe component q_toe_kn, and allowable capacity q_all_kn (kN) for the profile below.
 
-A 0.6 m diameter unit is driven until the toe sits 17.25 m down. No shaft friction acts over the cased upper 1.75 m; the fill within that depth has a unit weight of 16 kN/m3. Beneath it the lower clay runs 7.5 m at 17 kN/m3, under 8 m of sand at 18.5 kN/m3. Take beta = 0.32 for the sand and 0.27 for the clay, and at the toe use Nt = 19. The piezometric surface lies 2.5 m beneath ground level. Allowable capacity is assessed at FS = 3. Neglect group effects and soil setup.
+A 0.6 m diameter unit is driven until the toe sits 17.25 m down. No shaft friction acts over the cased upper 1.75 m; the fill within that depth has a unit weight of 16 kN/m3. Beneath it the sand runs 8 m at 18.5 kN/m3, and the clay beneath that runs 7.5 m at 17 kN/m3. Take beta = 0.32 for the sand and 0.27 for the clay, and at the toe use Nt = 19. The piezometric surface lies 2.5 m beneath ground level. Allowable capacity is assessed at FS = 3. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per layer, with σ′v at the mid-depth of the whole sand layer and of the whole clay layer (do not split a layer at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1311,17 +1244,18 @@ A 0.6 m diameter unit is driven until the toe sits 17.25 m down. No shaft fricti
 | `q_all_kn` | 564.899 | kN | ±2 % |
 
 ---
-
 ### PL-305-6ee404ab2093
 
-- Template: `PL-305`; family: `pile_v02.cased_three_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-305`; family: `pile_v02.cased_three_layer`
+- Source: published_example
 
 **Problem**
 
 The first 2 m below grade is cased (16 kN/m3 fill), so no shaft friction develops over it. Beneath it the ground reads as a 8 m sand blanket at 19.5 kN/m3 resting on clay of unit weight 16.5 kN/m3, 8.5 m thick. Nt is 19; take a sand beta of 0.39 and a clay beta of 0.37 along the shaft. Take FS = 2.5 on the ultimate value. The piezometric surface lies 4 m beneath ground level. The pile — driven, closed-ended, 0.45 m in diameter — reaches 18.5 m deep.
 
 Find q_shaft_kn, q_toe_kn, and q_all_kn — the kN resistance set. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per layer, with σ′v at the mid-depth of the whole sand layer and of the whole clay layer (do not split a layer at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1332,17 +1266,18 @@ Find q_shaft_kn, q_toe_kn, and q_all_kn — the kN resistance set. Neglect group
 | `q_all_kn` | 664.524 | kN | ±2 % |
 
 ---
-
 ### PL-305-7347fee56435
 
-- Template: `PL-305`; family: `pile_v02.cased_three_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-305`; family: `pile_v02.cased_three_layer`
+- Source: published_example
 
 **Problem**
 
 No shaft friction acts over the cased upper 2 m; the fill within that depth has a unit weight of 17.5 kN/m3. Beneath it the profile pairs 8 m of 18 kN/m3 sand with 9 m of 18 kN/m3 clay below. With Nt = 13 at the toe, adopt a sand beta of 0.33 and a clay beta of 0.39. Apply a factor of safety of 2.5 to the ultimate capacity. A water level of 3 m below grade applies. Toe depth 19 m; diameter 0.55 m; installation by driving.
 
 Find shaft resistance q_shaft_kn and toe resistance q_toe_kn in kN, plus the allowable capacity q_all_kn. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per layer, with σ′v at the mid-depth of the whole sand layer and of the whole clay layer (do not split a layer at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1353,11 +1288,10 @@ Find shaft resistance q_shaft_kn and toe resistance q_toe_kn in kN, plus the all
 | `q_all_kn` | 725.968 | kN | ±2 % |
 
 ---
-
 ### PL-305-7506d806f931
 
-- Template: `PL-305`; family: `pile_v02.cased_three_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-305`; family: `pile_v02.cased_three_layer`
+- Source: published_example
 
 **Problem**
 
@@ -1366,6 +1300,8 @@ With 12.75 m of embedment, the closed-ended pile runs 0.45 m in diameter. Ground
 Down to 2.25 m the pile is cased — zero shaft friction there — through fill of unit weight 18 kN/m3. Beneath it the 5 m of sand (19.5 kN/m3) sits atop 5.5 m of clay (18.5 kN/m3). Shaft coefficients: beta = 0.36 for the sand and 0.32 for the clay. Toe coefficient: Nt = 10. Capacity margins use FS 2.
 
 Quantify q_shaft_kn, q_toe_kn, and q_all_kn — the kN resistance set. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per layer, with σ′v at the mid-depth of the whole sand layer and of the whole clay layer (do not split a layer at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1376,11 +1312,10 @@ Quantify q_shaft_kn, q_toe_kn, and q_all_kn — the kN resistance set. Neglect g
 | `q_all_kn` | 417.704 | kN | ±2 % |
 
 ---
-
 ### PL-305-85b4e498fb48
 
-- Template: `PL-305`; family: `pile_v02.cased_three_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-305`; family: `pile_v02.cased_three_layer`
+- Source: published_example
 
 **Problem**
 
@@ -1389,6 +1324,8 @@ Toe depth 10.5 m; diameter 0.45 m; installation by driving. The monitoring well 
 Shaft friction is discounted over the 1.5 m of casing; that fill weighs 16 kN/m3. Beneath it the strata run sand for 4 m at 19 kN/m3, then clay for 5 m at 16.5 kN/m3. Adopt beta = 0.45 for the sand and 0.37 for the clay; take the toe coefficient Nt = 17. FS = 3 governs the allowable capacity.
 
 Quantify q_shaft_kn, q_toe_kn, and q_all_kn — the kN resistance set. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per layer, with σ′v at the mid-depth of the whole sand layer and of the whole clay layer (do not split a layer at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1399,17 +1336,18 @@ Quantify q_shaft_kn, q_toe_kn, and q_all_kn — the kN resistance set. Neglect g
 | `q_all_kn` | 214.12 | kN | ±2 % |
 
 ---
-
 ### PL-305-911626e2ff27
 
-- Template: `PL-305`; family: `pile_v02.cased_three_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-305`; family: `pile_v02.cased_three_layer`
+- Source: published_example
 
 **Problem**
 
 Report q_shaft_kn, q_toe_kn, and q_all_kn — the kN resistance set for the profile below.
 
 Driven to 17 m, the closed-ended pile measures 0.6 m in diameter. A casing over the top 2 m means that length contributes no shaft friction, though the 17 kN/m3 fill there still loads the column. Beneath it the sequence runs 7.5 m of sand (18.5 kN/m3) then 7.5 m of clay (17 kN/m3). Nt is 17; take beta = 0.37 in the sand and 0.4 in the clay along the shaft. Groundwater stands 2 m down. Capacity margins use FS 2. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per layer, with σ′v at the mid-depth of the whole sand layer and of the whole clay layer (do not split a layer at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1420,11 +1358,10 @@ Driven to 17 m, the closed-ended pile measures 0.6 m in diameter. A casing over 
 | `q_all_kn` | 898.745 | kN | ±2 % |
 
 ---
-
 ### PL-305-b311e19ae551
 
-- Template: `PL-305`; family: `pile_v02.cased_three_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-305`; family: `pile_v02.cased_three_layer`
+- Source: published_example
 
 **Problem**
 
@@ -1433,6 +1370,8 @@ With 14.75 m of embedment, the closed-ended pile runs 0.45 m in diameter.
 A sleeve extends 1.75 m down, cancelling shaft friction there; the enclosed fill weighs 17.5 kN/m3. Beneath it the profile pairs 5.5 m of 18.5 kN/m3 sand with 7.5 m of 16.5 kN/m3 clay below. Adopt a sand beta of 0.33 and a clay beta of 0.35; take the toe coefficient Nt = 16. Boring logs place the water table 2.5 m below the surface. Capacity margins use FS 3.
 
 Evaluate in kN the shaft term q_shaft_kn, the toe term q_toe_kn, and the allowable q_all_kn. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per layer, with σ′v at the mid-depth of the whole sand layer and of the whole clay layer (do not split a layer at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1443,11 +1382,10 @@ Evaluate in kN the shaft term q_shaft_kn, the toe term q_toe_kn, and the allowab
 | `q_all_kn` | 305.385 | kN | ±2 % |
 
 ---
-
 ### PL-306-37552ddc9141
 
-- Template: `PL-306`; family: `pile_v02.adequacy_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-306`; family: `pile_v02.adequacy_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -1457,6 +1395,8 @@ The profile is 5 m of sand with a unit weight of 18 kN/m3 over 5.5 m of clay at 
 
 Evaluate the allowable axial capacity q_all_kn (kN) with the verdict: adequate or not for the applied load. Neglect group effects and soil setup.
 
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -1465,17 +1405,18 @@ Evaluate the allowable axial capacity q_all_kn (kN) with the verdict: adequate o
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PL-306-405e3844d1fd
 
-- Template: `PL-306`; family: `pile_v02.adequacy_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-306`; family: `pile_v02.adequacy_verdict`
+- Source: published_example
 
 **Problem**
 
 Report q_all_kn, the allowable axial capacity in kN, plus a verdict on adequacy under the applied load for the profile below.
 
 Pile geometry: 0.6 m diameter, 13 m embedment, driven closed-ended. The sequence runs 6 m of sand (18.5 kN/m3) then 7 m of clay (17 kN/m3). The calculation uses beta = 0.35 for the sand and 0.4 for the clay plus a toe value Nt = 10. Groundwater stabilises 2 m below grade. An axial service load of 192.12 kN arrives at the pile head; FS = 2.5 governs. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1485,11 +1426,10 @@ Pile geometry: 0.6 m diameter, 13 m embedment, driven closed-ended. The sequence
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### PL-306-425f4aaddef5
 
-- Template: `PL-306`; family: `pile_v02.adequacy_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-306`; family: `pile_v02.adequacy_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -1499,6 +1439,8 @@ The profile pairs 7.5 m of 19.5 kN/m3 sand with 7.5 m of 18.5 kN/m3 clay below. 
 
 Evaluate the allowable axial capacity q_all_kn (kN) with the verdict: adequate or not for the applied load. Neglect group effects and soil setup.
 
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -1507,11 +1449,10 @@ Evaluate the allowable axial capacity q_all_kn (kN) with the verdict: adequate o
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PL-306-875d75e63016
 
-- Template: `PL-306`; family: `pile_v02.adequacy_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-306`; family: `pile_v02.adequacy_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -1521,6 +1462,8 @@ The log shows sand to 6 m (18 kN/m3) over clay running 5.5 m (18 kN/m3). With Nt
 
 Quantify the pile verdict — adequate or not — plus q_all_kn, the allowable capacity (kN). Neglect group effects and soil setup.
 
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -1529,17 +1472,18 @@ Quantify the pile verdict — adequate or not — plus q_all_kn, the allowable c
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PL-306-a974953a1e26
 
-- Template: `PL-306`; family: `pile_v02.adequacy_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-306`; family: `pile_v02.adequacy_verdict`
+- Source: published_example
 
 **Problem**
 
 The profile pairs 7.5 m of 18.5 kN/m3 sand with 9.5 m of 17 kN/m3 clay below. Use beta = 0.34 for the sand and 0.29 for the clay, with a toe bearing coefficient Nt of 14. 869.83 kN of service demand meets a required safety factor of 3. Water level in standpipes settles at 3.5 m. A single pile, 0.5 m in diameter, is driven to an embedment of 17 m.
 
 Find q_all_kn, the allowable axial capacity in kN, plus a verdict on adequacy under the applied load. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1549,17 +1493,18 @@ Find q_all_kn, the allowable axial capacity in kN, plus a verdict on adequacy un
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PL-306-aa8198a83580
 
-- Template: `PL-306`; family: `pile_v02.adequacy_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-306`; family: `pile_v02.adequacy_verdict`
+- Source: published_example
 
 **Problem**
 
 The log shows sand to 5 m (18.5 kN/m3) over clay running 10 m (18 kN/m3). Shaft coefficients: sand beta 0.31 and clay beta 0.34. Toe coefficient: Nt = 17. The pile must carry an axial service load of 864.11 kN at a factor of safety of 3. Below 1.5 m, the deposit is submerged. A single pile, 0.5 m in diameter, is driven to an embedment of 15 m.
 
 Find q_all_kn in kN together with the adequacy verdict under the applied load. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1569,17 +1514,18 @@ Find q_all_kn in kN together with the adequacy verdict under the applied load. N
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PL-306-e46ce85453ae
 
-- Template: `PL-306`; family: `pile_v02.adequacy_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-306`; family: `pile_v02.adequacy_verdict`
+- Source: published_example
 
 **Problem**
 
 Report the allowable axial capacity q_all_kn (kN) with the verdict: adequate or not for the applied load for the profile below.
 
 A closed-ended driven pile 0.45 m in diameter is embedded 11.5 m below the ground surface. The strata run sand for 5 m at 19.5 kN/m3, then clay for 6.5 m at 18 kN/m3. Use beta = 0.43 in the sand and 0.4 in the clay, with a toe bearing coefficient Nt of 9. Groundwater sits at 1.5 m on the logs. The pile must carry an axial service load of 194.61 kN at a factor of safety of 2.5. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1589,17 +1535,18 @@ A closed-ended driven pile 0.45 m in diameter is embedded 11.5 m below the groun
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### PL-306-eab624dd584b
 
-- Template: `PL-306`; family: `pile_v02.adequacy_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-306`; family: `pile_v02.adequacy_verdict`
+- Source: published_example
 
 **Problem**
 
 Report the pile's allowable axial capacity q_all_kn in kN and a pass-or-fail verdict against the applied load for the profile below.
 
 The pile — driven, closed-ended, 0.55 m in diameter — reaches 12 m deep. The stratigraphy stacks 5 m of 20 kN/m3 sand above 7 m of 18 kN/m3 clay. With Nt = 11 at the toe, adopt a sand beta of 0.42 and a clay beta of 0.4. Drilling met groundwater at 2 m. Under service conditions 626.55 kN of axial load applies, checked at FS = 2.5. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1609,17 +1556,18 @@ The pile — driven, closed-ended, 0.55 m in diameter — reaches 12 m deep. The
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PL-306-eb5cafe0a702
 
-- Template: `PL-306`; family: `pile_v02.adequacy_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-306`; family: `pile_v02.adequacy_verdict`
+- Source: published_example
 
 **Problem**
 
 Report the allowable axial capacity q_all_kn in kN, and the verdict — whether the pile is adequate for the applied load for the profile below.
 
 With 12 m of embedment, the closed-ended pile runs 0.45 m in diameter. The sequence runs 4 m of sand (17.5 kN/m3) then 8 m of clay (18.5 kN/m3). Design values are beta = 0.31 for the sand and 0.25 for the clay; Nt equals 9. Boring logs place the water table 5 m below the surface. Axial demand is 344.35 kN at working load, with 2 as the factor of safety. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1629,11 +1577,10 @@ With 12 m of embedment, the closed-ended pile runs 0.45 m in diameter. The seque
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### PL-307-33dbab3c6566
 
-- Template: `PL-307`; family: `pile_v02.required_embedment`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-307`; family: `pile_v02.required_embedment`
+- Source: published_example
 
 **Problem**
 
@@ -1643,6 +1590,8 @@ A 1.6 m blanket of soft fill at 18 kN/m3 rests on sand of unit weight 18.5 kN/m3
 
 Evaluate l_req_m — the embedment needed, m units. Neglect group effects and soil setup.
 
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -1650,17 +1599,18 @@ Evaluate l_req_m — the embedment needed, m units. Neglect group effects and so
 | `l_req_m` | 12.2274 | m | ±2 % |
 
 ---
-
 ### PL-307-596388eb8274
 
-- Template: `PL-307`; family: `pile_v02.required_embedment`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-307`; family: `pile_v02.required_embedment`
+- Source: published_example
 
 **Problem**
 
 Report the embedment length that suffices, l_req_m, in m for the profile below.
 
 A driven pile 0.45 m in diameter must carry an allowable axial load of 500 kN at a factor of safety of 2; its embedment is to be selected. The upper 1.4 m is a soft clayey fill of unit weight 16 kN/m3; below it a clean sand of unit weight 19 kN/m3 extends to depth. Carry beta = 0.24 for the fill and 0.4 for the sand into the shaft resistance and Nt = 20 into the toe. Groundwater sits at 1.5 m on the logs. Neglect group effects and soil setup.
+
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
 
 **Answer**
 
@@ -1669,11 +1619,10 @@ A driven pile 0.45 m in diameter must carry an allowable axial load of 500 kN at
 | `l_req_m` | 13.7471 | m | ±2 % |
 
 ---
-
 ### PL-307-72ad55de14b3
 
-- Template: `PL-307`; family: `pile_v02.required_embedment`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-307`; family: `pile_v02.required_embedment`
+- Source: published_example
 
 **Problem**
 
@@ -1683,6 +1632,8 @@ The fill blanket — 1.4 m, 16.5 kN/m3 — overlies sand of 18 kN/m3 with no bas
 
 Evaluate the shortest adequate embedment l_req_m, in m. Neglect group effects and soil setup.
 
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -1690,11 +1641,10 @@ Evaluate the shortest adequate embedment l_req_m, in m. Neglect group effects an
 | `l_req_m` | 16.3313 | m | ±2 % |
 
 ---
-
 ### PL-307-91cb8af1fda3
 
-- Template: `PL-307`; family: `pile_v02.required_embedment`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-307`; family: `pile_v02.required_embedment`
+- Source: published_example
 
 **Problem**
 
@@ -1704,6 +1654,8 @@ Fill to 1.6 m (17 kN/m3), then sand at 18.5 kN/m3 continuing beyond any candidat
 
 Quantify a single dimension: the required embedment l_req_m in m. Neglect group effects and soil setup.
 
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -1711,11 +1663,10 @@ Quantify a single dimension: the required embedment l_req_m in m. Neglect group 
 | `l_req_m` | 20.2515 | m | ±2 % |
 
 ---
-
 ### PL-307-b5905593717d
 
-- Template: `PL-307`; family: `pile_v02.required_embedment`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-307`; family: `pile_v02.required_embedment`
+- Source: published_example
 
 **Problem**
 
@@ -1725,6 +1676,8 @@ A 1.4 m blanket of soft fill at 17 kN/m3 rests on sand of unit weight 18 kN/m3 r
 
 Evaluate l_req_m — the embedment needed, m units. Neglect group effects and soil setup.
 
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -1732,11 +1685,10 @@ Evaluate l_req_m — the embedment needed, m units. Neglect group effects and so
 | `l_req_m` | 27.698 | m | ±2 % |
 
 ---
-
 ### PL-307-d3fb2b07e70c
 
-- Template: `PL-307`; family: `pile_v02.required_embedment`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-307`; family: `pile_v02.required_embedment`
+- Source: published_example
 
 **Problem**
 
@@ -1746,6 +1698,8 @@ Soft clayey fill occupies the top 1 m at 16 kN/m3; clean sand at 19 kN/m3 contin
 
 Evaluate the embedment required of the pile, l_req_m (m). Neglect group effects and soil setup.
 
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -1753,11 +1707,10 @@ Evaluate the embedment required of the pile, l_req_m (m). Neglect group effects 
 | `l_req_m` | 15.2176 | m | ±2 % |
 
 ---
-
 ### PL-307-ea8a5786f64c
 
-- Template: `PL-307`; family: `pile_v02.required_embedment`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-307`; family: `pile_v02.required_embedment`
+- Source: published_example
 
 **Problem**
 
@@ -1767,6 +1720,8 @@ Soft clayey fill occupies the top 1.6 m at 17 kN/m3; clean sand at 20 kN/m3 cont
 
 Evaluate the embedment required of the pile, l_req_m (m). Neglect group effects and soil setup.
 
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -1774,11 +1729,10 @@ Evaluate the embedment required of the pile, l_req_m (m). Neglect group effects 
 | `l_req_m` | 14.7938 | m | ±2 % |
 
 ---
-
 ### PL-307-ee55b164b049
 
-- Template: `PL-307`; family: `pile_v02.required_embedment`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-307`; family: `pile_v02.required_embedment`
+- Source: published_example
 
 **Problem**
 
@@ -1788,6 +1742,8 @@ Borings log 1 m of soft fill (unit weight 17.5 kN/m3) over a deep clean sand at 
 
 Evaluate l_req_m — the embedment needed, m units. Neglect group effects and soil setup.
 
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -1795,11 +1751,10 @@ Evaluate l_req_m — the embedment needed, m units. Neglect group effects and so
 | `l_req_m` | 19.5019 | m | ±2 % |
 
 ---
-
 ### PL-307-f2ab5d1e61ba
 
-- Template: `PL-307`; family: `pile_v02.required_embedment`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-307`; family: `pile_v02.required_embedment`
+- Source: published_example
 
 **Problem**
 
@@ -1809,6 +1764,8 @@ Borings log 1.4 m of soft fill (unit weight 16.5 kN/m3) over a deep clean sand a
 
 Quantify in m, the required embedment l_req_m of the pile. Neglect group effects and soil setup.
 
+Evaluate β·σ′v once per stratum, with σ′v at the mid-depth of the whole stratum (do not split a stratum at the water table), and evaluate the toe term with σ′v at the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -1816,11 +1773,10 @@ Quantify in m, the required embedment l_req_m of the pile. Neglect group effects
 | `l_req_m` | 13.7439 | m | ±2 % |
 
 ---
-
 ### PL-308-1ae2f9801b22
 
-- Template: `PL-308`; family: `pile_v02.us_distractors`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-308`; family: `pile_v02.us_distractors`
+- Source: published_example
 
 **Problem**
 
@@ -1836,11 +1792,10 @@ Find the pile capacities q_ult_kips (ultimate) and q_all_kips (allowable), state
 | `q_all_kips` | 116.828 | kips | ±2 % |
 
 ---
-
 ### PL-308-2b1e59fc8081
 
-- Template: `PL-308`; family: `pile_v02.us_distractors`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-308`; family: `pile_v02.us_distractors`
+- Source: published_example
 
 **Problem**
 
@@ -1856,11 +1811,10 @@ Find q_ult_kips together with q_all_kips — the ultimate and allowable axial ca
 | `q_all_kips` | 229.895 | kips | ±2 % |
 
 ---
-
 ### PL-308-766749e684e1
 
-- Template: `PL-308`; family: `pile_v02.us_distractors`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-308`; family: `pile_v02.us_distractors`
+- Source: published_example
 
 **Problem**
 
@@ -1876,11 +1830,10 @@ Find the pile capacities q_ult_kips (ultimate) and q_all_kips (allowable), state
 | `q_all_kips` | 143.616 | kips | ±2 % |
 
 ---
-
 ### PL-308-7890c214b1f3
 
-- Template: `PL-308`; family: `pile_v02.us_distractors`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-308`; family: `pile_v02.us_distractors`
+- Source: published_example
 
 **Problem**
 
@@ -1896,11 +1849,10 @@ Find q_ult_kips together with q_all_kips — the ultimate and allowable axial ca
 | `q_all_kips` | 100.18 | kips | ±2 % |
 
 ---
-
 ### PL-308-ac73a8c09f2f
 
-- Template: `PL-308`; family: `pile_v02.us_distractors`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-308`; family: `pile_v02.us_distractors`
+- Source: published_example
 
 **Problem**
 
@@ -1918,11 +1870,10 @@ Quantify kips figures for the ultimate q_ult_kips and the allowable q_all_kips. 
 | `q_all_kips` | 156.589 | kips | ±2 % |
 
 ---
-
 ### PL-308-b618b85011de
 
-- Template: `PL-308`; family: `pile_v02.us_distractors`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-308`; family: `pile_v02.us_distractors`
+- Source: published_example
 
 **Problem**
 
@@ -1938,11 +1889,10 @@ The driven pile is 1 ft in diameter and 30 ft deep at the toe. Sand of 120 pcf u
 | `q_all_kips` | 49.0088 | kips | ±2 % |
 
 ---
-
 ### PL-308-bf02b99d250e
 
-- Template: `PL-308`; family: `pile_v02.us_distractors`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-308`; family: `pile_v02.us_distractors`
+- Source: published_example
 
 **Problem**
 
@@ -1960,11 +1910,10 @@ Quantify q_ult_kips with q_all_kips — ultimate then allowable, in kip units. N
 | `q_all_kips` | 122.463 | kips | ±2 % |
 
 ---
-
 ### PL-308-bfae506779fa
 
-- Template: `PL-308`; family: `pile_v02.us_distractors`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-308`; family: `pile_v02.us_distractors`
+- Source: published_example
 
 **Problem**
 
@@ -1982,11 +1931,10 @@ Quantify q_ult_kips together with q_all_kips — the ultimate and allowable axia
 | `q_all_kips` | 93.9533 | kips | ±2 % |
 
 ---
-
 ### PL-308-dffffd9fa88e
 
-- Template: `PL-308`; family: `pile_v02.us_distractors`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `PL-308`; family: `pile_v02.us_distractors`
+- Source: published_example
 
 **Problem**
 
@@ -2002,11 +1950,10 @@ Find the pile capacities q_ult_kips (ultimate) and q_all_kips (allowable), state
 | `q_all_kips` | 64.4272 | kips | ±2 % |
 
 ---
-
 ### T4P-PL-01-3a7aa9f4910a
 
-- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2015,6 +1962,8 @@ Wanted: the limit shaft resistance Q_shaft, the ultimate base resistance Q_base 
 First 15 m: soft NC clay, γ_sat 16.8 kN/m³, s_u/σ′v 0.27, C_c 0.53. Then comes stiff clay (s_u = 0.7 σ′v, γ_sat = 19.1 kN/m³) past the base. Critical-state friction: 33°. Minimum residual friction: 20°. Both apply to either clay. Pore water is hydrostatic from a phreatic level at grade. Water weighs 9.81 kN/m³. The rig will drill to 18 m and cast a shaft of 1.3 m diameter.
 
 Use the Purdue (PPDM) drilled-shaft α of Chakraborty et al. (2013), from s_u/σ′v, σ′v/pA with pA = 100 kPa, and φc − φr,min. Shaft friction per slice is α times s_u, on 1 m slices, each evaluated at its mid-depth, and q_b = 9.6 s_u with s_u at the base. Neglect group effects and soil setup.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa.
 
 **Answer**
 
@@ -2025,11 +1974,10 @@ Use the Purdue (PPDM) drilled-shaft α of Chakraborty et al. (2013), from s_u/σ
 | `Q_ult` | 2301.16 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-01-6659d44c4adf
 
-- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2037,6 +1985,8 @@ The rig will drill to 15 m and cast a shaft of 1.2 m diameter.
 Stratigraphy begins with soft NC clay to 13 m: s_u = 0.29 σ′v, γ_sat = 16.7 kN/m³, C_c = 0.51. Under that sits stiff clay whose strength ratio is 0.85 and whose saturated unit weight is 18.9 kN/m³. Laboratory shearing puts φc at 34° and φr,min at 28°, the same in both layers. Free water lies at grade, and pore pressure grows hydrostatically downward. γ_w is 9.81 kN/m³.
 
 Neglect group effects and soil setup. Work the shaft in 1 m slices, each evaluated at its mid-depth, with q_s = α s_u and the Purdue (PPDM) drilled-shaft α of Chakraborty et al. (2013), from s_u/σ′v, σ′v/pA with pA = 100 kPa, and φc − φr,min. Use q_b = 9.6 s_u with s_u at the base. State the side capacity Q_shaft, the toe capacity Q_base and the total Q_ult of the shaft, in kN.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa.
 
 **Answer**
 
@@ -2047,11 +1997,10 @@ Neglect group effects and soil setup. Work the shaft in 1 m slices, each evaluat
 | `Q_ult` | 2055.91 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-01-9f6687ef3ef6
 
-- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2060,6 +2009,8 @@ Work the shaft in 1 m slices, each evaluated at its mid-depth, with q_s = α s_u
 Augering will form a straight shaft 1.4 m across and 15 m deep. The site is waterlogged: the phreatic surface coincides with the ground surface. γ_w is 9.81 kN/m³. Stratigraphy begins with soft NC clay to 12 m: s_u = 0.28 σ′v, γ_sat = 17.4 kN/m³, C_c = 0.51. The lower stratum, stiff clay, has s_u/σ′v of 0.7 and weighs 19.6 kN/m³. Ring-shear and triaxial tests give a critical-state angle of 33° and a minimum residual angle of 23° for both clays.
 
 Compute the ultimate side, end and total resistances of the drilled shaft as Q_shaft, Q_base and Q_ult in kN.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa.
 
 **Answer**
 
@@ -2070,11 +2021,10 @@ Compute the ultimate side, end and total resistances of the drilled shaft as Q_s
 | `Q_ult` | 2359.84 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-01-a231c04daf6f
 
-- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2083,6 +2033,8 @@ Under the site lie 14 m of soft clay whose undrained strength is 0.33 times σ�
 Augering will form a straight shaft 1.1 m across and 19 m deep. Work the shaft in 1 m slices, each evaluated at its mid-depth, with q_s = α s_u and the Purdue (PPDM) drilled-shaft α of Chakraborty et al. (2013), from s_u/σ′v, σ′v/pA with pA = 100 kPa, and φc − φr,min. Use q_b = 9.6 s_u with s_u at the base.
 
 Determine three values in kN: Q_shaft for the side, Q_base for the toe, and Q_ult for both together. Neglect group effects and soil setup.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa.
 
 **Answer**
 
@@ -2093,11 +2045,10 @@ Determine three values in kN: Q_shaft for the side, Q_base for the toe, and Q_ul
 | `Q_ult` | 1947.22 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-01-a4d65f3aec08
 
-- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2105,6 +2056,8 @@ The rig will drill to 18 m and cast a shaft of 1.3 m diameter.
 Stratigraphy begins with soft NC clay to 15 m: s_u = 0.34 σ′v, γ_sat = 15.9 kN/m³, C_c = 1.01. The lower stratum, stiff clay, has s_u/σ′v of 0.55 and weighs 20 kN/m³. The two clays share φc = 28°; their minimum residual friction angle is 20°. Because the site floods each season, put groundwater at the surface. Use 9.81 kN/m³ for water.
 
 Neglect group effects and soil setup. Work the shaft in 1 m slices, each evaluated at its mid-depth, with q_s = α s_u and the Purdue (PPDM) drilled-shaft α of Chakraborty et al. (2013), from s_u/σ′v, σ′v/pA with pA = 100 kPa, and φc − φr,min. Use q_b = 9.6 s_u with s_u at the base. State in kN the shaft resistance (Q_shaft), the base resistance (Q_base) and the ultimate resistance (Q_ult).
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa.
 
 **Answer**
 
@@ -2115,11 +2068,10 @@ Neglect group effects and soil setup. Work the shaft in 1 m slices, each evaluat
 | `Q_ult` | 2159.35 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-01-b78ed5ad73be
 
-- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2128,6 +2080,8 @@ Wanted: the limit shaft resistance Q_shaft, the ultimate base resistance Q_base 
 Stratigraphy begins with soft NC clay to 15 m: s_u = 0.32 σ′v, γ_sat = 17 kN/m³, C_c = 0.63. Deeper down the clay is stiff: γ_sat 19.6 kN/m³, s_u/σ′v 0.6. Take φc = 32° and φr,min = 20° throughout. Free water lies at grade, and pore pressure grows hydrostatically downward. Take γ_w = 9.81 kN/m³. Augering will form a straight shaft 1.4 m across and 20 m deep.
 
 Split the shaft into 1 m slices, each evaluated at its mid-depth, and take the Purdue (PPDM) drilled-shaft α of Chakraborty et al. (2013), from s_u/σ′v, σ′v/pA with pA = 100 kPa, and φc − φr,min; then q_s = α s_u. For the base use q_b = 9.6 s_u with s_u at the base. Neglect group effects and soil setup.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa.
 
 **Answer**
 
@@ -2138,11 +2092,10 @@ Split the shaft into 1 m slices, each evaluated at its mid-depth, and take the P
 | `Q_ult` | 3012.72 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-01-d55765c4beee
 
-- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2151,6 +2104,8 @@ Wanted: the ultimate side, end and total resistances of the drilled shaft as Q_s
 Vane tests in the upper 11 m of soft clay give s_u ≈ 0.35 σ′v; that clay weighs 16.8 kN/m³ saturated, and consolidation tests report C_c = 0.98. The lower stratum, stiff clay, has s_u/σ′v of 0.5 and weighs 20.4 kN/m³. For each clay φc is 32° and the lowest residual angle is 19°. Groundwater stands at ground level; pore pressures are hydrostatic. γ_w is 9.81 kN/m³. A bored cast-in-place shaft, 1.3 m in diameter, is taken 16 m below the surface.
 
 Take the Purdue (PPDM) drilled-shaft α of Chakraborty et al. (2013), from s_u/σ′v, σ′v/pA with pA = 100 kPa, and φc − φr,min, and q_s = α s_u on 1 m slices, each evaluated at its mid-depth; take q_b = 9.6 s_u with s_u at the base. Neglect group effects and soil setup.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa.
 
 **Answer**
 
@@ -2161,11 +2116,10 @@ Take the Purdue (PPDM) drilled-shaft α of Chakraborty et al. (2013), from s_u/�
 | `Q_ult` | 1846.87 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-01-e023ef3150cf
 
-- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2173,6 +2127,8 @@ The design calls for a drilled shaft of diameter 1.2 m with its base at 16 m dep
 Vane tests in the upper 14 m of soft clay give s_u ≈ 0.31 σ′v; that clay weighs 15.9 kN/m³ saturated, and consolidation tests report C_c = 0.75. Beneath, a stiff clay continues past the toe: strength ratio 0.8, saturated weight 18.8 kN/m³. Ring-shear and triaxial tests give a critical-state angle of 34° and a minimum residual angle of 29° for both clays. The site is waterlogged: the phreatic surface coincides with the ground surface. Take γ_w = 9.81 kN/m³.
 
 Neglect group effects and soil setup. Method: 1 m slices, each evaluated at its mid-depth; α is the Purdue (PPDM) drilled-shaft α of Chakraborty et al. (2013), from s_u/σ′v, σ′v/pA with pA = 100 kPa, and φc − φr,min; side shear α s_u; end bearing q_b = 9.6 s_u with s_u at the base. State in kN the shaft resistance (Q_shaft), the base resistance (Q_base) and the ultimate resistance (Q_ult).
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa.
 
 **Answer**
 
@@ -2183,11 +2139,10 @@ Neglect group effects and soil setup. Method: 1 m slices, each evaluated at its 
 | `Q_ult` | 2013.78 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-01-eb1e4634c3d1
 
-- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-01`; family: `v04_public.pile_axial.clay_slices`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2195,6 +2150,8 @@ The rig will drill to 15 m and cast a shaft of 1.1 m diameter.
 The top 12 m is soft normally consolidated clay (γ_sat = 16.1 kN/m³, s_u/σ′v = 0.35, C_c = 0.65). Deeper down the clay is stiff: γ_sat 20 kN/m³, s_u/σ′v 0.55. Friction angles for both clays: critical state 33°, minimum residual 19°. The water table is at the ground surface, with hydrostatic pore pressure below. Water weighs 9.81 kN/m³.
 
 Neglect group effects and soil setup. Use the Purdue (PPDM) drilled-shaft α of Chakraborty et al. (2013), from s_u/σ′v, σ′v/pA with pA = 100 kPa, and φc − φr,min. Shaft friction per slice is α times s_u, on 1 m slices, each evaluated at its mid-depth, and q_b = 9.6 s_u with s_u at the base. State in kN the shaft resistance (Q_shaft), the base resistance (Q_base) and the ultimate resistance (Q_ult).
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa.
 
 **Answer**
 
@@ -2205,11 +2162,10 @@ Neglect group effects and soil setup. Use the Purdue (PPDM) drilled-shaft α of 
 | `Q_ult` | 1228.71 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-02-002d14cef5fa
 
-- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2218,6 +2174,8 @@ Wanted: Q_base and Q_shaft, then Q_ult as their sum and Q_allow at the stated fa
 Borings log dense sand from grade to 4 m (γ 22.8 kN/m³; D_R 85 %; K0 0.49; φc 33°). A soft clay layer, normally consolidated, follows between 4 and 9.5 m (s_u = 0.22 σ′v; γ 15.9 kN/m³; φc 31°; φr,min 23°). From 9.5 m down the profile reverts to the same sand. Water was struck at 1 m and rose no further. The unit weight of water is 9.81 kN/m³. Foundation element: drilled pier, 1.2 m in diameter, toe level 14.5 m below grade. Ultimate resistance is to be divided by 3 for the working value.
 
 Compute α by α for drilled shafts in clay by Chakraborty et al. (2013), the Purdue method (pA = 100 kPa) and use α s_u along the clay; in the sand q_s = K σ′v tan φc, K from the Purdue relation in K0, D_R and σ′v/pA; for end bearing, q_b = 62 (D_R/100)^1.83 (σ′h/pA)^0.4 pA with σ′h = K0 σ′v at the base. Then split each layer at the water table where the table cuts it, and take each part at its own mid-depth. Neglect group effects and soil setup.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa. Purdue K in the sand: K = K0·exp(−0.3√(K0 − 0.4))·0.67·exp{(D_R/100)·[1.5 − 0.35 ln(σ′v/p_A)]}, with D_R in percent.
 
 **Answer**
 
@@ -2229,11 +2187,10 @@ Compute α by α for drilled shafts in clay by Chakraborty et al. (2013), the Pu
 | `Q_allow` | 2361.69 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-02-0e86bf5d47ba
 
-- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2242,6 +2199,8 @@ In the clay q_s = α s_u with α for drilled shafts in clay by Chakraborty et al
 Concrete fills a straight-sided bore of 1.1 m diameter down to 14 m. Water was struck at 3 m and rose no further. Unit weight of water: 9.81 kN/m³. The shaft first passes 8.5 m of soft clay (normally consolidated; s_u = 0.29 σ′v; γ 17.1 kN/m³ both above and below the water; φc 33°, φr,min 19°). It overlies dense sand of unit weight 22 kN/m³, relative density 68 %, K0 0.49 and critical-state angle 31°. The owner's criterion is FS = 2.5 against the ultimate load.
 
 Compute in kilonewtons Q_base, Q_shaft, Q_ult and the allowable Q_allow.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa. Purdue K in the sand: K = K0·exp(−0.3√(K0 − 0.4))·0.67·exp{(D_R/100)·[1.5 − 0.35 ln(σ′v/p_A)]}, with D_R in percent.
 
 **Answer**
 
@@ -2253,11 +2212,10 @@ Compute in kilonewtons Q_base, Q_shaft, Q_ult and the allowable Q_allow.
 | `Q_allow` | 1643.42 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-02-395db10c6c0c
 
-- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2265,6 +2223,8 @@ A bored cast-in-place shaft, 1.2 m in diameter, is taken 13 m below the surface.
 Clay of soft consistency, normally consolidated, extends 10 m down with strength ratio 0.26, a single unit weight of 16.8 kN/m³, φc = 31° and φr,min = 23°. CPT soundings classify the lower layer as dense sand, D_R 77 %, with K0 0.48, φc 34° and unit weight 20.1 kN/m³. Groundwater stands 1.5 m below the ground surface. For pore water take 9.81 kN/m³.
 
 Neglect group effects and soil setup. In the clay q_s = α s_u with α for drilled shafts in clay by Chakraborty et al. (2013), the Purdue method (pA = 100 kPa); in the sand q_s = K σ′v tan φc, K from the Purdue relation in K0, D_R and σ′v/pA. For the base use q_b = 62 (D_R/100)^1.83 (σ′h/pA)^0.4 pA with σ′h = K0 σ′v at the base; split each layer at the water table where the table cuts it, and take each part at its own mid-depth. State the base resistance (Q_base), shaft resistance (Q_shaft), their total (Q_ult) and the allowable load (Q_allow), all in kN.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa. Purdue K in the sand: K = K0·exp(−0.3√(K0 − 0.4))·0.67·exp{(D_R/100)·[1.5 − 0.35 ln(σ′v/p_A)]}, with D_R in percent.
 
 **Answer**
 
@@ -2276,11 +2236,10 @@ Neglect group effects and soil setup. In the clay q_s = α s_u with α for drill
 | `Q_allow` | 1524.77 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-02-62bbc647a2f5
 
-- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2288,6 +2247,8 @@ Drilled shaft: diameter 1.2 m, base 14 m beneath level ground. The allowable loa
 Sand, medium dense, makes up the first 3 m, with relative density 55 %, at-rest coefficient 0.5, φc 30° and a single unit weight of 19.4 kN/m³. Interbedded below is soft NC clay, 8.5 m thick, reaching 11.5 m (γ 16.2 kN/m³, strength ratio 0.22, critical-state 33°, residual minimum 24°). The bearing layer below 11.5 m is that same sand again. Water was struck at 1.5 m and rose no further. Use 9.81 kN/m³ for water.
 
 Neglect group effects and soil setup. In the clay q_s = α s_u with α for drilled shafts in clay by Chakraborty et al. (2013), the Purdue method (pA = 100 kPa); in the sand q_s = K σ′v tan φc, K from the Purdue relation in K0, D_R and σ′v/pA. For the base use q_b = 62 (D_R/100)^1.83 (σ′h/pA)^0.4 pA with σ′h = K0 σ′v at the base; split each layer at the water table where the table cuts it, and take each part at its own mid-depth. State Q_base and Q_shaft, then Q_ult as their sum and Q_allow at the stated factor, each in kN.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa. Purdue K in the sand: K = K0·exp(−0.3√(K0 − 0.4))·0.67·exp{(D_R/100)·[1.5 − 0.35 ln(σ′v/p_A)]}, with D_R in percent.
 
 **Answer**
 
@@ -2299,11 +2260,10 @@ Neglect group effects and soil setup. In the clay q_s = α s_u with α for drill
 | `Q_allow` | 968.63 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-02-6b0a4515aa77
 
-- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2311,6 +2271,8 @@ Hydrostatic groundwater from 3 m below grade. For pore water take 9.81 kN/m³. T
 Ultimate resistance is to be divided by 2.5 for the working value. The rig will drill to 17.5 m and cast a shaft of 1 m diameter.
 
 To find: Q_base, Q_shaft, Q_ult and Q_allow in kN: base, shaft, ultimate and allowable load. Side shear in the clay is α s_u, taking α for drilled shafts in clay by Chakraborty et al. (2013), the Purdue method (pA = 100 kPa); in the sand q_s = K σ′v tan φc, K from the Purdue relation in K0, D_R and σ′v/pA. End bearing: q_b = 62 (D_R/100)^1.83 (σ′h/pA)^0.4 pA with σ′h = K0 σ′v at the base. Also split each layer at the water table where the table cuts it, and take each part at its own mid-depth. Neglect group effects and soil setup.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa. Purdue K in the sand: K = K0·exp(−0.3√(K0 − 0.4))·0.67·exp{(D_R/100)·[1.5 − 0.35 ln(σ′v/p_A)]}, with D_R in percent.
 
 **Answer**
 
@@ -2322,11 +2284,10 @@ To find: Q_base, Q_shaft, Q_ult and Q_allow in kN: base, shaft, ultimate and all
 | `Q_allow` | 1808.16 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-02-7002c74d651e
 
-- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2334,6 +2295,8 @@ The rig will drill to 15.5 m and cast a shaft of 1.2 m diameter. A global factor
 A dense sand layer 4 m thick caps the site (one γ of 20.4 kN/m³, D_R 77 %, K0 0.49, φc 33°). A soft clay layer, normally consolidated, follows between 4 and 10.5 m (s_u = 0.27 σ′v; γ 15.9 kN/m³; φc 31°; φr,min 25°). Past 10.5 m the borings re-enter the top sand, with identical properties. Groundwater stands 2.5 m below the ground surface. Take γ_w = 9.81 kN/m³.
 
 Neglect group effects and soil setup. Methods by layer: clay, α times s_u (α for drilled shafts in clay by Chakraborty et al. (2013), the Purdue method (pA = 100 kPa)); sand, in the sand q_s = K σ′v tan φc, K from the Purdue relation in K0, D_R and σ′v/pA. Toe: q_b = 62 (D_R/100)^1.83 (σ′h/pA)^0.4 pA with σ′h = K0 σ′v at the base. Remember to split each layer at the water table where the table cuts it, and take each part at its own mid-depth. State what the base and the sides resist at the limit (Q_base, Q_shaft), the total Q_ult and the safe load Q_allow, in kN.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa. Purdue K in the sand: K = K0·exp(−0.3√(K0 − 0.4))·0.67·exp{(D_R/100)·[1.5 − 0.35 ln(σ′v/p_A)]}, with D_R in percent.
 
 **Answer**
 
@@ -2345,11 +2308,10 @@ Neglect group effects and soil setup. Methods by layer: clay, α times s_u (α f
 | `Q_allow` | 2532.1 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-02-79d6b471aab2
 
-- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2358,6 +2320,8 @@ Compute α by α for drilled shafts in clay by Chakraborty et al. (2013), the Pu
 Augering will form a straight shaft 1.2 m across and 13 m deep. The water table lies at 2.5 m depth; pore pressure is hydrostatic below it. Unit weight of water: 9.81 kN/m³. The shaft first passes 8 m of soft clay (normally consolidated; s_u = 0.34 σ′v; γ 16.1 kN/m³ both above and below the water; φc 33°, φr,min 25°). Then dense sand, weighing 20.5 kN/m³, at relative density 76 %; K0 is 0.49 and φc is 30°. Adopt FS = 3.
 
 Compute four numbers in kN: toe (Q_base), side (Q_shaft), total ultimate (Q_ult), working (Q_allow).
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa. Purdue K in the sand: K = K0·exp(−0.3√(K0 − 0.4))·0.67·exp{(D_R/100)·[1.5 − 0.35 ln(σ′v/p_A)]}, with D_R in percent.
 
 **Answer**
 
@@ -2369,17 +2333,18 @@ Compute four numbers in kN: toe (Q_base), side (Q_shaft), total ultimate (Q_ult)
 | `Q_allow` | 1654.57 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-02-920bab01a4fa
 
-- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`
+- Source: dual_implementation
 
 **Problem**
 
 A bored cast-in-place shaft, 1.3 m in diameter, is taken 18.5 m below the surface. Borings log dense sand from grade to 3 m (γ 21.8 kN/m³; D_R 80 %; K0 0.42; φc 32°). The sand rests on 9.5 m of soft normally consolidated clay (to 12.5 m), weighing 17.3 kN/m³, with strength ratio 0.26, φc 33° and φr,min 28°. The toe bears in sand identical to the top layer, found again from 12.5 m. Piezometers put the phreatic surface 2 m down, with hydrostatic pressure beneath. For pore water take 9.81 kN/m³.
 
 Use a factor of safety of 3 on the ultimate capacity. Use α for drilled shafts in clay by Chakraborty et al. (2013), the Purdue method (pA = 100 kPa), and q_s = α s_u in the clay; in the sand q_s = K σ′v tan φc, K from the Purdue relation in K0, D_R and σ′v/pA. Take q_b = 62 (D_R/100)^1.83 (σ′h/pA)^0.4 pA with σ′h = K0 σ′v at the base. Finally, split each layer at the water table where the table cuts it, and take each part at its own mid-depth. Report in kilonewtons Q_base, Q_shaft, Q_ult and the allowable Q_allow. Neglect group effects and soil setup.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa. Purdue K in the sand: K = K0·exp(−0.3√(K0 − 0.4))·0.67·exp{(D_R/100)·[1.5 − 0.35 ln(σ′v/p_A)]}, with D_R in percent.
 
 **Answer**
 
@@ -2391,11 +2356,10 @@ Use a factor of safety of 3 on the ultimate capacity. Use α for drilled shafts 
 | `Q_allow` | 2721.02 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-02-d39d2244506d
 
-- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-02`; family: `v04_public.pile_axial.clay_over_sand`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2403,6 +2367,8 @@ A bored cast-in-place shaft, 1.1 m in diameter, is taken 16 m below the surface.
 The top 13.5 m consists of soft normally consolidated clay with s_u/σ′v of 0.22, γ of 16 kN/m³ on both sides of the water table, φc 30° and φr,min 17°. The bearing layer is medium dense sand (K0 = 0.44, φc = 33°, D_R = 44 %, γ = 19.8 kN/m³). Hydrostatic groundwater from 2.5 m below grade. Take γ_w = 9.81 kN/m³.
 
 Neglect group effects and soil setup. Please split each layer at the water table where the table cuts it, and take each part at its own mid-depth. The clay's unit side resistance is α s_u by α for drilled shafts in clay by Chakraborty et al. (2013), the Purdue method (pA = 100 kPa), in the sand q_s = K σ′v tan φc, K from the Purdue relation in K0, D_R and σ′v/pA, and q_b = 62 (D_R/100)^1.83 (σ′h/pA)^0.4 pA with σ′h = K0 σ′v at the base. State the base resistance (Q_base), shaft resistance (Q_shaft), their total (Q_ult) and the allowable load (Q_allow), all in kN.
+
+Purdue α: α = (s_u/σ′v)^−0.05·{A1 + (1 − A1)·exp[−(σ′v/p_A)·(φc − φr,min)^A2]}, with A2 = 0.4 + 0.3 ln(s_u/σ′v), A1 = 0.75 for φc − φr,min ≤ 5°, 0.4 for φc − φr,min ≥ 12° and linear in between, the angle difference in degrees and p_A = 100 kPa. Purdue K in the sand: K = K0·exp(−0.3√(K0 − 0.4))·0.67·exp{(D_R/100)·[1.5 − 0.35 ln(σ′v/p_A)]}, with D_R in percent.
 
 **Answer**
 
@@ -2414,11 +2380,10 @@ Neglect group effects and soil setup. Please split each layer at the water table
 | `Q_allow` | 642.157 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-03-1023f9a729ce
 
-- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2436,11 +2401,10 @@ Compute the load-settlement ratio k_head (kN/mm) of the clay-embedded part and t
 | `w_head` | 5.57427 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-03-234d1212a468
 
-- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2458,11 +2422,10 @@ Compute in kN/mm the stiffness k_head of the part below the made ground, and in 
 | `w_head` | 2.04733 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-03-29811240b8d0
 
-- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2480,11 +2443,10 @@ Compute two results: k_head [kN/mm] for the part below the made ground, and w_he
 | `w_head` | 1.52859 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-03-3aa12edde027
 
-- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2502,11 +2464,10 @@ Determine in kN/mm the stiffness k_head of the part below the made ground, and i
 | `w_head` | 2.95151 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-03-4c08663d46ab
 
-- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2524,11 +2485,10 @@ Use the Randolph-Wroth closed-form load-settlement ratio of a compressible float
 | `w_head` | 1.04175 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-03-7fb3321c9559
 
-- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2545,11 +2505,10 @@ To find: the load-settlement ratio k_head (kN/mm) of the clay-embedded part and 
 | `w_head` | 2.73621 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-03-a3a08e566fce
 
-- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2567,11 +2526,10 @@ Determine how stiff the pile below the made ground is (k_head, kN/mm) and how fa
 | `w_head` | 4.19927 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-03-b17188e6e061
 
-- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2589,11 +2547,10 @@ Compute the head stiffness of the embedded length k_head in kN/mm and the workin
 | `w_head` | 7.48637 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-03-d5ef9e160fc2
 
-- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-03`; family: `v04_public.pile_axial.made_ground_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2610,11 +2567,10 @@ To find: the head stiffness of the embedded length k_head in kN/mm and the worki
 | `w_head` | 3.15105 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-04-214f1f37964d
 
-- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2630,11 +2586,10 @@ The structure puts 790 kN on the pile at working load. Method: Randolph and Wrot
 | `w_head` | 2.6129 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-04-551324fdafd8
 
-- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2652,11 +2607,10 @@ Compute k_head, in kN/mm, and the working-load settlement w_head, in mm.
 | `w_head` | 4.19232 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-04-5b74730cfb55
 
-- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2672,11 +2626,10 @@ Under service the head takes 820 kN. Evaluate Randolph and Wroth's closed-form h
 | `w_head` | 4.32587 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-04-b9cc7b694b8f
 
-- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2694,11 +2647,10 @@ Compute two answers: k_head [kN/mm] and w_head [mm].
 | `w_head` | 1.9095 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-04-cb49ce516a60
 
-- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2716,11 +2668,10 @@ Take Randolph and Wroth's closed-form head stiffness for an end-bearing compress
 | `w_head` | 2.11431 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-04-cda3ca4725d9
 
-- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2738,11 +2689,10 @@ Compute the head's load-settlement ratio k_head (kN/mm) and its settlement w_hea
 | `w_head` | 1.24825 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-04-cfed7b133a1d
 
-- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2760,11 +2710,10 @@ Stiffness by Randolph and Wroth's closed-form head stiffness for an end-bearing 
 | `w_head` | 0.654514 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-04-ebb0b7e5a410
 
-- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2780,11 +2729,10 @@ A load of 570 kN acts at the head in service. Use Randolph and Wroth's closed-fo
 | `w_head` | 0.901088 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-04-fbec59835c08
 
-- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-04`; family: `v04_public.pile_axial.end_bearing_stiffness`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2802,11 +2750,10 @@ Take Randolph and Wroth's closed-form head stiffness for an end-bearing compress
 | `w_head` | 3.21316 | mm | ±2 % |
 
 ---
-
 ### T4P-PL-05-22e39dcc105e
 
-- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2825,11 +2772,10 @@ Determine in kN the total shaft resistance (Q_shaft), the toe resistance (Q_base
 | `Q_allow` | 357.391 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-05-23013e761daf
 
-- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2847,11 +2793,10 @@ To find: the shaft resistance Q_shaft, the base resistance Q_base and the allowa
 | `Q_allow` | 603.061 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-05-443183669dcc
 
-- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2870,11 +2815,10 @@ Standard practice applies: granular layers take the effective-stress rule f_s = 
 | `Q_allow` | 632.822 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-05-491ead61b066
 
-- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2892,11 +2836,10 @@ Neglect group effects and soil setup. Here cohesive layers take the total-stress
 | `Q_allow` | 411.184 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-05-4b9262f8d24c
 
-- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2914,11 +2857,10 @@ Neglect group effects and soil setup. By convention each soil weighs γ above th
 | `Q_allow` | 992.175 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-05-67c79ff32bdb
 
-- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2936,11 +2878,10 @@ To find: in kilonewtons the shaft capacity Q_shaft, the base capacity Q_base and
 | `Q_allow` | 584.979 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-05-9d553428605d
 
-- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2959,11 +2900,10 @@ Here cohesive layers take the total-stress rule f_s = α s_u while granular laye
 | `Q_allow` | 1130.16 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-05-a8e6fd540a95
 
-- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2982,11 +2922,10 @@ Compute three kN values: Q_shaft, then Q_base, then Q_allow at the stated factor
 | `Q_allow` | 627.069 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-05-d5dd0f85ab69
 
-- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-05`; family: `v04_public.pile_axial.alpha_beta_layers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3003,11 +2942,10 @@ Coefficients from the site report: adhesion factor 0.8, shaft coefficient β 0.3
 | `Q_allow` | 531.916 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-06-21ce05f2d5a6
 
-- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3025,11 +2963,10 @@ Determine Q_ult (kips) of the pile as built and the exact length needed, L_requi
 | `Q_ult` | 112.331 | kips | ±2 % |
 
 ---
-
 ### T4P-PL-06-29f3dc4585ce
 
-- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3046,11 +2983,10 @@ To find: L_required (ft), the length at which Q_ult/FS equals the design load, a
 | `Q_ult` | 197.064 | kips | ±2 % |
 
 ---
-
 ### T4P-PL-06-2bb84dd09cb9
 
-- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3066,11 +3002,10 @@ It is to support 117 kips; the required factor of safety is 2.5. Rules: f_s = β
 | `Q_ult` | 293.912 | kips | ±2 % |
 
 ---
-
 ### T4P-PL-06-47e494b28456
 
-- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3086,11 +3021,10 @@ It is to support 75 kips; the required factor of safety is 2.5. Apply f_s = β �
 | `Q_ult` | 192.69 | kips | ±2 % |
 
 ---
-
 ### T4P-PL-06-51b429e36ed7
 
-- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3106,11 +3040,10 @@ Allowable capacity must reach 22 kips using a factor of safety of 2.5. Assume f_
 | `Q_ult` | 55.9176 | kips | ±2 % |
 
 ---
-
 ### T4P-PL-06-6fb8afc2db9c
 
-- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3128,11 +3061,10 @@ Please round the needed length up to the next whole foot for the pile as built, 
 | `Q_ult` | 221.536 | kips | ±2 % |
 
 ---
-
 ### T4P-PL-06-868de2f7f2d4
 
-- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3150,11 +3082,10 @@ Compute L_required in ft and Q_ult in kips.
 | `Q_ult` | 184.808 | kips | ±2 % |
 
 ---
-
 ### T4P-PL-06-df732e78f135
 
-- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3172,11 +3103,10 @@ Use f_s = β σ′v and q_b = N_t σ′v, with σ′v held at its value at the c
 | `Q_ult` | 125.559 | kips | ±2 % |
 
 ---
-
 ### T4P-PL-06-e697532393b9
 
-- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-06`; family: `v04_public.pile_axial.required_length`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3194,11 +3124,10 @@ Compute in ft the needed length L_required and in kips the as-built capacity Q_u
 | `Q_ult` | 118.871 | kips | ±2 % |
 
 ---
-
 ### T4P-PL-07-01551b143685
 
-- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3216,11 +3145,10 @@ Rules: f_s = α s_u with α = 0.55 along the effective shaft length; no side res
 | `Q_ult` | 6751.68 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-07-06913758bc02
 
-- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3237,11 +3165,10 @@ To find: the smallest workable diameter D_required in metres and the correspondi
 | `Q_ult` | 4817.04 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-07-18a61d4f25d6
 
-- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3259,11 +3186,10 @@ Compute the least diameter D_required in m for which Q_ult/FS equals the design 
 | `Q_ult` | 7559.85 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-07-1a58b7d11f43
 
-- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3281,11 +3207,10 @@ Rules: f_s = α s_u with α = 0.55 along the effective shaft length; no side res
 | `Q_ult` | 8676.21 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-07-36573e9b9182
 
-- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3303,11 +3228,10 @@ Compute the least diameter D_required in m for which Q_ult/FS equals the design 
 | `Q_ult` | 2638 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-07-4fc30b00c31e
 
-- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3324,11 +3248,10 @@ Neglect group effects and soil setup. Use f_s = α s_u with α = 0.55 along the 
 | `Q_ult` | 3411.75 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-07-82375a83aade
 
-- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3346,11 +3269,10 @@ Determine in m the required diameter D_required, and in kN the ultimate capacity
 | `Q_ult` | 4135.59 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-07-b91012543c1b
 
-- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3367,11 +3289,10 @@ To find: in m the required diameter D_required, and in kN the ultimate capacity 
 | `Q_ult` | 2178.93 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-07-e5475ea8f709
 
-- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-07`; family: `v04_public.pile_axial.required_diameter`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3388,11 +3309,10 @@ To find: D_required in metres and Q_ult in kilonewtons. Use f_s = α s_u with α
 | `Q_ult` | 10044.5 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-08-4f11c63d63ff
 
-- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3408,11 +3328,10 @@ The governing load is applied decades after installation, when the clay has full
 | `Q_allow` | 1003.89 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-08-5061291bf915
 
-- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3428,11 +3347,10 @@ Days after driving the frame goes up and the pile takes its full load; the exces
 | `Q_allow` | 194.527 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-08-789849f6d724
 
-- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3450,11 +3368,10 @@ Here the clay weighs γ above the water table and γ_sat below it; undrained loa
 | `Q_allow` | 2035.73 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-08-7afeff9de804
 
-- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3472,11 +3389,10 @@ Office practice: drained loading takes effective stress, f_s = β σ′v and q_b
 | `Q_allow` | 560.35 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-08-96fb7c0247c0
 
-- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3493,11 +3409,10 @@ To find: in kilonewtons Q_ult and Q_allow for the loading stage given. Here the 
 | `Q_allow` | 492.611 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-08-a2e9fe6acbaa
 
-- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3514,11 +3429,10 @@ Neglect group effects and soil setup. Project rules: undrained loading takes tot
 | `Q_allow` | 443.377 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-08-a58266bfbece
 
-- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3535,11 +3449,10 @@ To find: in kilonewtons Q_ult and Q_allow for the loading stage given. Decide th
 | `Q_allow` | 483.491 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-08-e701a31c4b4e
 
-- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3555,11 +3468,10 @@ The critical load arrives many years after driving, once every excess pore press
 | `Q_allow` | 1244.59 | kN | ±2 % |
 
 ---
-
 ### T4P-PL-08-eb791e5d32b8
 
-- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-PL-08`; family: `v04_public.pile_axial.loading_stage`
+- Source: dual_implementation
 
 **Problem**
 

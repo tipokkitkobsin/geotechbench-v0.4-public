@@ -5,8 +5,8 @@
 ---
 ### M4P-091
 
-- Template: `fhwa-nhi-06-088__ex-6-1`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-1, p. 6-30, 6-31, 6-32
+- Template: `fhwa-nhi-06-088__ex-6-1`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-1, p. 6-30, 6-31, 6-32
 
 **Problem**
 
@@ -19,11 +19,10 @@ Determine the factor of safety for a 30 ft high fill slope. The slope angle is 3
 | `h_trial_1_ft` | 40.1 | ft | ±0.5 % |
 
 ---
-
 ### M4P-092
 
-- Template: `fhwa-nhi-06-088__ex-6-1`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-1, p. 6-30, 6-31, 6-32
+- Template: `fhwa-nhi-06-088__ex-6-1`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-1, p. 6-30, 6-31, 6-32
 
 **Problem**
 
@@ -36,11 +35,10 @@ Determine the factor of safety for a 30 ft high fill slope. The slope angle is 3
 | `h_trial_2_ft` | 30.04 | ft | ±0.5 % |
 
 ---
-
 ### M4P-093
 
-- Template: `fhwa-nhi-06-088__ex-6-1`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-1, p. 6-30, 6-31, 6-32
+- Template: `fhwa-nhi-06-088__ex-6-1`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-1, p. 6-30, 6-31, 6-32
 
 **Problem**
 
@@ -53,11 +51,10 @@ Determine the factor of safety for a 30 ft high fill slope. The slope angle is 3
 | `fs` | 1.9 | dimensionless | ±2.64 % |
 
 ---
-
 ### M4P-101
 
-- Template: `fhwa-nhi-06-088__ex-6-2`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-2, p. 6-40, 6-41, 6-42
+- Template: `fhwa-nhi-06-088__ex-6-2`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-2, p. 6-40, 6-41, 6-42
 
 **Problem**
 
@@ -70,11 +67,10 @@ Figure 6-20 shows a 35 ft high slope with a grade of 1.5H:1V. The soil propertie
 | `p_d_psf` | 4200 | psf | ±1.2 % |
 
 ---
-
 ### M4P-102
 
-- Template: `fhwa-nhi-06-088__ex-6-2`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-2, p. 6-40, 6-41, 6-42
+- Template: `fhwa-nhi-06-088__ex-6-2`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-2, p. 6-40, 6-41, 6-42
 
 **Problem**
 
@@ -87,11 +83,10 @@ Figure 6-20 shows a 35 ft high slope with a grade of 1.5H:1V. The soil propertie
 | `lambda_c_phi_trial_1` | 3.06 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-104
 
-- Template: `fhwa-nhi-06-088__ex-6-2`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-2, p. 6-40, 6-41, 6-42
+- Template: `fhwa-nhi-06-088__ex-6-2`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-2, p. 6-40, 6-41, 6-42
 
 **Problem**
 
@@ -104,11 +99,10 @@ Figure 6-20 shows a 35 ft high slope with a grade of 1.5H:1V. The soil propertie
 | `c_av_psf` | 674.7 | psf | ±0.5 % |
 
 ---
-
 ### M4P-105
 
-- Template: `fhwa-nhi-06-088__ex-6-2`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-2, p. 6-40, 6-41, 6-42
+- Template: `fhwa-nhi-06-088__ex-6-2`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-2, p. 6-40, 6-41, 6-42
 
 **Problem**
 
@@ -122,11 +116,10 @@ Figure 6-20 shows a 35 ft high slope with a grade of 1.5H:1V. The soil propertie
 | `phi_av_deg` | 13.3 | deg | ±0.5 % |
 
 ---
-
 ### M4P-106
 
-- Template: `fhwa-nhi-06-088__ex-6-2`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-2, p. 6-40, 6-41, 6-42
+- Template: `fhwa-nhi-06-088__ex-6-2`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-2, p. 6-40, 6-41, 6-42
 
 **Problem**
 
@@ -139,11 +132,10 @@ Figure 6-20 shows a 35 ft high slope with a grade of 1.5H:1V. The soil propertie
 | `lambda_c_phi_trial_2` | 1.47 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-108
 
-- Template: `fhwa-nhi-06-088__ex-6-2`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-2, p. 6-40, 6-41, 6-42
+- Template: `fhwa-nhi-06-088__ex-6-2`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-2, p. 6-40, 6-41, 6-42
 
 **Problem**
 
@@ -156,11 +148,10 @@ Figure 6-20 shows a 35 ft high slope with a grade of 1.5H:1V. The soil propertie
 | `fs` | 1.61 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-111
 
-- Template: `fhwa-nhi-06-088__ex-6-3`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-3, p. 6-46, 6-47
+- Template: `fhwa-nhi-06-088__ex-6-3`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-3, p. 6-46, 6-47
 
 **Problem**
 
@@ -173,11 +164,10 @@ Find the safety factor for the 20 ft high embankment illustrated in Figure 6-23 
 | `k_a` | 0.33 | dimensionless | ±1.52 % |
 
 ---
-
 ### M4P-112
 
-- Template: `fhwa-nhi-06-088__ex-6-3`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-3, p. 6-46, 6-47
+- Template: `fhwa-nhi-06-088__ex-6-3`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-3, p. 6-46, 6-47
 
 **Problem**
 
@@ -190,11 +180,10 @@ Find the safety factor for the 20 ft high embankment illustrated in Figure 6-23 
 | `p_a_kips` | 16.5 | kips | ±0.5 % |
 
 ---
-
 ### M4P-113
 
-- Template: `fhwa-nhi-06-088__ex-6-3`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-3, p. 6-46, 6-47
+- Template: `fhwa-nhi-06-088__ex-6-3`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-3, p. 6-46, 6-47
 
 **Problem**
 
@@ -207,11 +196,10 @@ Find the safety factor for the 20 ft high embankment illustrated in Figure 6-23 
 | `cl_kips` | 16 | kips | ±0.5 % |
 
 ---
-
 ### M4P-114
 
-- Template: `fhwa-nhi-06-088__ex-6-3`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-3, p. 6-46, 6-47
+- Template: `fhwa-nhi-06-088__ex-6-3`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-3, p. 6-46, 6-47
 
 **Problem**
 
@@ -224,11 +212,10 @@ Find the safety factor for the 20 ft high embankment illustrated in Figure 6-23 
 | `k_p` | 3 | dimensionless | ±1.67 % |
 
 ---
-
 ### M4P-115
 
-- Template: `fhwa-nhi-06-088__ex-6-3`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-3, p. 6-46, 6-47
+- Template: `fhwa-nhi-06-088__ex-6-3`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-3, p. 6-46, 6-47
 
 **Problem**
 
@@ -241,11 +228,10 @@ Find the safety factor for the 20 ft high embankment illustrated in Figure 6-23 
 | `p_p_kips` | 16.5 | kips | ±0.5 % |
 
 ---
-
 ### M4P-116
 
-- Template: `fhwa-nhi-06-088__ex-6-3`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-3, p. 6-46, 6-47
+- Template: `fhwa-nhi-06-088__ex-6-3`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 6-3, p. 6-46, 6-47
 
 **Problem**
 
@@ -258,11 +244,10 @@ Find the safety factor for the 20 ft high embankment illustrated in Figure 6-23 
 | `fs` | 1.97 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-141
 
-- Template: `fhwa-nhi-06-088__fig-6-6-example`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Fig 6-6 example, p. 6-10
+- Template: `fhwa-nhi-06-088__fig-6-6-example`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Fig 6-6 example, p. 6-10
 
 **Problem**
 
@@ -275,11 +260,10 @@ For example, the factor of safety for the proposed embankment illustrated in Fig
 | `fs` | 1.69 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-183
 
-- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
+- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
 
 **Problem**
 
@@ -295,11 +279,10 @@ Given: The proposed embankment geometry as shown in Figure A.5-2 and the embankm
 | `n_tan_phi_slice15_lb` | 865 | lbs | ±0.5 % |
 
 ---
-
 ### M4P-184
 
-- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
+- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
 
 **Problem**
 
@@ -315,11 +298,10 @@ Given: The proposed embankment geometry as shown in Figure A.5-2 and the embankm
 | `fs_oms` | 1.36 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-187
 
-- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
+- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
 
 **Problem**
 
@@ -334,11 +316,10 @@ Given: The proposed embankment geometry as shown in Figure A.5-2 and the embankm
 | `pp2_ksf` | 3.1 | ksf | ±1.62 % |
 
 ---
-
 ### M4P-188
 
-- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
+- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
 
 **Problem**
 
@@ -352,11 +333,10 @@ Given: The proposed embankment geometry as shown in Figure A.5-2 and the embankm
 | `cl_kips` | 66 | kips | ±1 % |
 
 ---
-
 ### M4P-401
 
-- Template: `usace-em-1110-2-1902__app-e-ex-e-5`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App E Ex E-5, p. E-13, E-24, E-25, E-26
+- Template: `usace-em-1110-2-1902__app-e-ex-e-5`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App E Ex E-5, p. E-13, E-24, E-25, E-26
 
 **Problem**
 
@@ -369,11 +349,10 @@ Figure E-13 shows a slope where a relatively thin layer of soil overlies firm so
 | `r_u` | 0.325 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-402
 
-- Template: `usace-em-1110-2-1902__app-e-ex-e-5`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App E Ex E-5, p. E-13, E-24, E-25, E-26
+- Template: `usace-em-1110-2-1902__app-e-ex-e-5`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App E Ex E-5, p. E-13, E-24, E-25, E-26
 
 **Problem**
 
@@ -386,11 +365,10 @@ Figure E-13 shows a slope where a relatively thin layer of soil overlies firm so
 | `fs` | 1.63 | dimensionless | ±1.6 % |
 
 ---
-
 ### M4P-403
 
-- Template: `usace-em-1110-2-1902__app-e-ex-e-5`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App E Ex E-5, p. E-13, E-24, E-25, E-26
+- Template: `usace-em-1110-2-1902__app-e-ex-e-5`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App E Ex E-5, p. E-13, E-24, E-25, E-26
 
 **Problem**
 
@@ -403,11 +381,10 @@ Figure E-13 shows a slope where a relatively thin layer of soil overlies firm so
 | `r_u` | 0.52 | dimensionless | ±1 % |
 
 ---
-
 ### M4P-404
 
-- Template: `usace-em-1110-2-1902__app-e-ex-e-5`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App E Ex E-5, p. E-13, E-24, E-25, E-26
+- Template: `usace-em-1110-2-1902__app-e-ex-e-5`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App E Ex E-5, p. E-13, E-24, E-25, E-26
 
 **Problem**
 
@@ -420,11 +397,10 @@ Figure E-13 shows a slope where a relatively thin layer of soil overlies firm so
 | `fs` | 1.3 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-411
 
-- Template: `usace-em-1110-2-1902__app-f-sec-f-5`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App F Sec F-5, p. F-19, F-20, F-21, F-22, F-23, F-24, F-25
+- Template: `usace-em-1110-2-1902__app-f-sec-f-5`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App F Sec F-5, p. F-19, F-20, F-21, F-22, F-23, F-24, F-25
 
 **Problem**
 
@@ -437,11 +413,10 @@ Example calculations are presented for stability at the end of construction of t
 | `sum_w_sin_alpha_kips` | 524 | kips | ±0.5 % |
 
 ---
-
 ### M4P-412
 
-- Template: `usace-em-1110-2-1902__app-f-sec-f-5`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App F Sec F-5, p. F-19, F-20, F-21, F-22, F-23, F-24, F-25
+- Template: `usace-em-1110-2-1902__app-f-sec-f-5`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App F Sec F-5, p. F-19, F-20, F-21, F-22, F-23, F-24, F-25
 
 **Problem**
 
@@ -454,11 +429,10 @@ Example calculations are presented for stability at the end of construction of t
 | `sum_resisting_kips` | 698 | kips | ±0.5 % |
 
 ---
-
 ### M4P-413
 
-- Template: `usace-em-1110-2-1902__app-f-sec-f-5`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App F Sec F-5, p. F-19, F-20, F-21, F-22, F-23, F-24, F-25
+- Template: `usace-em-1110-2-1902__app-f-sec-f-5`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App F Sec F-5, p. F-19, F-20, F-21, F-22, F-23, F-24, F-25
 
 **Problem**
 
@@ -471,11 +445,10 @@ Example calculations are presented for stability at the end of construction of t
 | `fs` | 1.33 | dimensionless | ±1 % |
 
 ---
-
 ### M4P-414
 
-- Template: `usace-em-1110-2-1902__app-f-sec-f-5`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App F Sec F-5, p. F-19, F-20, F-21, F-22, F-23, F-24, F-25
+- Template: `usace-em-1110-2-1902__app-f-sec-f-5`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App F Sec F-5, p. F-19, F-20, F-21, F-22, F-23, F-24, F-25
 
 **Problem**
 
@@ -488,11 +461,10 @@ Example calculations are presented for stability at the end of construction of t
 | `z_last_kips` | 75 | kips | ±1.2 % |
 
 ---
-
 ### M4P-415
 
-- Template: `usace-em-1110-2-1902__app-f-sec-f-5`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App F Sec F-5, p. F-19, F-20, F-21, F-22, F-23, F-24, F-25
+- Template: `usace-em-1110-2-1902__app-f-sec-f-5`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App F Sec F-5, p. F-19, F-20, F-21, F-22, F-23, F-24, F-25
 
 **Problem**
 
@@ -505,11 +477,10 @@ Example calculations are presented for stability at the end of construction of t
 | `fs` | 1.36 | dimensionless | ±5 % |
 
 ---
-
 ### M4P-421
 
-- Template: `usace-em-1110-2-1902__app-f-sec-f-6`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App F Sec F-6, p. F-23, F-24, F-25, F-26, F-27, F-28, F-29, F-30, F-31, F-32
+- Template: `usace-em-1110-2-1902__app-f-sec-f-6`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App F Sec F-6, p. F-23, F-24, F-25, F-26, F-27, F-28, F-29, F-30, F-31, F-32
 
 **Problem**
 
@@ -522,11 +493,10 @@ Figure F-15 shows an embankment with steady seepage. The cross section contains 
 | `sum_w_sin_alpha_kips` | 764 | kips | ±1.5 % |
 
 ---
-
 ### M4P-422
 
-- Template: `usace-em-1110-2-1902__app-f-sec-f-6`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App F Sec F-6, p. F-23, F-24, F-25, F-26, F-27, F-28, F-29, F-30, F-31, F-32
+- Template: `usace-em-1110-2-1902__app-f-sec-f-6`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App F Sec F-6, p. F-23, F-24, F-25, F-26, F-27, F-28, F-29, F-30, F-31, F-32
 
 **Problem**
 
@@ -539,11 +509,10 @@ Figure F-15 shows an embankment with steady seepage. The cross section contains 
 | `sum_resisting_kips` | 1476 | kips | ±0.5 % |
 
 ---
-
 ### M4P-423
 
-- Template: `usace-em-1110-2-1902__app-f-sec-f-6`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App F Sec F-6, p. F-23, F-24, F-25, F-26, F-27, F-28, F-29, F-30, F-31, F-32
+- Template: `usace-em-1110-2-1902__app-f-sec-f-6`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App F Sec F-6, p. F-23, F-24, F-25, F-26, F-27, F-28, F-29, F-30, F-31, F-32
 
 **Problem**
 
@@ -556,11 +525,10 @@ Figure F-15 shows an embankment with steady seepage. The cross section contains 
 | `fs` | 2.01 | dimensionless | ±1.4 % |
 
 ---
-
 ### M4P-424
 
-- Template: `usace-em-1110-2-1902__app-f-sec-f-6`; family: `manual_v04.usace-em-1110-2-1902`; dataset version 0.4.0
-- Source: tier `manual_v04`; Slope Stability (EM 1110-2-1902) (2003), App F Sec F-6, p. F-23, F-24, F-25, F-26, F-27, F-28, F-29, F-30, F-31, F-32
+- Template: `usace-em-1110-2-1902__app-f-sec-f-6`; family: `manual_v04.usace-em-1110-2-1902`
+- Source: Slope Stability (EM 1110-2-1902) (2003), App F Sec F-6, p. F-23, F-24, F-25, F-26, F-27, F-28, F-29, F-30, F-31, F-32
 
 **Problem**
 
@@ -573,11 +541,10 @@ Figure F-15 shows an embankment with steady seepage. The cross section contains 
 | `fs` | 2.07 | dimensionless | ±5 % |
 
 ---
-
 ### M4P-614
 
-- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
+- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
 
 **Problem**
 
@@ -593,11 +560,10 @@ Given: The proposed embankment geometry as shown in Figure A.5-2 and the embankm
 | `n_tan_phi_slice2_lb` | 3758 | lbs | ±0.5 % |
 
 ---
-
 ### M4P-618
 
-- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
+- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
 
 **Problem**
 
@@ -612,11 +578,10 @@ Given: The proposed embankment geometry as shown in Figure A.5-2 and the embankm
 | `cl_slice6_lb` | 16500 | lbs | ±0.5 % |
 
 ---
-
 ### M4P-620
 
-- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
+- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
 
 **Problem**
 
@@ -631,11 +596,10 @@ Given: The proposed embankment geometry as shown in Figure A.5-2 and the embankm
 | `cl_slice9_lb` | 13200 | lbs | ±0.5 % |
 
 ---
-
 ### M4P-621
 
-- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
+- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
 
 **Problem**
 
@@ -650,11 +614,10 @@ Given: The proposed embankment geometry as shown in Figure A.5-2 and the embankm
 | `cl_slice10_lb` | 13200 | lbs | ±0.5 % |
 
 ---
-
 ### M4P-623
 
-- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
+- Template: `fhwa-nhi-06-089__ex-a.5-apple-freeway`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex A.5 (Apple Freeway), p. A.5-2, A.5-3, A.5-4, A.5-5, A.5-6, A.5-7, A.5-8, A.5-9, A.5-11, A.5-14, A.5-15, A.5-16
 
 **Problem**
 
@@ -669,11 +632,10 @@ Given: The proposed embankment geometry as shown in Figure A.5-2 and the embankm
 | `cl_slice12_lb` | 15400 | lbs | ±0.5 % |
 
 ---
-
 ### SL-506-0cc48491d50f
 
-- Template: `SL-506`; family: `slope_v03.required_slope_angle`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-506`; family: `slope_v03.required_slope_angle`
+- Source: published_example
 
 **Problem**
 
@@ -688,11 +650,10 @@ A slip surface 2 m below and parallel to the ground surface bounds a potential i
 | `beta_max_deg` | 22.7281 | deg | ±2 % |
 
 ---
-
 ### SL-506-1c954390819a
 
-- Template: `SL-506`; family: `slope_v03.required_slope_angle`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-506`; family: `slope_v03.required_slope_angle`
+- Source: published_example
 
 **Problem**
 
@@ -709,11 +670,10 @@ Quantify a single angle, beta_max_deg, in degrees: the steepest slope at the tar
 | `beta_max_deg` | 30.0551 | deg | ±2 % |
 
 ---
-
 ### SL-506-2241cdc626a1
 
-- Template: `SL-506`; family: `slope_v03.required_slope_angle`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-506`; family: `slope_v03.required_slope_angle`
+- Source: published_example
 
 **Problem**
 
@@ -730,11 +690,10 @@ Evaluate beta_max_deg — the maximum slope angle in degrees that still meets th
 | `beta_max_deg` | 19.516 | deg | ±2 % |
 
 ---
-
 ### SL-506-3e2a82275878
 
-- Template: `SL-506`; family: `slope_v03.required_slope_angle`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-506`; family: `slope_v03.required_slope_angle`
+- Source: published_example
 
 **Problem**
 
@@ -751,11 +710,10 @@ Evaluate beta_max_deg, the slope angle at which the target factor of safety is j
 | `beta_max_deg` | 26.963 | deg | ±2 % |
 
 ---
-
 ### SL-506-4af1248e59b0
 
-- Template: `SL-506`; family: `slope_v03.required_slope_angle`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-506`; family: `slope_v03.required_slope_angle`
+- Source: published_example
 
 **Problem**
 
@@ -770,11 +728,10 @@ Find a single angle, beta_max_deg, in degrees: the steepest slope at the target 
 | `beta_max_deg` | 16.9583 | deg | ±2 % |
 
 ---
-
 ### SL-506-99e9bf71a0a8
 
-- Template: `SL-506`; family: `slope_v03.required_slope_angle`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-506`; family: `slope_v03.required_slope_angle`
+- Source: published_example
 
 **Problem**
 
@@ -789,11 +746,10 @@ A slip surface 3 m below and parallel to the ground surface bounds a potential i
 | `beta_max_deg` | 18.177 | deg | ±2 % |
 
 ---
-
 ### SL-506-adbcfc1ff81b
 
-- Template: `SL-506`; family: `slope_v03.required_slope_angle`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-506`; family: `slope_v03.required_slope_angle`
+- Source: published_example
 
 **Problem**
 
@@ -808,11 +764,10 @@ A slip surface 5 m below and parallel to the ground surface bounds a potential i
 | `beta_max_deg` | 19.5613 | deg | ±2 % |
 
 ---
-
 ### SL-506-bf7dde99e6a8
 
-- Template: `SL-506`; family: `slope_v03.required_slope_angle`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-506`; family: `slope_v03.required_slope_angle`
+- Source: published_example
 
 **Problem**
 
@@ -827,11 +782,10 @@ Find beta_max_deg — the maximum slope angle in degrees that still meets the ta
 | `beta_max_deg` | 22.1229 | deg | ±2 % |
 
 ---
-
 ### SL-506-c3efcd1d8426
 
-- Template: `SL-506`; family: `slope_v03.required_slope_angle`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-506`; family: `slope_v03.required_slope_angle`
+- Source: published_example
 
 **Problem**
 
@@ -846,11 +800,10 @@ A slip surface 5.5 m below and parallel to the ground surface bounds a potential
 | `beta_max_deg` | 28.2184 | deg | ±2 % |
 
 ---
-
 ### SL-507-0469f65919d0
 
-- Template: `SL-507`; family: `slope_v03.oms_us_units`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-507`; family: `slope_v03.oms_us_units`
+- Source: published_example
 
 **Problem**
 
@@ -866,11 +819,10 @@ Find FS by the Ordinary Method of Slices, plus a verdict on the slope's adequacy
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### SL-507-509f6e1118ed
 
-- Template: `SL-507`; family: `slope_v03.oms_us_units`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-507`; family: `slope_v03.oms_us_units`
+- Source: published_example
 
 **Problem**
 
@@ -886,11 +838,10 @@ Find the slope's Ordinary-Method-of-Slices FS together with the adequacy verdict
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### SL-507-5b72e562c639
 
-- Template: `SL-507`; family: `slope_v03.oms_us_units`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-507`; family: `slope_v03.oms_us_units`
+- Source: published_example
 
 **Problem**
 
@@ -906,11 +857,10 @@ Find the factor of safety FS by the Ordinary Method of Slices, and the verdict �
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### SL-507-6a4e425ae462
 
-- Template: `SL-507`; family: `slope_v03.oms_us_units`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-507`; family: `slope_v03.oms_us_units`
+- Source: published_example
 
 **Problem**
 
@@ -928,11 +878,10 @@ Quantify FS by the Ordinary Method of Slices, plus a verdict on the slope's adeq
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### SL-507-7d2c3fb35e02
 
-- Template: `SL-507`; family: `slope_v03.oms_us_units`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-507`; family: `slope_v03.oms_us_units`
+- Source: published_example
 
 **Problem**
 
@@ -948,11 +897,10 @@ The failure mass is divided into 5 slices, crest to toe, each 8 ft wide, carryin
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### SL-507-90e5bd4d09af
 
-- Template: `SL-507`; family: `slope_v03.oms_us_units`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-507`; family: `slope_v03.oms_us_units`
+- Source: published_example
 
 **Problem**
 
@@ -968,11 +916,10 @@ The stated geometry gives 5 slices, 8.8 ft wide each, base strength c′ = 619.3
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### SL-507-d2e7deb4a59e
 
-- Template: `SL-507`; family: `slope_v03.oms_us_units`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-507`; family: `slope_v03.oms_us_units`
+- Source: published_example
 
 **Problem**
 
@@ -990,11 +937,10 @@ Quantify FS together with the verdict — adequate or not — for the slope. Neg
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### SL-507-e3629334b950
 
-- Template: `SL-507`; family: `slope_v03.oms_us_units`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-507`; family: `slope_v03.oms_us_units`
+- Source: published_example
 
 **Problem**
 
@@ -1010,11 +956,10 @@ Find the computed factor of safety FS and the adequacy verdict for the slope. Ne
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### SL-507-e5955ed30dce
 
-- Template: `SL-507`; family: `slope_v03.oms_us_units`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-507`; family: `slope_v03.oms_us_units`
+- Source: published_example
 
 **Problem**
 
@@ -1030,11 +975,10 @@ The slip surface is discretised into 5 slices of 8.8 ft width; c′ = 54.36 psf 
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### SL-508-0303f58329dd
 
-- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`
+- Source: published_example
 
 **Problem**
 
@@ -1053,11 +997,10 @@ Evaluate fs_oms and fs_bishop — the two methods' factors of safety — with fs
 | `fs_governing` | 1.29925 | - | ±2 % |
 
 ---
-
 ### SL-508-18a079c1e311
 
-- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`
+- Source: published_example
 
 **Problem**
 
@@ -1074,11 +1017,10 @@ Establish fs_oms, fs_bishop, and fs_governing: the two methods and whichever gov
 | `fs_governing` | 1.52761 | - | ±2 % |
 
 ---
-
 ### SL-508-4dd81de4bfbd
 
-- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`
+- Source: published_example
 
 **Problem**
 
@@ -1095,11 +1037,10 @@ The failure mass is divided into 5 slices, crest to toe, each 2.75 m wide, carry
 | `fs_governing` | 1.16809 | - | ±2 % |
 
 ---
-
 ### SL-508-5e4e3f2fc954
 
-- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`
+- Source: published_example
 
 **Problem**
 
@@ -1116,11 +1057,10 @@ Establish the Ordinary Method of Slices value fs_oms, the Bishop Simplified valu
 | `fs_governing` | 1.75183 | - | ±2 % |
 
 ---
-
 ### SL-508-82258fc8a6fb
 
-- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`
+- Source: published_example
 
 **Problem**
 
@@ -1137,11 +1077,10 @@ Find fs_oms, fs_bishop, and fs_governing: the two methods and whichever governs,
 | `fs_governing` | 1.26334 | - | ±2 % |
 
 ---
-
 ### SL-508-8553ec997405
 
-- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`
+- Source: published_example
 
 **Problem**
 
@@ -1160,11 +1099,10 @@ Quantify the governing value fs_governing — the lower — together with fs_oms
 | `fs_governing` | 1.32411 | - | ±2 % |
 
 ---
-
 ### SL-508-92fc00b0987a
 
-- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`
+- Source: published_example
 
 **Problem**
 
@@ -1183,11 +1121,10 @@ Quantify fs_oms, fs_bishop, and fs_governing: the two methods and whichever gove
 | `fs_governing` | 1.63962 | - | ±2 % |
 
 ---
-
 ### SL-508-93b2996fee83
 
-- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`
+- Source: published_example
 
 **Problem**
 
@@ -1204,11 +1141,10 @@ Find three factors of safety: fs_oms (Ordinary Method of Slices), fs_bishop (Bis
 | `fs_governing` | 1.54447 | - | ±2 % |
 
 ---
-
 ### SL-508-bfc345453266
 
-- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SL-508`; family: `slope_v03.governing_distractor_layer`
+- Source: published_example
 
 **Problem**
 
@@ -1227,11 +1163,10 @@ Evaluate fs_oms and fs_bishop — the two methods' factors of safety — with fs
 | `fs_governing` | 1.38214 | - | ±2 % |
 
 ---
-
 ### T4P-SL-01-0bd2d99bb14d
 
-- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1248,11 +1183,10 @@ Neglect tension cracks and seismic loading. Apply infinite-slope analysis along 
 | `FS_seepage` | 1.13889 | - | ±2 % |
 
 ---
-
 ### T4P-SL-01-3be3aade9c8f
 
-- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1269,11 +1203,10 @@ Neglect tension cracks and seismic loading. Treat it by infinite-slope analysis,
 | `FS_seepage` | 1.3564 | - | ±2 % |
 
 ---
-
 ### T4P-SL-01-410797209bd4
 
-- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1289,11 +1222,10 @@ Treat it by infinite-slope analysis, the slip plane at the firm stratum; wet cas
 | `FS_seepage` | 1.30233 | - | ±2 % |
 
 ---
-
 ### T4P-SL-01-412c88736fb8
 
-- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1310,11 +1242,10 @@ Neglect tension cracks and seismic loading. Slip is taken along the firm stratum
 | `FS_seepage` | 1.38985 | - | ±2 % |
 
 ---
-
 ### T4P-SL-01-44f58bb014a3
 
-- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1332,11 +1263,10 @@ Slip is taken along the firm stratum in an infinite-slope analysis; when wet, se
 | `FS_seepage` | 1.20931 | - | ±2 % |
 
 ---
-
 ### T4P-SL-01-67066f2c504b
 
-- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1354,11 +1284,10 @@ Slip is taken along the firm stratum in an infinite-slope analysis; when wet, se
 | `FS_seepage` | 1.17954 | - | ±2 % |
 
 ---
-
 ### T4P-SL-01-a5f1bdf0b586
 
-- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1376,11 +1305,10 @@ Compute FS_dry, then FS_seepage once water reaches grade.
 | `FS_seepage` | 1.42918 | - | ±2 % |
 
 ---
-
 ### T4P-SL-01-a7c3d04ecd35
 
-- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1398,11 +1326,10 @@ Compute the factor of safety dry (FS_dry) and with the water at the surface (FS_
 | `FS_seepage` | 1.40093 | - | ±2 % |
 
 ---
-
 ### T4P-SL-01-ff10929a3633
 
-- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-01`; family: `v04_public.slope_stability.firm_layer_seepage`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1419,11 +1346,10 @@ Neglect tension cracks and seismic loading. Use an infinite-slope analysis with 
 | `FS_seepage` | 1.06391 | - | ±2 % |
 
 ---
-
 ### T4P-SL-02-207a9313c025
 
-- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1447,11 +1373,10 @@ Apply the ordinary method of slices, taking each slice's weight from the trapezo
 | `FS_OMS` | 1.39947 | - | ±2 % |
 
 ---
-
 ### T4P-SL-02-4b0d839950a6
 
-- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1475,11 +1400,10 @@ Work by the ordinary method of slices with each slice's weight from the trapezoi
 | `FS_OMS` | 2.35496 | - | ±2 % |
 
 ---
-
 ### T4P-SL-02-60e17da1d41b
 
-- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1505,11 +1429,10 @@ Compute the resisting sum Σ[c′l + W cos α tan φ′] (sum_resisting), the dr
 | `FS_OMS` | 1.69352 | - | ±2 % |
 
 ---
-
 ### T4P-SL-02-6d7d0c0fba8d
 
-- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1535,11 +1458,10 @@ Compute the resisting sum Σ[c′l + W cos α tan φ′] (sum_resisting), the dr
 | `FS_OMS` | 2.27853 | - | ±2 % |
 
 ---
-
 ### T4P-SL-02-90a8fa0dce5e
 
-- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1565,11 +1487,10 @@ Compute the resisting sum Σ[c′l + W cos α tan φ′] (sum_resisting), the dr
 | `FS_OMS` | 2.18319 | - | ±2 % |
 
 ---
-
 ### T4P-SL-02-9e5131b639db
 
-- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1595,11 +1516,10 @@ Apply the ordinary method of slices, taking each slice's weight from the trapezo
 | `FS_OMS` | 2.5542 | - | ±2 % |
 
 ---
-
 ### T4P-SL-02-b1338ff612be
 
-- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1623,11 +1543,10 @@ In the ordinary method of slices, take each slice's weight from the trapezoid be
 | `FS_OMS` | 2.81464 | - | ±2 % |
 
 ---
-
 ### T4P-SL-02-f0bfe1d1dbf2
 
-- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1653,11 +1572,10 @@ Work by the ordinary method of slices with each slice's weight from the trapezoi
 | `FS_OMS` | 2.25422 | - | ±2 % |
 
 ---
-
 ### T4P-SL-02-fd6ddaace1f6
 
-- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-02`; family: `v04_public.slope_stability.oms_slice_table`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1681,11 +1599,10 @@ Use the ordinary method of slices: each slice's weight from the trapezoid betwee
 | `FS_OMS` | 2.00149 | - | ±2 % |
 
 ---
-
 ### T4P-SL-03-1cd3fc97c55d
 
-- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1704,11 +1621,10 @@ Use the φ = 0 circle method; A_xc is the first moment of the sliding area about
 | `FS` | 2.45576 | - | ±2 % |
 
 ---
-
 ### T4P-SL-03-7531022812e5
 
-- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1727,11 +1643,10 @@ Find A_xc (m³) and arc_angle (rad), then FS for this circle. Neglect tension cr
 | `FS` | 2.33138 | - | ±2 % |
 
 ---
-
 ### T4P-SL-03-759d34990c27
 
-- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1750,11 +1665,10 @@ Find three results: A_xc (m³), arc_angle (rad), FS. Neglect tension cracks and 
 | `FS` | 1.77987 | - | ±2 % |
 
 ---
-
 ### T4P-SL-03-ba9517c9d377
 
-- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1772,11 +1686,10 @@ Neglect tension cracks and seismic loading. By the φ = 0 circle method: A_xc = 
 | `FS` | 2.2234 | - | ±2 % |
 
 ---
-
 ### T4P-SL-03-d009d7840d5b
 
-- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1793,11 +1706,10 @@ Apply the φ = 0 circle method, with A_xc the first moment of the sliding area a
 | `FS` | 2.70121 | - | ±2 % |
 
 ---
-
 ### T4P-SL-03-e1cbd35fcaa5
 
-- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1815,11 +1727,10 @@ Neglect tension cracks and seismic loading. By the φ = 0 circle method: A_xc = 
 | `FS` | 2.72879 | - | ±2 % |
 
 ---
-
 ### T4P-SL-03-ee57a08a2782
 
-- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1836,11 +1747,10 @@ By the φ = 0 circle method: A_xc = first moment of the sliding area about the v
 | `FS` | 3.13187 | - | ±2 % |
 
 ---
-
 ### T4P-SL-03-eeb16861e0d7
 
-- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1858,11 +1768,10 @@ Neglect tension cracks and seismic loading. By the φ = 0 circle method: A_xc = 
 | `FS` | 1.28875 | - | ±2 % |
 
 ---
-
 ### T4P-SL-03-f361d2f7e352
 
-- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-03`; family: `v04_public.slope_stability.toe_circle_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1879,11 +1788,10 @@ Apply the φ = 0 circle method, with A_xc the first moment of the sliding area a
 | `FS` | 2.29943 | - | ±2 % |
 
 ---
-
 ### T4P-SL-04-5b82a6cb2ce0
 
-- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1901,11 +1809,10 @@ The flow is seepage parallel to the slope. Water level is expressed as m = h_w/z
 | `m_critical` | 0.787735 | - | ±5 % |
 
 ---
-
 ### T4P-SL-04-606646a8f8aa
 
-- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1923,11 +1830,10 @@ Compute FS_current for the measured level and the limiting ratio m_critical at w
 | `m_critical` | 0.84283 | - | ±5 % |
 
 ---
-
 ### T4P-SL-04-6db254afcd86
 
-- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1945,11 +1851,10 @@ Find first FS_current; then, raising the water table, the ratio m_critical that 
 | `m_critical` | 0.859553 | - | ±5 % |
 
 ---
-
 ### T4P-SL-04-8a1cf4b35ed9
 
-- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1967,11 +1872,10 @@ Compute the present factor of safety (FS_current) and the ratio m_critical that 
 | `m_critical` | 0.938946 | - | ±5 % |
 
 ---
-
 ### T4P-SL-04-9c5e4b287a8b
 
-- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1987,11 +1891,10 @@ Assume seepage parallel to the slope and describe the water level by m = h_w/z, 
 | `m_critical` | 0.819164 | - | ±5 % |
 
 ---
-
 ### T4P-SL-04-cafbcb7fea09
 
-- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2007,11 +1910,10 @@ Assume seepage parallel to the slope and describe the water level by m = h_w/z, 
 | `m_critical` | 0.67565 | - | ±5 % |
 
 ---
-
 ### T4P-SL-04-d4740e11cae7
 
-- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2029,11 +1931,10 @@ Assume seepage parallel to the slope and describe the water level by m = h_w/z, 
 | `m_critical` | 0.884119 | - | ±5 % |
 
 ---
-
 ### T4P-SL-04-e9c548a93f58
 
-- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2049,11 +1950,10 @@ Assume seepage parallel to the slope and describe the water level by m = h_w/z, 
 | `m_critical` | 0.874686 | - | ±5 % |
 
 ---
-
 ### T4P-SL-04-ff7b778a872b
 
-- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-04`; family: `v04_public.slope_stability.critical_water_level`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2069,11 +1969,10 @@ Assume seepage parallel to the slope and describe the water level by m = h_w/z, 
 | `m_critical` | 0.703504 | - | ±5 % |
 
 ---
-
 ### T4P-SL-05-6124e1ecd1e5
 
-- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2083,6 +1982,8 @@ For the cut slope (height 9.4 m, inclination 29°) the circles to search, each t
 
 Find FS_circle_1 and FS_min, the minimum over the stated circles. Neglect seismic loading, and neglect tension cracks other than the crack described.
 
+The clay is uniform to well below the toe, so a trial circle may pass below toe level.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2091,11 +1992,10 @@ Find FS_circle_1 and FS_min, the minimum over the stated circles. Neglect seismi
 | `FS_min` | 1.67442 | - | ±2 % |
 
 ---
-
 ### T4P-SL-05-7d2e3e32a5de
 
-- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2105,6 +2005,8 @@ Vane strength in the medium stiff clay averages 900 psf, and the bulk unit weigh
 
 The φ = 0 circle method applies; for any crack described, the soil upslope of a crack carries no load and the arc stops at the crack base (γ_w = 9.81 kN/m³). Neglect seismic loading, and neglect tension cracks other than the crack described.
 
+The clay is uniform to well below the toe, so a trial circle may pass below toe level.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2113,11 +2015,10 @@ The φ = 0 circle method applies; for any crack described, the soil upslope of a
 | `FS_min` | 1.96887 | - | ±2 % |
 
 ---
-
 ### T4P-SL-05-84c2fd4c4453
 
-- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2127,6 +2028,8 @@ Vane strength in the medium stiff clay averages 840 psf, and the bulk unit weigh
 
 Work each circle by the φ = 0 circle method. With a crack, the soil upslope of a crack carries no load and the arc stops at the crack base; γ_w = 9.81 kN/m³. Neglect tension cracks and seismic loading.
 
+The clay is uniform to well below the toe, so a trial circle may pass below toe level.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2135,11 +2038,10 @@ Work each circle by the φ = 0 circle method. With a crack, the soil upslope of 
 | `FS_min` | 1.61159 | - | ±2 % |
 
 ---
-
 ### T4P-SL-05-9cd46cfc3173
 
-- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2149,6 +2051,8 @@ The excavation side is 8.4 m high at 40°. Check three toe circles, centres give
 
 Compute FS_circle_1, the factor of safety of the first circle listed, and FS_min over the three.
 
+The clay is uniform to well below the toe, so a trial circle may pass below toe level.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2157,11 +2061,10 @@ Compute FS_circle_1, the factor of safety of the first circle listed, and FS_min
 | `FS_min` | 1.59092 | - | ±2 % |
 
 ---
-
 ### T4P-SL-05-c393d04bc11b
 
-- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2171,6 +2074,8 @@ Trial surfaces for the 29° face of the 7.1 m cutting all pass through its toe. 
 
 Compute FS_circle_1, the factor of safety of the first circle listed, and FS_min over the three.
 
+The clay is uniform to well below the toe, so a trial circle may pass below toe level.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2179,11 +2084,10 @@ Compute FS_circle_1, the factor of safety of the first circle listed, and FS_min
 | `FS_min` | 1.36194 | - | ±2 % |
 
 ---
-
 ### T4P-SL-05-e5ee55c8ca93
 
-- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2193,6 +2097,8 @@ Short-term check of the 7.6 m deep, 36° trench face on three toe circles: centr
 
 Find two values: FS for the first circle (FS_circle_1) and the minimum FS_min. Neglect seismic loading, and neglect tension cracks other than the crack described.
 
+The clay is uniform to well below the toe, so a trial circle may pass below toe level.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2201,11 +2107,10 @@ Find two values: FS for the first circle (FS_circle_1) and the minimum FS_min. N
 | `FS_min` | 1.60069 | - | ±2 % |
 
 ---
-
 ### T4P-SL-05-e94aaa217496
 
-- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2215,6 +2120,8 @@ Clay: soft, γ 16.5 kN/m³, s_u 460 psf, the same at every depth reached by the 
 
 Apply the φ = 0 circle method (γ_w = 9.81 kN/m³); if there is a crack, the soil upslope of a crack carries no load and the arc stops at the crack base. Neglect seismic loading, and neglect tension cracks other than the crack described.
 
+The clay is uniform to well below the toe, so a trial circle may pass below toe level.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2223,11 +2130,10 @@ Apply the φ = 0 circle method (γ_w = 9.81 kN/m³); if there is a crack, the so
 | `FS_min` | 1.00596 | - | ±2 % |
 
 ---
-
 ### T4P-SL-05-ec357f72ae8d
 
-- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2237,6 +2143,8 @@ The contractor's lab reports s_u = 860 psf for the medium stiff clay; take γ = 
 
 Work each circle by the φ = 0 circle method. With a crack, the soil upslope of a crack carries no load and the arc stops at the crack base; γ_w = 9.81 kN/m³. Neglect seismic loading, and neglect tension cracks other than the crack described.
 
+The clay is uniform to well below the toe, so a trial circle may pass below toe level.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2245,17 +2153,18 @@ Work each circle by the φ = 0 circle method. With a crack, the soil upslope of 
 | `FS_min` | 2.07484 | - | ±2 % |
 
 ---
-
 ### T4P-SL-05-efe42048f424
 
-- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-05`; family: `v04_public.slope_stability.crack_circles`
+- Source: dual_implementation
 
 **Problem**
 
 A temporary cut 9.3 m deep stands at 30° with level ground above and below. Three slip circles through the toe are proposed; measuring x horizontally into the slope and y upward from the toe, their centres are C1 at x = 4.8 m, y = 30.9 m, C2 at x = 0 m, y = 37.2 m, C3 at x = -3.2 m, y = 37.2 m. The clay is medium stiff, s_u = 960 psf, γ = 17.9 kN/m³, uniform to well below the toe. Each circle meets a vertical crack 3.3 m deep where the arc reaches that depth; it is filled with water, giving full hydrostatic pressure on the mass.
 
 Apply the φ = 0 circle method (γ_w = 9.81 kN/m³); if there is a crack, the soil upslope of a crack carries no load and the arc stops at the crack base. Report FS_circle_1 and FS_min, the minimum over the stated circles. Neglect seismic loading, and neglect tension cracks other than the crack described.
+
+The clay is uniform to well below the toe, so a trial circle may pass below toe level.
 
 **Answer**
 
@@ -2265,11 +2174,10 @@ Apply the φ = 0 circle method (γ_w = 9.81 kN/m³); if there is a crack, the so
 | `FS_min` | 1.83318 | - | ±2 % |
 
 ---
-
 ### T4P-SL-06-1f7c8e9d1ac4
 
-- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2287,11 +2195,10 @@ Compute the first circle's factor of safety (FS_trial_1) and the minimum over th
 | `FS_min` | 2.32724 | - | ±2 % |
 
 ---
-
 ### T4P-SL-06-20a410b8cee4
 
-- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2309,11 +2216,10 @@ Find FS_trial_1, the factor of safety of the first circle listed, and FS_min, th
 | `FS_min` | 1.71206 | - | ±2 % |
 
 ---
-
 ### T4P-SL-06-4af7bb7dddb7
 
-- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2330,11 +2236,10 @@ Neglect tension cracks and seismic loading. Use the ordinary method of slices; s
 | `FS_min` | 1.72649 | - | ±2 % |
 
 ---
-
 ### T4P-SL-06-7016e9386433
 
-- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2351,11 +2256,10 @@ Neglect tension cracks and seismic loading. Apply the ordinary method of slices 
 | `FS_min` | 1.83722 | - | ±2 % |
 
 ---
-
 ### T4P-SL-06-830e8265d409
 
-- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2372,11 +2276,10 @@ Neglect tension cracks and seismic loading. Apply the ordinary method of slices 
 | `FS_min` | 1.89667 | - | ±2 % |
 
 ---
-
 ### T4P-SL-06-846433ccd105
 
-- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2394,11 +2297,10 @@ Find FS_trial_1, the factor of safety of the first circle listed, and FS_min, th
 | `FS_min` | 2.42397 | - | ±2 % |
 
 ---
-
 ### T4P-SL-06-95b4dba21ab8
 
-- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2415,11 +2317,10 @@ Neglect tension cracks and seismic loading. Each trial is worked by the ordinary
 | `FS_min` | 1.70552 | - | ±2 % |
 
 ---
-
 ### T4P-SL-06-9dcf20000163
 
-- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2437,11 +2338,10 @@ Use the ordinary method of slices; slice every mass into six vertical slices of 
 | `FS_min` | 1.71276 | - | ±2 % |
 
 ---
-
 ### T4P-SL-06-bd29679f0794
 
-- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-06`; family: `v04_public.slope_stability.oms_trial_circles`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2459,11 +2359,10 @@ Compute FS_trial_1, the factor of safety of the first circle listed, and FS_min,
 | `FS_min` | 2.05866 | - | ±2 % |
 
 ---
-
 ### T4P-SL-07-0ecf91e38bb3
 
-- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2479,11 +2378,10 @@ Neglect seismic loading, and neglect tension cracks other than the crack describ
 | `FS_wedge` | 3.03179 | - | ±2 % |
 
 ---
-
 ### T4P-SL-07-178e10fb08ef
 
-- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2500,11 +2398,10 @@ Compute FS_wedge, the factor of safety of the wedge against sliding on the seam.
 | `FS_wedge` | 2.41561 | - | ±2 % |
 
 ---
-
 ### T4P-SL-07-1f53091fc486
 
-- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2521,11 +2418,10 @@ Find FS_wedge for sliding on the clay seam. Neglect seismic loading, and neglect
 | `FS_wedge` | 1.48358 | - | ±2 % |
 
 ---
-
 ### T4P-SL-07-6cb01052f622
 
-- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2542,11 +2438,10 @@ Compute FS_wedge, the ratio of available seam resistance to the driving force.
 | `FS_wedge` | 2.54137 | - | ±2 % |
 
 ---
-
 ### T4P-SL-07-8321a51ead36
 
-- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2563,11 +2458,10 @@ Compute FS_wedge, the factor of safety of the wedge against sliding on the seam.
 | `FS_wedge` | 2.01707 | - | ±2 % |
 
 ---
-
 ### T4P-SL-07-ab3fbe6c32ce
 
-- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2584,11 +2478,10 @@ Compute how safe the wedge is against sliding on the seam, as FS_wedge.
 | `FS_wedge` | 1.54121 | - | ±2 % |
 
 ---
-
 ### T4P-SL-07-b83b55c55ae4
 
-- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2605,11 +2498,10 @@ Compute the safety factor FS_wedge of the block of fill on its clay seam.
 | `FS_wedge` | 3.04075 | - | ±2 % |
 
 ---
-
 ### T4P-SL-07-ca244d1ba030
 
-- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2626,11 +2518,10 @@ Find how safe the wedge is against sliding on the seam, as FS_wedge. Neglect sei
 | `FS_wedge` | 1.96592 | - | ±2 % |
 
 ---
-
 ### T4P-SL-07-d5899cbba953
 
-- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-07`; family: `v04_public.slope_stability.seam_wedge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2645,11 +2536,10 @@ Use uplift on the seam falling linearly from the crack-base water pressure to ze
 | `FS_wedge` | 1.5233 | - | ±2 % |
 
 ---
-
 ### T4P-SL-08-21013df6886d
 
-- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2672,11 +2562,10 @@ Neglect tension cracks and seismic loading. Solve by Bishop's simplified method 
 | `FS_bishop` | 2.32448 | - | ±2 % |
 
 ---
-
 ### T4P-SL-08-44b639faf8aa
 
-- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2700,11 +2589,10 @@ Compute the converged Bishop factor of safety FS_bishop.
 | `FS_bishop` | 1.94516 | - | ±2 % |
 
 ---
-
 ### T4P-SL-08-4565260dd23d
 
-- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2728,11 +2616,10 @@ Compute the converged Bishop factor of safety FS_bishop.
 | `FS_bishop` | 1.69256 | - | ±2 % |
 
 ---
-
 ### T4P-SL-08-5247304e6956
 
-- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2754,11 +2641,10 @@ Use Bishop's simplified method with W = γ·b·h and u = r_u·γ·h, iterating u
 | `FS_bishop` | 1.61022 | - | ±2 % |
 
 ---
-
 ### T4P-SL-08-770cfede458a
 
-- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2782,11 +2668,10 @@ Use Bishop's simplified method with W = γ·b·h and u = r_u·γ·h, iterating u
 | `FS_bishop` | 2.14811 | - | ±2 % |
 
 ---
-
 ### T4P-SL-08-aa97c831234b
 
-- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2808,11 +2693,10 @@ Iterate Bishop's simplified method to convergence, taking W = γ·b·h and u = r
 | `FS_bishop` | 1.03439 | - | ±2 % |
 
 ---
-
 ### T4P-SL-08-eff013c1ee9a
 
-- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2835,11 +2719,10 @@ Neglect tension cracks and seismic loading. Use Bishop's simplified method with 
 | `FS_bishop` | 1.37132 | - | ±2 % |
 
 ---
-
 ### T4P-SL-08-f6967c3d30c6
 
-- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2863,11 +2746,10 @@ Find FS_bishop for this circle. Neglect tension cracks and seismic loading.
 | `FS_bishop` | 2.43522 | - | ±2 % |
 
 ---
-
 ### T4P-SL-08-fc68ecabba12
 
-- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SL-08`; family: `v04_public.slope_stability.bishop_pore_ratio`
+- Source: dual_implementation
 
 **Problem**
 

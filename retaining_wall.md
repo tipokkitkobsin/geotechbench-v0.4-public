@@ -5,8 +5,8 @@
 ---
 ### M4P-151
 
-- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
+- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
 
 **Problem**
 
@@ -19,11 +19,10 @@ Construct the lateral pressure diagram due to a line load of 700 lb/ft located 1
 | `ph_3ft_psf` | 11 | psf | ±0.5 % |
 
 ---
-
 ### M4P-152
 
-- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
+- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
 
 **Problem**
 
@@ -36,11 +35,10 @@ Construct the lateral pressure diagram due to a line load of 700 lb/ft located 1
 | `ph_6ft_psf` | 17.8 | psf | ±0.5 % |
 
 ---
-
 ### M4P-153
 
-- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
+- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
 
 **Problem**
 
@@ -53,11 +51,10 @@ Construct the lateral pressure diagram due to a line load of 700 lb/ft located 1
 | `ph_9ft_psf` | 19.4 | psf | ±0.5 % |
 
 ---
-
 ### M4P-154
 
-- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
+- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
 
 **Problem**
 
@@ -70,11 +67,10 @@ Construct the lateral pressure diagram due to a line load of 700 lb/ft located 1
 | `ph_12ft_psf` | 17.8 | psf | ±0.5 % |
 
 ---
-
 ### M4P-155
 
-- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
+- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
 
 **Problem**
 
@@ -87,11 +83,10 @@ Construct the lateral pressure diagram due to a line load of 700 lb/ft located 1
 | `ph_15ft_psf` | 14.9 | psf | ±0.5 % |
 
 ---
-
 ### M4P-156
 
-- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
+- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
 
 **Problem**
 
@@ -104,11 +99,10 @@ Construct the lateral pressure diagram due to a line load of 700 lb/ft located 1
 | `ph_18ft_psf` | 12 | psf | ±0.5 % |
 
 ---
-
 ### M4P-157
 
-- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
+- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
 
 **Problem**
 
@@ -121,11 +115,10 @@ Construct the lateral pressure diagram due to a line load of 700 lb/ft located 1
 | `ph_21ft_psf` | 9.5 | psf | ±1 % |
 
 ---
-
 ### M4P-158
 
-- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
+- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
 
 **Problem**
 
@@ -138,11 +131,10 @@ Construct the lateral pressure diagram due to a line load of 700 lb/ft located 1
 | `ph_24ft_psf` | 7.5 | psf | ±1 % |
 
 ---
-
 ### M4P-159
 
-- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
+- Template: `fhwa-nhi-06-089__ex-10-2`; family: `manual_v04.fhwa-nhi-06-089`
+- Source: Soils and Foundations Reference Manual, Volume II (FHWA NHI-06-089) (2006), Ex 10-2, p. 10-32, 10-33, 10-34
 
 **Problem**
 
@@ -156,11 +148,10 @@ Construct the lateral pressure diagram due to a line load of 700 lb/ft located 1
 | `ph_30ft_psf` | 4.8 | psf | ±1.05 % |
 
 ---
-
 ### M4P-211
 
-- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
+- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
 
 **Problem**
 
@@ -173,11 +164,10 @@ Figure 14(b), Example Calculations for Dynamic Loading on Walls. Case 1 - Vertic
 | `ka_case1` | 0.27 | dimensionless | ±1.86 % |
 
 ---
-
 ### M4P-212
 
-- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
+- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
 
 **Problem**
 
@@ -190,11 +180,10 @@ Figure 14(b), Example Calculations for Dynamic Loading on Walls. Case 1 - Vertic
 | `f1_lb` | 6480 | lb | ±0.5 % |
 
 ---
-
 ### M4P-213
 
-- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
+- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
 
 **Problem**
 
@@ -207,11 +196,10 @@ Figure 14(b), Example Calculations for Dynamic Loading on Walls. Case 1 - Vertic
 | `f2_lb` | 3600 | lb | ±1.39 % |
 
 ---
-
 ### M4P-214
 
-- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
+- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
 
 **Problem**
 
@@ -224,11 +212,10 @@ Figure 14(b), Example Calculations for Dynamic Loading on Walls. Case 1 - Vertic
 | `psi_deg` | 12 | deg | ±4.17 % |
 
 ---
-
 ### M4P-215
 
-- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
+- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
 
 **Problem**
 
@@ -241,11 +228,10 @@ Figure 14(b), Example Calculations for Dynamic Loading on Walls. Case 1 - Vertic
 | `factor_f` | 0.9 | dimensionless | ±5.56 % |
 
 ---
-
 ### M4P-216
 
-- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
+- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
 
 **Problem**
 
@@ -258,11 +244,10 @@ Figure 14(b), Example Calculations for Dynamic Loading on Walls. Case 1 - Vertic
 | `ka_star` | 0.71 | dimensionless | ±1 % |
 
 ---
-
 ### M4P-217
 
-- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
+- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
 
 **Problem**
 
@@ -275,11 +260,10 @@ Figure 14(b), Example Calculations for Dynamic Loading on Walls. Case 1 - Vertic
 | `ka_static` | 0.41 | dimensionless | ±1.22 % |
 
 ---
-
 ### M4P-218
 
-- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
+- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
 
 **Problem**
 
@@ -292,11 +276,10 @@ Figure 14(b), Example Calculations for Dynamic Loading on Walls. Case 1 - Vertic
 | `p_a_lb` | 9840 | lb | ±0.5 % |
 
 ---
-
 ### M4P-219
 
-- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
+- Template: `navfac-dm7-02__ch3-fig-14b-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 14b example, p. 7.2-62, 7.2-69, 7.2-78, 7.2-79, 7.2-80
 
 **Problem**
 
@@ -310,11 +293,10 @@ Figure 14(b), Example Calculations for Dynamic Loading on Walls. Case 1 - Vertic
 | `delta_p_e_lb` | 4729 | lb | ±5 % |
 
 ---
-
 ### M4P-221
 
-- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
+- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
 
 **Problem**
 
@@ -327,11 +309,10 @@ Figure 21, Example of Analysis of Anchored Bulkhead. A sheet pile bulkhead is re
 | `sigma_h_b_ksf` | 0.23 | ksf | ±2.18 % |
 
 ---
-
 ### M4P-222
 
-- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
+- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
 
 **Problem**
 
@@ -344,11 +325,10 @@ Figure 21, Example of Analysis of Anchored Bulkhead. A sheet pile bulkhead is re
 | `sigma_h_c_lower_ksf` | 0.46 | ksf | ±1.09 % |
 
 ---
-
 ### M4P-223
 
-- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
+- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
 
 **Problem**
 
@@ -361,11 +341,10 @@ Figure 21, Example of Analysis of Anchored Bulkhead. A sheet pile bulkhead is re
 | `sigma_h_e_ksf` | 0.83 | ksf | ±1 % |
 
 ---
-
 ### M4P-224
 
-- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
+- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
 
 **Problem**
 
@@ -378,11 +357,10 @@ Figure 21, Example of Analysis of Anchored Bulkhead. A sheet pile bulkhead is re
 | `fs_toe` | 2.61 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-226
 
-- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
+- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
 
 **Problem**
 
@@ -395,11 +373,10 @@ Figure 21, Example of Analysis of Anchored Bulkhead. A sheet pile bulkhead is re
 | `x_zero_shear_ft` | 13.6 | ft | ±0.5 % |
 
 ---
-
 ### M4P-227
 
-- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
+- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
 
 **Problem**
 
@@ -412,11 +389,10 @@ Figure 21, Example of Analysis of Anchored Bulkhead. A sheet pile bulkhead is re
 | `m_max_ft_kips` | 86.9 | ft-kips | ±0.5 % |
 
 ---
-
 ### M4P-228
 
-- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
+- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
 
 **Problem**
 
@@ -429,11 +405,10 @@ Figure 21, Example of Analysis of Anchored Bulkhead. A sheet pile bulkhead is re
 | `rho_in2_per_lb` | 6.7 | in2/lb | ±1 % |
 
 ---
-
 ### M4P-229
 
-- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
+- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
 
 **Problem**
 
@@ -447,11 +422,10 @@ Figure 21, Example of Analysis of Anchored Bulkhead. A sheet pile bulkhead is re
 | `f_s_psi` | 22600 | psi | ±0.5 % |
 
 ---
-
 ### M4P-441
 
-- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
+- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
 
 **Problem**
 
@@ -464,11 +438,10 @@ Find the lateral forces and pressures acting on the wall for the seismic conditi
 | `alpha_drive_deg` | 41.426 | deg | ±0.5 % |
 
 ---
-
 ### M4P-442
 
-- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
+- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
 
 **Problem**
 
@@ -482,11 +455,10 @@ Find the lateral forces and pressures acting on the wall for the seismic conditi
 | `k_b` | 0.2764 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-443
 
-- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
+- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
 
 **Problem**
 
@@ -501,15 +473,14 @@ Find the lateral forces and pressures acting on the wall for the seismic conditi
 | `p_base_ksf` | 0.5273 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-444
 
-- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
+- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
 
 **Problem**
 
-Find the lateral forces and pressures acting on the wall for the seismic condition. Soil properties (on both sides of wall): γ = 0.12 k/ft3 (moist weight), γb = 0.0625 k/ft3 (buoyancy weight), γs = 0.125 k/ft3 (saturated weight), φ = 35°, c = 0. Seismic coefficients: kH = 0.20, kv = 0. Figure: concrete gravity wall, γ (CONCRETE) = 0.15 KCF, base 18' wide, height 25' = h with a vertical back face on the driving side, crest 6' wide; the front face slopes from the crest down to a point 6' above the base at the toe (12' horizontally), then is vertical to the base. Driving side: the backfill surface rises from the top of the wall at 3 horizontal to 1 vertical (angle β); water table 12' = hs above the base. Resisting side: level ground (β = 0) 6' = hs above the base, with the water table at the ground surface. Uplift under the base varies linearly from 0.75 KSF at the heel to 0.375 KSF at the toe. Driving side, seismic active wedge with the full φ (no strength mobilization factor): c1 = 2(tan φ − kh)/(1 + kh tan φ) (Eq. 3-57), c2 = [tan φ (1 − tan φ tan β) − (tan β + kh)]/[tan φ (1 + kh tan φ)] (Eq. 3-58), α = tan⁻¹[(c1 + √(c1² + 4c2))/2] (Eq. 3-56); K = (1 − tan φ cot α)/(1 + tan φ tan α), KA = K tan α/(tan α − tan β) (Eq. 3-54), Kb = K[1 + (tan α/(tan α − tan β) − 1)(γ/γb)] (Appendix H); static force PA = ½KAγ(h − hs)² + ½hs[2KAγ(h − hs) + Kbγbhs] (Eq. 3-69), pressure KAγ times the depth down to the water table then increasing by Kbγb per foot; dynamic increment ΔPAE = kh[γh²/(2(tan α − tan β)) + (γs − γ)hs²/(2 tan α)] (Eq. 3-71); water force Pws = ½γw hs² (Eq. 3-70), with γw = γs − γb. Each part of ΔPAE is distributed as an inverted triangle (maximum at its top, zero at the base): the moist-weight part kh γh²/[2(tan α − tan β)] over the full height h, the (γs − γ) part over hs. Permissible simplification: take the soil weight above and below the water table equal to the moist weight (moist-weight part only). Resisting side (Mononobe-Okabe passive wedge, full φ): c1 = 2(tan φ − kh)/(1 + kh tan φ) (Eq. 3-60), c2 = (tan φ − kh)/[tan φ (1 + kh tan φ)] (Eq. 3-61), α = tan⁻¹[(−c1 + √(c1² + 4c2))/2] (Eq. 3-59); KP = (1 + tan φ cot α)/(1 − tan φ tan α) (Eq. 3-77); PP = ½KPγbh² over h = 6 ft (Eq. 3-73); ΔPPE = kh γs h²/(2 tan α) (Eq. 3-75); Pws = ½γw hs² (Eq. 3-74). Inertia force due to the weight of the wall: kh W, acting at the height of the centroid of the wall section above the base. Determine the dynamic increment ΔPAE on the driving side, in kips per foot, and the height YE of its line of action above the base, in ft.
+Find the lateral forces and pressures acting on the wall for the seismic condition. Soil properties (on both sides of wall): γ = 0.12 k/ft3 (moist weight), γb = 0.0625 k/ft3 (buoyancy weight), γs = 0.125 k/ft3 (saturated weight), φ = 35°, c = 0. Seismic coefficients: kH = 0.20, kv = 0. Figure: concrete gravity wall, γ (CONCRETE) = 0.15 KCF, base 18' wide, height 25' = h with a vertical back face on the driving side, crest 6' wide; the front face slopes from the crest down to a point 6' above the base at the toe (12' horizontally), then is vertical to the base. Driving side: the backfill surface rises from the top of the wall at 3 horizontal to 1 vertical (angle β); water table 12' = hs above the base. Resisting side: level ground (β = 0) 6' = hs above the base, with the water table at the ground surface. Uplift under the base varies linearly from 0.75 KSF at the heel to 0.375 KSF at the toe. Driving side, seismic active wedge with the full φ (no strength mobilization factor): c1 = 2(tan φ − kh)/(1 + kh tan φ) (Eq. 3-57), c2 = [tan φ (1 − tan φ tan β) − (tan β + kh)]/[tan φ (1 + kh tan φ)] (Eq. 3-58), α = tan⁻¹[(c1 + √(c1² + 4c2))/2] (Eq. 3-56); K = (1 − tan φ cot α)/(1 + tan φ tan α), KA = K tan α/(tan α − tan β) (Eq. 3-54), Kb = K[1 + (tan α/(tan α − tan β) − 1)(γ/γb)] (Appendix H); static force PA = ½KAγ(h − hs)² + ½hs[2KAγ(h − hs) + Kbγbhs] (Eq. 3-69), pressure KAγ times the depth down to the water table then increasing by Kbγb per foot; dynamic increment ΔPAE = kh[γh²/(2(tan α − tan β)) + (γs − γ)hs²/(2 tan α)] (Eq. 3-71); water force Pws = ½γw hs² (Eq. 3-70), with γw = γs − γb. Each part of ΔPAE is distributed as an inverted triangle (maximum at its top, zero at the base): the moist-weight part kh γh²/[2(tan α − tan β)] over the full height h, the (γs − γ) part over hs. Permissible simplification: take the soil weight above and below the water table equal to the moist weight (moist-weight part only). Resisting side (Mononobe-Okabe passive wedge, full φ): c1 = 2(tan φ − kh)/(1 + kh tan φ) (Eq. 3-60), c2 = (tan φ − kh)/[tan φ (1 + kh tan φ)] (Eq. 3-61), α = tan⁻¹[(−c1 + √(c1² + 4c2))/2] (Eq. 3-59); KP = (1 + tan φ cot α)/(1 − tan φ tan α) (Eq. 3-77); PP = ½KPγbh² over h = 6 ft (Eq. 3-73); ΔPPE = kh γs h²/(2 tan α) (Eq. 3-75); Pws = ½γw hs² (Eq. 3-74). Inertia force due to the weight of the wall: kh W, acting at the height of the centroid of the wall section above the base. Determine the dynamic increment ΔPAE on the driving side by the full Eq. 3-71, in kips per foot, and the height YE of its line of action above the base, in ft.
 
 **Answer**
 
@@ -519,11 +490,10 @@ Find the lateral forces and pressures acting on the wall for the seismic conditi
 | `y_e_ft` | 16.61 | ft | ±0.5 % |
 
 ---
-
 ### M4P-445
 
-- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
+- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
 
 **Problem**
 
@@ -536,11 +506,10 @@ Find the lateral forces and pressures acting on the wall for the seismic conditi
 | `p_ws_drive_kips` | 4.5 | kips | ±0.5 % |
 
 ---
-
 ### M4P-446
 
-- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
+- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
 
 **Problem**
 
@@ -554,11 +523,10 @@ Find the lateral forces and pressures acting on the wall for the seismic conditi
 | `k_p` | 3.7144 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-447
 
-- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
+- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
 
 **Problem**
 
@@ -573,11 +541,10 @@ Find the lateral forces and pressures acting on the wall for the seismic conditi
 | `p_ws_resist_kips` | 1.13 | kips | ±0.5 % |
 
 ---
-
 ### M4P-448
 
-- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
+- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
 
 **Problem**
 
@@ -592,11 +559,10 @@ Find the lateral forces and pressures acting on the wall for the seismic conditi
 | `kh_w_kips` | 10.08 | kips | ±0.5 % |
 
 ---
-
 ### M4P-449
 
-- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
+- Template: `usace-em-1110-2-2502__app-m-ex-11`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 11, p. M-64, M-65, M-66, M-67, M-68, M-69
 
 **Problem**
 
@@ -610,11 +576,10 @@ Find the lateral forces and pressures acting on the wall for the seismic conditi
 | `p_top_simplified_ksf` | 1.0927 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-451
 
-- Template: `usace-em-1110-2-2502__app-m-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 2, p. M-5, M-6
+- Template: `usace-em-1110-2-2502__app-m-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 2, p. M-5, M-6
 
 **Problem**
 
@@ -627,11 +592,10 @@ Find the lateral earth force and pressure distribution acting on Surface AB. Fig
 | `alpha_deg` | 45.466 | deg | ±0.5 % |
 
 ---
-
 ### M4P-452
 
-- Template: `usace-em-1110-2-2502__app-m-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 2, p. M-5, M-6
+- Template: `usace-em-1110-2-2502__app-m-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 2, p. M-5, M-6
 
 **Problem**
 
@@ -644,11 +608,10 @@ Find the lateral earth force and pressure distribution acting on Surface AB. Fig
 | `k1` | 0.5937 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-453
 
-- Template: `usace-em-1110-2-2502__app-m-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 2, p. M-5, M-6
+- Template: `usace-em-1110-2-2502__app-m-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 2, p. M-5, M-6
 
 **Problem**
 
@@ -661,11 +624,10 @@ Find the lateral earth force and pressure distribution acting on Surface AB. Fig
 | `p_b_ksf` | 1.4248 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-454
 
-- Template: `usace-em-1110-2-2502__app-m-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 2, p. M-5, M-6
+- Template: `usace-em-1110-2-2502__app-m-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 2, p. M-5, M-6
 
 **Problem**
 
@@ -679,11 +641,10 @@ Find the lateral earth force and pressure distribution acting on Surface AB. Fig
 | `y_p_ee_ft` | 6.67 | ft | ±0.5 % |
 
 ---
-
 ### M4P-461
 
-- Template: `usace-em-1110-2-2502__app-m-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 3, p. M-7, M-8, M-9, M-10
+- Template: `usace-em-1110-2-2502__app-m-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 3, p. M-7, M-8, M-9, M-10
 
 **Problem**
 
@@ -697,11 +658,10 @@ Find lateral earth and water forces acting on Surface ABC. Use earth pressure co
 | `k_b` | 0.728 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-462
 
-- Template: `usace-em-1110-2-2502__app-m-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 3, p. M-7, M-8, M-9, M-10
+- Template: `usace-em-1110-2-2502__app-m-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 3, p. M-7, M-8, M-9, M-10
 
 **Problem**
 
@@ -715,11 +675,10 @@ Find lateral earth and water forces acting on Surface ABC. Use earth pressure co
 | `p_c_ksf` | 1.1852 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-463
 
-- Template: `usace-em-1110-2-2502__app-m-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 3, p. M-7, M-8, M-9, M-10
+- Template: `usace-em-1110-2-2502__app-m-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 3, p. M-7, M-8, M-9, M-10
 
 **Problem**
 
@@ -733,11 +692,10 @@ Find lateral earth and water forces acting on Surface ABC. Use earth pressure co
 | `y_p_ee_ft` | 7.08 | ft | ±0.5 % |
 
 ---
-
 ### M4P-464
 
-- Template: `usace-em-1110-2-2502__app-m-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 3, p. M-7, M-8, M-9, M-10
+- Template: `usace-em-1110-2-2502__app-m-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 3, p. M-7, M-8, M-9, M-10
 
 **Problem**
 
@@ -751,11 +709,10 @@ Find lateral earth and water forces acting on Surface ABC. Use earth pressure co
 | `y_p_w_ft` | 3.33 | ft | ±0.5 % |
 
 ---
-
 ### M4P-465
 
-- Template: `usace-em-1110-2-2502__app-m-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 3, p. M-7, M-8, M-9, M-10
+- Template: `usace-em-1110-2-2502__app-m-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 3, p. M-7, M-8, M-9, M-10
 
 **Problem**
 
@@ -769,11 +726,10 @@ Find lateral earth and water forces acting on Surface ABC. Use earth pressure co
 | `p_max_kips_per_ft` | 13.33 | kips/ft | ±0.5 % |
 
 ---
-
 ### M4P-471
 
-- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
+- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
 
 **Problem**
 
@@ -786,11 +742,10 @@ Find lateral soil force (PEE) that will act on Surface ABC. Show the effect of w
 | `alpha_deg` | 65.354 | deg | ±0.5 % |
 
 ---
-
 ### M4P-472
 
-- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
+- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
 
 **Problem**
 
@@ -804,11 +759,10 @@ Find lateral soil force (PEE) that will act on Surface ABC. Show the effect of w
 | `alpha_wet_deg` | 78.104 | deg | ±0.5 % |
 
 ---
-
 ### M4P-473
 
-- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
+- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
 
 **Problem**
 
@@ -826,11 +780,10 @@ Find lateral soil force (PEE) that will act on Surface ABC. Show the effect of w
 | `k_v_wet` | 1.17407 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-474
 
-- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
+- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
 
 **Problem**
 
@@ -845,11 +798,10 @@ Find lateral soil force (PEE) that will act on Surface ABC. Show the effect of w
 | `p_ee_kips_per_ft` | 13.063 | kips/ft | ±0.5 % |
 
 ---
-
 ### M4P-475
 
-- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
+- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
 
 **Problem**
 
@@ -864,11 +816,10 @@ Find lateral soil force (PEE) that will act on Surface ABC. Show the effect of w
 | `p_ee_kips_per_ft` | 13.219 | kips/ft | ±0.5 % |
 
 ---
-
 ### M4P-476
 
-- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
+- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
 
 **Problem**
 
@@ -881,11 +832,10 @@ Find lateral soil force (PEE) that will act on Surface ABC. Show the effect of w
 | `p_ee_kips_per_ft` | 13.22 | kips/ft | ±0.5 % |
 
 ---
-
 ### M4P-477
 
-- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
+- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
 
 **Problem**
 
@@ -899,11 +849,10 @@ Find lateral soil force (PEE) that will act on Surface ABC. Show the effect of w
 | `y_p_v_ft` | 17.15 | ft | ±0.5 % |
 
 ---
-
 ### M4P-478
 
-- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
+- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
 
 **Problem**
 
@@ -917,11 +866,10 @@ Find lateral soil force (PEE) that will act on Surface ABC. Show the effect of w
 | `p_c_ksf` | 0.7114 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-479
 
-- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
+- Template: `usace-em-1110-2-2502__app-m-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 4, p. M-11, M-12, M-13, M-14, M-15, M-16, M-17, M-18, M-19, M-20
 
 **Problem**
 
@@ -935,11 +883,10 @@ Find lateral soil force (PEE) that will act on Surface ABC. Show the effect of w
 | `p_c_ksf` | 0.5474 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-481
 
-- Template: `usace-em-1110-2-2502__app-m-ex-5`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 5, p. M-21, M-22, M-23, M-24, M-25, M-26, M-27
+- Template: `usace-em-1110-2-2502__app-m-ex-5`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 5, p. M-21, M-22, M-23, M-24, M-25, M-26, M-27
 
 **Problem**
 
@@ -953,11 +900,10 @@ Find lateral earth force acting on Surface ABC. Use moist unit weight of soil to
 | `d_c_ft` | 7.86 | ft | ±0.5 % |
 
 ---
-
 ### M4P-482
 
-- Template: `usace-em-1110-2-2502__app-m-ex-5`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 5, p. M-21, M-22, M-23, M-24, M-25, M-26, M-27
+- Template: `usace-em-1110-2-2502__app-m-ex-5`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 5, p. M-21, M-22, M-23, M-24, M-25, M-26, M-27
 
 **Problem**
 
@@ -971,11 +917,10 @@ Find lateral earth force acting on Surface ABC. Use moist unit weight of soil to
 | `k_b` | 2.5773 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-483
 
-- Template: `usace-em-1110-2-2502__app-m-ex-5`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 5, p. M-21, M-22, M-23, M-24, M-25, M-26, M-27
+- Template: `usace-em-1110-2-2502__app-m-ex-5`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 5, p. M-21, M-22, M-23, M-24, M-25, M-26, M-27
 
 **Problem**
 
@@ -990,15 +935,16 @@ Find lateral earth force acting on Surface ABC. Use moist unit weight of soil to
 | `p_c_ksf` | 1.6414 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-484
 
-- Template: `usace-em-1110-2-2502__app-m-ex-5`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 5, p. M-21, M-22, M-23, M-24, M-25, M-26, M-27
+- Template: `usace-em-1110-2-2502__app-m-ex-5`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 5, p. M-21, M-22, M-23, M-24, M-25, M-26, M-27
 
 **Problem**
 
 Find lateral earth force acting on Surface ABC. Use moist unit weight of soil to calculate α. Check solution by iteration of Equation 3-23. Figure: the backfill surface slopes up away from the wall at 4 horizontal to 1 vertical (angle β) and meets the vertical back face ABC of the wall at A; h = 18' from A down to C, the water table at B with hs = 10' from B down to C. The driving wedge is bounded by a tension crack of depth dc at its upper end and by the slip plane rising from C at angle α. γMOIST = 0.120 KCF, γSAT. = 0.125 KCF, γBOUY. = 0.0625 KCF, Φ = 0, c = 0.60 KCF, SMF = 2/3, cd = 0.40 KSF, tan β = 1/4. Slip-plane angle with the moist unit weight γm (Eqs. 3-28 to 3-30 with φ = 0): A = 2cd/[γm(h + dc)], c1 = [4cd tan β/(γm(h + dc))]/A, c2 = [−tan β + 2cd/(γm(h + dc))]/A, α = tan⁻¹[(c1 + √(c1² + 4c2))/2] (Eq. 3-25), with the tension-crack depth dc = (cd/γm)/(sin α cos α) (Equation I-2 with φ = 0, Appendix I). Start from an estimate α = 40° and repeat until α converges; take α to the nearest degree and compute dc at that angle. Coefficients (Appendix H): K = (1 − tan φd cot α)/(1 + tan φd tan α), K1 = K tan α/(tan α − tan β), Kb = K[1 + (tan α/(tan α − tan β) − 1)(γm/γb)]. Force: PEE = ½K1γm(h − hs − dc)² + ½hs[2K1γm(h − hs − dc) + Kbγbhs]; no pressure acts over the crack depth dc below A, the pressure increases by K1γm per foot from zero at depth dc to the water table, then by Kbγb per foot below it. Equation 3-23 for this wedge: PEE = W tan α − cd L/cos α − Pw, with W = γm(h² − dc²)/[2(tan α − tan β)] + (γs − γm) hs²/(2 tan α), dc = (cd/γm)/(sin α cos α), L = (h − dc)/[cos α (tan α − tan β)], Pw = ½γw hs² and γw = 0.0625 kcf; the critical α gives the largest PEE. By iteration of Equation 3-23, determine the critical slip-plane angle, to the nearest degree, and the lateral earth force PEE, in kips per foot.
+
+Search α in whole degrees near the coefficient angle, as trial angles of 28°, 29° and 30°; the critical α is the trial that gives the largest PEE.
 
 **Answer**
 
@@ -1008,11 +954,10 @@ Find lateral earth force acting on Surface ABC. Use moist unit weight of soil to
 | `p_ee_kips_per_ft` | 8.36 | kips/ft | ±0.5 % |
 
 ---
-
 ### M4P-491
 
-- Template: `usace-em-1110-2-2502__app-m-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 6, p. M-28, M-29, M-30, M-31, M-32, M-33, M-34
+- Template: `usace-em-1110-2-2502__app-m-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 6, p. M-28, M-29, M-30, M-31, M-32, M-33, M-34
 
 **Problem**
 
@@ -1025,11 +970,10 @@ Find the lateral earth forces on Surfaces CD and DE (stratified soil). Figure: t
 | `alpha2_deg` | 33 | deg | ±1.52 % |
 
 ---
-
 ### M4P-492
 
-- Template: `usace-em-1110-2-2502__app-m-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 6, p. M-28, M-29, M-30, M-31, M-32, M-33, M-34
+- Template: `usace-em-1110-2-2502__app-m-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 6, p. M-28, M-29, M-30, M-31, M-32, M-33, M-34
 
 **Problem**
 
@@ -1042,11 +986,10 @@ Find the lateral earth forces on Surfaces CD and DE (stratified soil). Figure: t
 | `alpha1_deg` | 46.547 | deg | ±0.5 % |
 
 ---
-
 ### M4P-493
 
-- Template: `usace-em-1110-2-2502__app-m-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 6, p. M-28, M-29, M-30, M-31, M-32, M-33, M-34
+- Template: `usace-em-1110-2-2502__app-m-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 6, p. M-28, M-29, M-30, M-31, M-32, M-33, M-34
 
 **Problem**
 
@@ -1061,11 +1004,10 @@ Find the lateral earth forces on Surfaces CD and DE (stratified soil). Figure: t
 | `k_v_wedge2` | 0.3514 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-494
 
-- Template: `usace-em-1110-2-2502__app-m-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 6, p. M-28, M-29, M-30, M-31, M-32, M-33, M-34
+- Template: `usace-em-1110-2-2502__app-m-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 6, p. M-28, M-29, M-30, M-31, M-32, M-33, M-34
 
 **Problem**
 
@@ -1080,11 +1022,10 @@ Find the lateral earth forces on Surfaces CD and DE (stratified soil). Figure: t
 | `p_hb_ksf` | 1.0795 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-495
 
-- Template: `usace-em-1110-2-2502__app-m-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 6, p. M-28, M-29, M-30, M-31, M-32, M-33, M-34
+- Template: `usace-em-1110-2-2502__app-m-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 6, p. M-28, M-29, M-30, M-31, M-32, M-33, M-34
 
 **Problem**
 
@@ -1100,11 +1041,10 @@ Find the lateral earth forces on Surfaces CD and DE (stratified soil). Figure: t
 | `p_he_ksf` | 2.3825 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-496
 
-- Template: `usace-em-1110-2-2502__app-m-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 6, p. M-28, M-29, M-30, M-31, M-32, M-33, M-34
+- Template: `usace-em-1110-2-2502__app-m-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 6, p. M-28, M-29, M-30, M-31, M-32, M-33, M-34
 
 **Problem**
 
@@ -1119,11 +1059,10 @@ Find the lateral earth forces on Surfaces CD and DE (stratified soil). Figure: t
 | `y_p_ee2_ft` | 4.41 | ft | ±0.5 % |
 
 ---
-
 ### M4P-501
 
-- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
+- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
 
 **Problem**
 
@@ -1136,11 +1075,10 @@ Find the lateral earth force and pressure distribution on Surfaces FG and HI whe
 | `alpha_bc_deg` | 56.866 | deg | ±0.5 % |
 
 ---
-
 ### M4P-502
 
-- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
+- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
 
 **Problem**
 
@@ -1153,11 +1091,10 @@ Find the lateral earth force and pressure distribution on Surfaces FG and HI whe
 | `alpha_deg` | 57.473 | deg | ±0.5 % |
 
 ---
-
 ### M4P-503
 
-- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
+- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
 
 **Problem**
 
@@ -1171,11 +1108,10 @@ Find the lateral earth force and pressure distribution on Surfaces FG and HI whe
 | `k_v` | 0.636407 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-504
 
-- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
+- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
 
 **Problem**
 
@@ -1190,11 +1126,10 @@ Find the lateral earth force and pressure distribution on Surfaces FG and HI whe
 | `p_ee_kips_per_ft` | 21.445 | kips/ft | ±0.5 % |
 
 ---
-
 ### M4P-505
 
-- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
+- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
 
 **Problem**
 
@@ -1209,11 +1144,10 @@ Find the lateral earth force and pressure distribution on Surfaces FG and HI whe
 | `y_p_ee_ft` | 9.47 | ft | ±0.5 % |
 
 ---
-
 ### M4P-506
 
-- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
+- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
 
 **Problem**
 
@@ -1226,11 +1160,10 @@ Find the lateral earth force and pressure distribution on Surfaces FG and HI whe
 | `alpha_resist_deg` | 15.917 | deg | ±0.5 % |
 
 ---
-
 ### M4P-507
 
-- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
+- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
 
 **Problem**
 
@@ -1244,11 +1177,10 @@ Find the lateral earth force and pressure distribution on Surfaces FG and HI whe
 | `k1_resist` | 1.61955 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-508
 
-- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
+- Template: `usace-em-1110-2-2502__app-m-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 7, p. M-35, M-36, M-37, M-38, M-39, M-40
 
 **Problem**
 
@@ -1262,11 +1194,10 @@ Find the lateral earth force and pressure distribution on Surfaces FG and HI whe
 | `p_h_ksf` | 1.5548 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-511
 
-- Template: `usace-em-1110-2-2502__app-m-ex-9`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 9, p. M-52, M-53, M-54, M-55, M-56, M-57
+- Template: `usace-em-1110-2-2502__app-m-ex-9`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 9, p. M-52, M-53, M-54, M-55, M-56, M-57
 
 **Problem**
 
@@ -1279,11 +1210,10 @@ Compute lateral earth pressure using pressure coefficients. Check by wedge metho
 | `alpha_deg` | 44.302 | deg | ±0.5 % |
 
 ---
-
 ### M4P-512
 
-- Template: `usace-em-1110-2-2502__app-m-ex-9`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 9, p. M-52, M-53, M-54, M-55, M-56, M-57
+- Template: `usace-em-1110-2-2502__app-m-ex-9`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 9, p. M-52, M-53, M-54, M-55, M-56, M-57
 
 **Problem**
 
@@ -1297,11 +1227,10 @@ Compute lateral earth pressure using pressure coefficients. Check by wedge metho
 | `k1` | 0.6082 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-513
 
-- Template: `usace-em-1110-2-2502__app-m-ex-9`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 9, p. M-52, M-53, M-54, M-55, M-56, M-57
+- Template: `usace-em-1110-2-2502__app-m-ex-9`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 9, p. M-52, M-53, M-54, M-55, M-56, M-57
 
 **Problem**
 
@@ -1317,11 +1246,10 @@ Compute lateral earth pressure using pressure coefficients. Check by wedge metho
 | `p_e_ksf` | 1.4597 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-514
 
-- Template: `usace-em-1110-2-2502__app-m-ex-9`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 9, p. M-52, M-53, M-54, M-55, M-56, M-57
+- Template: `usace-em-1110-2-2502__app-m-ex-9`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App M Ex 9, p. M-52, M-53, M-54, M-55, M-56, M-57
 
 **Problem**
 
@@ -1336,11 +1264,10 @@ Compute lateral earth pressure using pressure coefficients. Check by wedge metho
 | `p_be_kips` | 15.435 | kips | ±0.5 % |
 
 ---
-
 ### M4P-521
 
-- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
+- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
 
 **Problem**
 
@@ -1355,11 +1282,10 @@ Analyze the wall shown below for stability and bearing capacity. Find the reinfo
 | `alpha1_deg` | 46.55 | deg | ±0.5 % |
 
 ---
-
 ### M4P-522
 
-- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
+- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
 
 **Problem**
 
@@ -1374,11 +1300,10 @@ Analyze the wall shown below for stability and bearing capacity. Find the reinfo
 | `k_v` | 0.5952 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-523
 
-- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
+- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
 
 **Problem**
 
@@ -1395,11 +1320,10 @@ Analyze the wall shown below for stability and bearing capacity. Find the reinfo
 | `p_e_ksf` | 1.2683 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-524
 
-- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
+- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
 
 **Problem**
 
@@ -1412,11 +1336,10 @@ Analyze the wall shown below for stability and bearing capacity. Find the reinfo
 | `v_kips` | 2.673 | kips | ±0.5 % |
 
 ---
-
 ### M4P-525
 
-- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
+- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
 
 **Problem**
 
@@ -1432,11 +1355,10 @@ Analyze the wall shown below for stability and bearing capacity. Find the reinfo
 | `x_soil_ft` | 13.8 | ft | ±0.5 % |
 
 ---
-
 ### M4P-526
 
-- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
+- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
 
 **Problem**
 
@@ -1453,11 +1375,10 @@ Analyze the wall shown below for stability and bearing capacity. Find the reinfo
 | `q_heel_ksf` | 0.5698 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-527
 
-- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
+- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
 
 **Problem**
 
@@ -1470,11 +1391,10 @@ Analyze the wall shown below for stability and bearing capacity. Find the reinfo
 | `allowable_t_kips` | 31.56 | kips | ±0.5 % |
 
 ---
-
 ### M4P-528
 
-- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
+- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
 
 **Problem**
 
@@ -1488,11 +1408,10 @@ Analyze the wall shown below for stability and bearing capacity. Find the reinfo
 | `b_bar_ft` | 14.68 | ft | ±0.5 % |
 
 ---
-
 ### M4P-529
 
-- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
+- Template: `usace-em-1110-2-2502__app-n-ex-1`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 1, p. N-3, N-4, N-5, N-6, N-7, N-8, N-9, N-10, N-11, N-12, N-13
 
 **Problem**
 
@@ -1506,11 +1425,10 @@ Analyze the wall shown below for stability and bearing capacity. Find the reinfo
 | `fs_bearing` | 6.38 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-531
 
-- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
+- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
 
 **Problem**
 
@@ -1524,11 +1442,10 @@ Analyze the wall below for overturning, sliding and bearing capacity. Case R2, u
 | `k_foundation` | 0.3439 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-532
 
-- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
+- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
 
 **Problem**
 
@@ -1542,11 +1459,10 @@ Analyze the wall below for overturning, sliding and bearing capacity. Case R2, u
 | `k1` | 0.4583 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-533
 
-- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
+- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
 
 **Problem**
 
@@ -1560,11 +1476,10 @@ Analyze the wall below for overturning, sliding and bearing capacity. Case R2, u
 | `k_b` | 0.5103 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-534
 
-- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
+- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
 
 **Problem**
 
@@ -1580,11 +1495,10 @@ Analyze the wall below for overturning, sliding and bearing capacity. Case R2, u
 | `p_c_ksf` | 2.0035 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-535
 
-- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
+- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
 
 **Problem**
 
@@ -1600,11 +1514,10 @@ Analyze the wall below for overturning, sliding and bearing capacity. Case R2, u
 | `x_u_ft` | 16.33 | ft | ±0.5 % |
 
 ---
-
 ### M4P-536
 
-- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
+- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
 
 **Problem**
 
@@ -1620,11 +1533,10 @@ Analyze the wall below for overturning, sliding and bearing capacity. Case R2, u
 | `compressed_width_ft` | 18.09 | ft | ±0.5 % |
 
 ---
-
 ### M4P-537
 
-- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
+- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
 
 **Problem**
 
@@ -1637,11 +1549,10 @@ Analyze the wall below for overturning, sliding and bearing capacity. Case R2, u
 | `allowable_t_kips` | 136.14 | kips | ±0.5 % |
 
 ---
-
 ### M4P-538
 
-- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
+- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
 
 **Problem**
 
@@ -1656,11 +1567,10 @@ Analyze the wall below for overturning, sliding and bearing capacity. Case R2, u
 | `b_bar_ft` | 12.06 | ft | ±0.5 % |
 
 ---
-
 ### M4P-539
 
-- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
+- Template: `usace-em-1110-2-2502__app-n-ex-2`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 2, p. N-18, N-19, N-20, N-21, N-22, N-23
 
 **Problem**
 
@@ -1674,11 +1584,10 @@ Analyze the wall below for overturning, sliding and bearing capacity. Case R2, u
 | `fs_bearing` | 11.5 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-541
 
-- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
+- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
 
 **Problem**
 
@@ -1694,11 +1603,10 @@ Analyze the wall for overturning stability, sliding and bearing capacity. Determ
 | `u_e_ksf` | 0.7688 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-542
 
-- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
+- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
 
 **Problem**
 
@@ -1713,11 +1621,10 @@ Analyze the wall for overturning stability, sliding and bearing capacity. Determ
 | `f_landside_water_kips` | 4.79 | kips | ±0.5 % |
 
 ---
-
 ### M4P-543
 
-- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
+- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
 
 **Problem**
 
@@ -1732,11 +1639,10 @@ Analyze the wall for overturning stability, sliding and bearing capacity. Determ
 | `x_r_ft` | 7.87 | ft | ±0.5 % |
 
 ---
-
 ### M4P-544
 
-- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
+- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
 
 **Problem**
 
@@ -1750,11 +1656,10 @@ Analyze the wall for overturning stability, sliding and bearing capacity. Determ
 | `t_kips` | 3.15 | kips | ±0.9 % |
 
 ---
-
 ### M4P-545
 
-- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
+- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
 
 **Problem**
 
@@ -1768,11 +1673,10 @@ Analyze the wall for overturning stability, sliding and bearing capacity. Determ
 | `allowable_t_drained_kips` | 5.24 | kips | ±0.5 % |
 
 ---
-
 ### M4P-546
 
-- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
+- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
 
 **Problem**
 
@@ -1787,11 +1691,10 @@ Analyze the wall for overturning stability, sliding and bearing capacity. Determ
 | `t_kips` | 5.28 | kips | ±0.5 % |
 
 ---
-
 ### M4P-547
 
-- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
+- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
 
 **Problem**
 
@@ -1807,11 +1710,10 @@ Analyze the wall for overturning stability, sliding and bearing capacity. Determ
 | `allowable_t_kips` | 5.5 | kips | ±0.5 % |
 
 ---
-
 ### M4P-548
 
-- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
+- Template: `usace-em-1110-2-2502__app-n-ex-3`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 3, p. N-24, N-25, N-26, N-27, N-28, N-29, N-30, N-31, N-32, N-33
 
 **Problem**
 
@@ -1824,11 +1726,10 @@ Analyze the wall for overturning stability, sliding and bearing capacity. Determ
 | `delta_deg` | 12.02 | deg | ±0.9 % |
 
 ---
-
 ### M4P-551
 
-- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
+- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
 
 **Problem**
 
@@ -1842,11 +1743,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `u_d_ksf` | 0.2837 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-552
 
-- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
+- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
 
 **Problem**
 
@@ -1860,11 +1760,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `x_u_ft` | 9.54 | ft | ±0.5 % |
 
 ---
-
 ### M4P-553
 
-- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
+- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
 
 **Problem**
 
@@ -1878,11 +1777,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `f_landside_water_kips` | 3.12 | kips | ±0.5 % |
 
 ---
-
 ### M4P-554
 
-- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
+- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
 
 **Problem**
 
@@ -1897,11 +1795,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `m_d_kft` | 55.42 | ft-kips | ±0.5 % |
 
 ---
-
 ### M4P-555
 
-- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
+- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
 
 **Problem**
 
@@ -1916,11 +1813,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `x_r_ft` | 5.78 | ft | ±0.5 % |
 
 ---
-
 ### M4P-556
 
-- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
+- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
 
 **Problem**
 
@@ -1933,11 +1829,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `allowable_t_kips` | 9.89 | kips | ±0.5 % |
 
 ---
-
 ### M4P-557
 
-- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
+- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
 
 **Problem**
 
@@ -1952,11 +1847,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `b_bar_ft` | 11.56 | ft | ±0.5 % |
 
 ---
-
 ### M4P-558
 
-- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
+- Template: `usace-em-1110-2-2502__app-n-ex-4`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 4, p. N-41, N-42, N-43, N-44, N-45
 
 **Problem**
 
@@ -1970,11 +1864,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `fs_bearing` | 3.24 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-561
 
-- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
+- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
 
 **Problem**
 
@@ -1988,11 +1881,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Determine water 
 | `u_d_ksf` | 0.821 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-562
 
-- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
+- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
 
 **Problem**
 
@@ -2007,11 +1899,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Determine water 
 | `p_o_kips` | 0.1437 | kips | ±0.5 % |
 
 ---
-
 ### M4P-563
 
-- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
+- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
 
 **Problem**
 
@@ -2026,11 +1917,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Determine water 
 | `f_landside_water_kips` | 1.407 | kips | ±0.5 % |
 
 ---
-
 ### M4P-564
 
-- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
+- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
 
 **Problem**
 
@@ -2046,11 +1936,11 @@ Analyze the wall for overturning, sliding and bearing capacity. Determine water 
 | `compressed_width_ft` | 16.92 | ft | ±0.5 % |
 
 ---
-
 ### M4P-565
 
-- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
+- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
+- Manual erratum: Manual erratum (EM 1110-2-2502 App. N Ex. 5): the page prints 11.22 as (N′ tan φ + ca)/1.33, but 11.22 is the undivided numerator; divided by 1.33 it is 8.44, below T = 8.58, so the manual's 'sliding satisfied' does not follow. This item asks for the numerator, so its key (the printed 11.22) stands.
 
 **Problem**
 
@@ -2063,11 +1953,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Determine water 
 | `resistance_kips` | 11.22 | kips | ±0.5 % |
 
 ---
-
 ### M4P-566
 
-- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
+- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
 
 **Problem**
 
@@ -2082,11 +1971,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Determine water 
 | `b_bar_ft` | 11.28 | ft | ±0.5 % |
 
 ---
-
 ### M4P-567
 
-- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
+- Template: `usace-em-1110-2-2502__app-n-ex-5`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 5, p. N-52, N-53, N-54, N-55, N-56
 
 **Problem**
 
@@ -2100,11 +1988,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Determine water 
 | `fs_bearing` | 2.82 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-571
 
-- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
+- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
 
 **Problem**
 
@@ -2120,11 +2007,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `u_e_ksf` | 1.852 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-572
 
-- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
+- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
 
 **Problem**
 
@@ -2138,11 +2024,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `p_w_kips` | 61.88 | kips | ±0.5 % |
 
 ---
-
 ### M4P-573
 
-- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
+- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
 
 **Problem**
 
@@ -2158,11 +2043,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `soil_below_f_kips` | 28.74 | kips | ±0.5 % |
 
 ---
-
 ### M4P-574
 
-- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
+- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
 
 **Problem**
 
@@ -2177,11 +2061,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `x_r_ft` | 13.9 | ft | ±0.5 % |
 
 ---
-
 ### M4P-575
 
-- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
+- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
 
 **Problem**
 
@@ -2195,11 +2078,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `sum_h_kips` | 32.13 | kips | ±0.5 % |
 
 ---
-
 ### M4P-576
 
-- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
+- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
 
 **Problem**
 
@@ -2214,11 +2096,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `a_ft` | 17.65 | ft | ±0.5 % |
 
 ---
-
 ### M4P-577
 
-- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
+- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
 
 **Problem**
 
@@ -2232,11 +2113,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `allowable_t_kips` | 24.36 | kips | ±0.5 % |
 
 ---
-
 ### M4P-578
 
-- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
+- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
 
 **Problem**
 
@@ -2251,11 +2131,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `b_bar_ft` | 35.3 | ft | ±0.5 % |
 
 ---
-
 ### M4P-579
 
-- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
+- Template: `usace-em-1110-2-2502__app-n-ex-6`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 6, p. N-57, N-58, N-59, N-60, N-61, N-62
 
 **Problem**
 
@@ -2269,11 +2148,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Use the line of 
 | `fs_bearing` | 3.05 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-581
 
-- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
+- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
 
 **Problem**
 
@@ -2288,11 +2166,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Load Case C2b, b
 | `u_d_ksf` | 0.505 | ksf | ±0.5 % |
 
 ---
-
 ### M4P-582
 
-- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
+- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
 
 **Problem**
 
@@ -2306,11 +2183,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Load Case C2b, b
 | `y_delta_static_ft` | 6.077 | ft | ±0.5 % |
 
 ---
-
 ### M4P-583
 
-- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
+- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
 
 **Problem**
 
@@ -2324,11 +2200,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Load Case C2b, b
 | `p_o_kips` | 1.296 | kips | ±0.5 % |
 
 ---
-
 ### M4P-584
 
-- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
+- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
 
 **Problem**
 
@@ -2344,11 +2219,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Load Case C2b, b
 | `w_static_kips` | 3.664 | kips | ±0.5 % |
 
 ---
-
 ### M4P-585
 
-- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
+- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
 
 **Problem**
 
@@ -2364,11 +2238,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Load Case C2b, b
 | `compressed_width_ft` | 18.96 | ft | ±0.5 % |
 
 ---
-
 ### M4P-586
 
-- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
+- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
 
 **Problem**
 
@@ -2381,11 +2254,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Load Case C2b, b
 | `allowable_t_kips` | 13.65 | kips | ±0.5 % |
 
 ---
-
 ### M4P-587
 
-- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
+- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
 
 **Problem**
 
@@ -2400,11 +2272,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Load Case C2b, b
 | `b_bar_ft` | 12.64 | ft | ±0.5 % |
 
 ---
-
 ### M4P-588
 
-- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`; dataset version 0.4.0
-- Source: tier `manual_v04`; Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
+- Template: `usace-em-1110-2-2502__app-n-ex-7`; family: `manual_v04.usace-em-1110-2-2502`
+- Source: Engineering and Design: Retaining and Flood Walls (EM 1110-2-2502) (1989), App N Ex 7, p. N-63, N-64, N-65, N-66, N-67
 
 **Problem**
 
@@ -2418,11 +2289,10 @@ Analyze the wall for overturning, sliding and bearing capacity. Load Case C2b, b
 | `fs_bearing` | 2.22 | dimensionless | ±0.5 % |
 
 ---
-
 ### M4P-628
 
-- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`; dataset version 0.4.0
-- Source: tier `manual_v04`; Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
+- Template: `navfac-dm7-02__ch3-fig-21-example`; family: `manual_v04.navfac-dm7-02`
+- Source: Foundations and Earth Structures, Design Manual 7.02 (NAVFAC DM-7.02) (1986), Ch3 Fig 21 example, p. 7.2-93
 
 **Problem**
 
@@ -2435,40 +2305,38 @@ Figure 21, Example of Analysis of Anchored Bulkhead. A sheet pile bulkhead is re
 | `sigma_h_c_upper_ksf` | 0.65 | ksf | ±1 % |
 
 ---
-
 ### RW-406-0d20395ae43e
 
-- Template: `RW-406`; family: `retaining_v03.cantilever_governing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-406`; family: `retaining_v03.cantilever_governing`
+- Source: published_example
 
 **Problem**
 
-The cantilever section: base 1.68 m, retained height 6 m. Groundwater lies well below the base of the wall.
+The cantilever section: base 3.48 m, retained height 6 m. Groundwater lies well below the base of the wall.
 
-A free-draining granular backfill, 20 kN/m3, bears on the wall. With Ka = 0.32 already fixed, the design carries it into the stability chain. Set delta_b to 24 degrees for the base of the wall. Resisting weight by component, arm measured from the toe: moment arm 0.504 m: the upright stem weighs in at 186.3 kN/m; the concrete base pulls its weight at 131.1 kN/m, 0.84 m out; moment arm 1.26 m: the backfill over the heel weighs in at 372.6 kN/m. A geotextile strip, 0.3 m wide, wraps the drainage aggregate behind the wall.
+A free-draining granular backfill, 20 kN/m3, bears on the wall. With Ka = 0.32 already fixed, the design carries it into the stability chain. Set delta_b to 24 degrees for the base of the wall. Resisting weight by component, arm measured from the toe: moment arm 1.0725 m: the upright stem weighs in at 52.7796 kN/m; the concrete base pulls its weight at 47.6064 kN/m, 1.74 m out; moment arm 2.3775 m: the backfill over the heel weighs in at 239.463 kN/m. A geotextile strip, 0.3 m wide, wraps the drainage aggregate behind the wall.
 
-Quantify fs_governing, the smaller of the two factors of safety it is drawn from. Neglect wall friction unless a value is stated.
+Quantify fs_sliding, fs_overturning, and fs_governing, the smaller of those two factors of safety. Neglect wall friction unless a value is stated.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 2.66673 | - | ±2 % |
-| `fs_overturning` | 2.92316 | - | ±2 % |
-| `fs_governing` | 2.66673 | - | ±2 % |
+| `fs_sliding` | 1.31346 | - | ±2 % |
+| `fs_overturning` | 3.07623 | - | ±2 % |
+| `fs_governing` | 1.31346 | - | ±2 % |
 
 ---
-
 ### RW-406-6901f752a984
 
-- Template: `RW-406`; family: `retaining_v03.cantilever_governing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-406`; family: `retaining_v03.cantilever_governing`
+- Source: published_example
 
 **Problem**
 
-Base width is 1.1 m; the wall retains 5 m of backfill above it.
+Base width is 2.6 m; the wall retains 5 m of backfill above it.
 
-The retained material is compacted granular fill, 19.5 kN/m3. Borings behind the wall encountered no water table. Use Ka = 0.32, the coefficient of active earth pressure already settled on. A base-soil friction angle of 24 degrees applies to sliding. Component weights and their arms from the toe: 154 kN/m for the vertical stem, acting 0.33 m from the toe; the concrete base weighs 93.5 kN/m, arm 0.55 m from the toe; 0.825 m from the toe, the soil over the heel contributes 302.5 kN/m. The backfill grades to D50 = 0.43 mm with Dr around 60 percent.
+The retained material is compacted granular fill, 19.5 kN/m3. Borings behind the wall encountered no water table. Use Ka = 0.32, the coefficient of active earth pressure already settled on. A base-soil friction angle of 24 degrees applies to sliding. Component weights and their arms from the toe: 45.2592 kN/m for the vertical stem, acting 0.86 m from the toe; the concrete base weighs 31.824 kN/m, arm 1.3 m from the toe; 1.835 m from the toe, the soil over the heel contributes 133.959 kN/m. The backfill grades to D50 = 0.43 mm with Dr around 60 percent.
 
 Evaluate both factors of safety — fs_sliding and fs_overturning — plus fs_governing, whichever is smaller. Neglect wall friction unless a value is stated.
 
@@ -2476,22 +2344,21 @@ Evaluate both factors of safety — fs_sliding and fs_overturning — plus fs_go
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 3.13943 | - | ±2 % |
-| `fs_overturning` | 2.70621 | - | ±2 % |
-| `fs_governing` | 2.70621 | - | ±2 % |
+| `fs_sliding` | 1.20464 | - | ±2 % |
+| `fs_overturning` | 2.50853 | - | ±2 % |
+| `fs_governing` | 1.20464 | - | ±2 % |
 
 ---
-
 ### RW-406-7e769f62520a
 
-- Template: `RW-406`; family: `retaining_v03.cantilever_governing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-406`; family: `retaining_v03.cantilever_governing`
+- Source: published_example
 
 **Problem**
 
-Wall geometry: 6.75 m of retained backfill on a 1.485 m base.
+Wall geometry: 6.75 m of retained backfill on a 3.51 m base.
 
-A free-draining granular backfill, 19 kN/m3, bears on the wall. The retained backfill is dry; no water table was found. Design has already fixed the active pressure coefficient at Ka = 0.32. The base-to-soil interface carries 23 degrees of friction. Three components stabilise the wall: the vertical stem contributes 219.375 kN/m at a 0.4455 m moment arm; the concrete base weighs 184.275 kN/m, arm 0.7425 m from the toe; the soil over the heel contributes 473.85 kN/m at a 1.11375 m moment arm. Weep holes are spaced 1.8 m apart along the stem.
+A free-draining granular backfill, 19 kN/m3, bears on the wall. The retained backfill is dry; no water table was found. Design has already fixed the active pressure coefficient at Ka = 0.32. The base-to-soil interface carries 23 degrees of friction. Three components stabilise the wall: the vertical stem contributes 55.08 kN/m at a 1.065 m moment arm; the concrete base weighs 53.0712 kN/m, arm 1.755 m from the toe; the soil over the heel contributes 262.502 kN/m at a 2.38125 m moment arm. Weep holes are spaced 1.8 m apart along the stem.
 
 Evaluate the factor of safety against sliding fs_sliding, against overturning fs_overturning, and the governing value fs_governing, the smaller of the two. Neglect wall friction unless a value is stated.
 
@@ -2499,43 +2366,41 @@ Evaluate the factor of safety against sliding fs_sliding, against overturning fs
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 2.68917 | - | ±2 % |
-| `fs_overturning` | 2.44605 | - | ±2 % |
-| `fs_governing` | 2.44605 | - | ±2 % |
+| `fs_sliding` | 1.1359 | - | ±2 % |
+| `fs_overturning` | 2.49283 | - | ±2 % |
+| `fs_governing` | 1.1359 | - | ±2 % |
 
 ---
-
 ### RW-406-84ddde3f3c1b
 
-- Template: `RW-406`; family: `retaining_v03.cantilever_governing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-406`; family: `retaining_v03.cantilever_governing`
+- Source: published_example
 
 **Problem**
 
 Establish fs_sliding, fs_overturning, and the governing figure fs_governing — the smaller of the two — all dimensionless for the conditions below. Neglect wall friction unless a value is stated.
 
-Wall geometry: 6.75 m of retained backfill on a 1.62 m base. The retained fill weighs in at 20 kN/m3. The zone behind the wall tested dry in every boring. The coefficient of active earth pressure is taken as Ka = 0.33. The interface between base and soil carries 27 degrees of friction. The stabilising weight table gives: the stem adds 177.188 kN/m with a 0.486 m toe arm; moment arm 0.81 m: the base footing weighs in at 155.925 kN/m; the backfill above the heel adds 375.638 kN/m with a 1.215 m toe arm. Dr sits near 60 percent, the median grain size being 0.43 mm.
+Wall geometry: 6.75 m of retained backfill on a 3.645 m base. The retained fill weighs in at 20 kN/m3. The zone behind the wall tested dry in every boring. The coefficient of active earth pressure is taken as Ka = 0.33. The interface between base and soil carries 27 degrees of friction. The stabilising weight table gives: the stem adds 54.81 kN/m with a 1.09875 m toe arm; moment arm 1.8225 m: the base footing weighs in at 57.7368 kN/m; the backfill above the heel adds 287.296 kN/m with a 2.46563 m toe arm. Dr sits near 60 percent, the median grain size being 0.43 mm.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 2.4018 | - | ±2 % |
-| `fs_overturning` | 1.97697 | - | ±2 % |
-| `fs_governing` | 1.97697 | - | ±2 % |
+| `fs_sliding` | 1.35498 | - | ±2 % |
+| `fs_overturning` | 2.58294 | - | ±2 % |
+| `fs_governing` | 1.35498 | - | ±2 % |
 
 ---
-
 ### RW-406-aeb22264dd12
 
-- Template: `RW-406`; family: `retaining_v03.cantilever_governing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-406`; family: `retaining_v03.cantilever_governing`
+- Source: published_example
 
 **Problem**
 
-On a 1.68 m base, 6 m of backfill is retained.
+On a 3.48 m base, 6 m of backfill is retained.
 
-18.5 kN/m3 is the stated unit weight of the granular backfill. None of the borings behind the wall met a water table. The active earth pressure coefficient is given as Ka = 0.28. For sliding, the base-soil friction angle is 27 degrees. The design weight table reads: moment arm 0.504 m: the stem wall weighs in at 144 kN/m; the concrete base: 102 kN/m, 0.84 m from the toe; moment arm 1.26 m: the fill over the heel weighs in at 354 kN/m. Dr sits near 70 percent, the median grain size being 0.55 mm.
+18.5 kN/m3 is the stated unit weight of the granular backfill. None of the borings behind the wall met a water table. The active earth pressure coefficient is given as Ka = 0.28. For sliding, the base-soil friction angle is 27 degrees. The design weight table reads: moment arm 1.05 m: the stem wall weighs in at 47.4336 kN/m; the concrete base: 42.5952 kN/m, 1.74 m from the toe; moment arm 2.355 m: the fill over the heel weighs in at 228.521 kN/m. Dr sits near 70 percent, the median grain size being 0.55 mm.
 
 Evaluate the sliding and overturning FS values, and fs_governing marking the governing one, the smaller of the two. Neglect wall friction unless a value is stated.
 
@@ -2543,22 +2408,21 @@ Evaluate the sliding and overturning FS values, and fs_governing marking the gov
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 3.2788 | - | ±2 % |
-| `fs_overturning` | 3.24054 | - | ±2 % |
-| `fs_governing` | 3.24054 | - | ±2 % |
+| `fs_sliding` | 1.74077 | - | ±2 % |
+| `fs_overturning` | 3.55045 | - | ±2 % |
+| `fs_governing` | 1.74077 | - | ±2 % |
 
 ---
-
 ### RW-406-bbb43e4f5f2f
 
-- Template: `RW-406`; family: `retaining_v03.cantilever_governing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-406`; family: `retaining_v03.cantilever_governing`
+- Source: published_example
 
 **Problem**
 
-The wall retains 4.25 m of backfill on a base 0.85 m across.
+The wall retains 4.25 m of backfill on a base 2.125 m across.
 
-Backfill unit weight is 20 kN/m3 throughout the retained soil. Groundwater lies well below the base of the wall. Ka is fixed at 0.32 for the active pressure calculation. 22 degrees of friction is stated between base and soil. Three components stabilise the wall: the concrete stem carries 127.5 kN/m at 0.255 m out from the toe; the foundation slab carries 96.9 kN/m at 0.425 m out from the toe; the soil over the heel adds 285.6 kN/m with a 0.6375 m toe arm. Grain-size data show D50 of 0.25 mm; relative density is about 45 percent.
+Backfill unit weight is 20 kN/m3 throughout the retained soil. Groundwater lies well below the base of the wall. Ka is fixed at 0.32 for the active pressure calculation. 22 degrees of friction is stated between base and soil. Three components stabilise the wall: the concrete stem carries 33.12 kN/m at 0.71875 m out from the toe; the foundation slab carries 29.07 kN/m at 1.0625 m out from the toe; the soil over the heel adds 89.7 kN/m with a 1.51562 m toe arm. Grain-size data show D50 of 0.25 mm; relative density is about 45 percent.
 
 Evaluate three figures: fs_sliding, fs_overturning, and fs_governing, the smaller of the first two. Neglect wall friction unless a value is stated.
 
@@ -2566,41 +2430,39 @@ Evaluate three figures: fs_sliding, fs_overturning, and fs_governing, the smalle
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 3.56494 | - | ±2 % |
-| `fs_overturning` | 3.12353 | - | ±2 % |
-| `fs_governing` | 3.12353 | - | ±2 % |
+| `fs_sliding` | 1.06172 | - | ±2 % |
+| `fs_overturning` | 2.32823 | - | ±2 % |
+| `fs_governing` | 1.06172 | - | ±2 % |
 
 ---
-
 ### RW-406-c8e53d4e40f4
 
-- Template: `RW-406`; family: `retaining_v03.cantilever_governing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-406`; family: `retaining_v03.cantilever_governing`
+- Source: published_example
 
 **Problem**
 
 Establish fs_sliding, fs_overturning, and fs_governing for the governing case, the smaller of the two for the conditions below. Neglect wall friction unless a value is stated.
 
-On a 1.365 m base, 6.5 m of backfill is retained. Compacted fill at 20 kN/m3 makes up the backfill. No free water appears behind the wall. Take Ka = 0.26 as the coefficient of active earth pressure. The design base friction angle is 22 degrees. For the stability check, take: at an arm of 0.4095 m, the concrete stem weighs 204.75 kN/m; 0.6825 m from the toe, the footing slab contributes 204.75 kN/m; the fill over the heel carries 565.5 kN/m at 1.02375 m out from the toe. Sieve results place D50 at 0.49 mm, relative density roughly 65 percent.
+On a 3.315 m base, 6.5 m of backfill is retained. Compacted fill at 20 kN/m3 makes up the backfill. No free water appears behind the wall. Take Ka = 0.26 as the coefficient of active earth pressure. The design base friction angle is 22 degrees. For the stability check, take: at an arm of 0.98625 m, the concrete stem weighs 44.3772 kN/m; 1.6575 m from the toe, the footing slab contributes 50.1228 kN/m; the fill over the heel carries 254.905 kN/m at 2.22938 m out from the toe. Sieve results place D50 at 0.49 mm, relative density roughly 65 percent.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 3.58603 | - | ±2 % |
-| `fs_overturning` | 3.3718 | - | ±2 % |
-| `fs_governing` | 3.3718 | - | ±2 % |
+| `fs_sliding` | 1.2851 | - | ±2 % |
+| `fs_overturning` | 2.92059 | - | ±2 % |
+| `fs_governing` | 1.2851 | - | ±2 % |
 
 ---
-
 ### RW-406-f0a08b934478
 
-- Template: `RW-406`; family: `retaining_v03.cantilever_governing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-406`; family: `retaining_v03.cantilever_governing`
+- Source: published_example
 
 **Problem**
 
-Backfill unit weight is 20.5 kN/m3 throughout the retained soil. For this wall, Ka = 0.34 is the design's stated active coefficient. For sliding, the base-soil friction angle is 26 degrees. For the stability check, take: the vertical stem weighs 164.025 kN/m, arm 0.3915 m from the toe; the base footing carries 91.125 kN/m at 0.6525 m out from the toe; the soil over the heel weighs 352.35 kN/m, arm 0.97875 m from the toe. Sieve results place D50 at 0.55 mm, relative density roughly 70 percent. Groundwater sits far beneath the wall's zone of influence. The wall retains 4.5 m of backfill on a base 1.305 m across.
+Backfill unit weight is 20.5 kN/m3 throughout the retained soil. For this wall, Ka = 0.34 is the design's stated active coefficient. For sliding, the base-soil friction angle is 26 degrees. For the stability check, take: the vertical stem weighs 39.366 kN/m, arm 0.86625 m from the toe; the base footing carries 28.674 kN/m at 1.3275 m out from the toe; the soil over the heel weighs 131.698 kN/m, arm 1.86187 m from the toe. Sieve results place D50 at 0.55 mm, relative density roughly 70 percent. Groundwater sits far beneath the wall's zone of influence. The wall retains 4.5 m of backfill on a base 2.655 m across.
 
 Find fs_sliding, fs_overturning, and the governing figure fs_governing — the smaller of the two — all dimensionless. Neglect wall friction unless a value is stated.
 
@@ -2608,45 +2470,45 @@ Find fs_sliding, fs_overturning, and the governing figure fs_governing — the s
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 4.19856 | - | ±2 % |
-| `fs_overturning` | 4.42614 | - | ±2 % |
-| `fs_governing` | 4.19856 | - | ±2 % |
+| `fs_sliding` | 1.38043 | - | ±2 % |
+| `fs_overturning` | 2.99812 | - | ±2 % |
+| `fs_governing` | 1.38043 | - | ±2 % |
 
 ---
-
 ### RW-406-f51534b50531
 
-- Template: `RW-406`; family: `retaining_v03.cantilever_governing`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-406`; family: `retaining_v03.cantilever_governing`
+- Source: published_example
 
 **Problem**
 
-The cantilever section: base 1.8 m, retained height 6 m. No water table was met within the retained backfill.
+The cantilever section: base 3.6 m, retained height 6 m. No water table was met within the retained backfill.
 
-The backfill's unit weight is stated as 20 kN/m3. Ka has been set at 0.36 for this design. The base-to-soil interface carries 24 degrees of friction. Weight and arm, from the toe, for each component: the wall stem carries 118.8 kN/m at 0.54 m out from the toe; the base footing: 113.4 kN/m, 0.9 m from the toe; the soil over the heel pulls its weight at 307.8 kN/m, 1.35 m out. A geotextile strip, 0.36 m wide, wraps the drainage aggregate behind the wall.
+The backfill's unit weight is stated as 20 kN/m3. Ka has been set at 0.36 for this design. The base-to-soil interface carries 24 degrees of friction. Weight and arm, from the toe, for each component: the wall stem carries 42.5304 kN/m at 1.065 m out from the toe; the base footing: 54.432 kN/m, 1.8 m from the toe; the soil over the heel pulls its weight at 254.538 kN/m, 2.415 m out. A geotextile strip, 0.36 m wide, wraps the drainage aggregate behind the wall.
 
-Quantify fs_governing, the smaller of the two factors of safety it is drawn from. Neglect wall friction unless a value is stated.
+Quantify fs_sliding, fs_overturning, and fs_governing, the smaller of those two factors of safety. Neglect wall friction unless a value is stated.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 1.85512 | - | ±2 % |
-| `fs_overturning` | 2.24437 | - | ±2 % |
-| `fs_governing` | 1.85512 | - | ±2 % |
+| `fs_sliding` | 1.20755 | - | ±2 % |
+| `fs_overturning` | 2.92431 | - | ±2 % |
+| `fs_governing` | 1.20755 | - | ±2 % |
 
 ---
-
 ### RW-407-4381975d3469
 
-- Template: `RW-407`; family: `retaining_v03.line_load_water`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-407`; family: `retaining_v03.line_load_water`
+- Source: published_example
 
 **Problem**
 
 Clean backfill sand at 20 kN/m3 with phi = 37 degrees and no cohesion sits behind the wall. Line loading of 35 kN/m applies 2 m behind the top of the wall. ΣV = 820 kN/m for the wall and the backfill above the heel. The wall base develops a friction angle of 18 degrees against sliding. Boring logs place groundwater 1.5 m below the backfill surface. A wall retains 6.25 m of backfill above its base.
 
 Find the pair p_h_knm, fs_sliding — total thrust in kN/m, then sliding FS. Neglect wall friction unless a value is stated.
+
+Take the lateral thrust of the line load on the wall as 0.55Q when m ≤ 0.4 and 0.64Q/(m² + 1) when m > 0.4, where m is the load's distance from the wall divided by H. Use γ_w = 9.81 kN/m³ and the stated unit weight both above and below the water table (γ′ = γ − γ_w below it), and take no uplift on the base.
 
 **Answer**
 
@@ -2656,17 +2518,18 @@ Find the pair p_h_knm, fs_sliding — total thrust in kN/m, then sliding FS. Neg
 | `fs_sliding` | 1.33543 | - | ±2 % |
 
 ---
-
 ### RW-407-4550e9880a40
 
-- Template: `RW-407`; family: `retaining_v03.line_load_water`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-407`; family: `retaining_v03.line_load_water`
+- Source: published_example
 
 **Problem**
 
 Cohesionless backfill: phi 39 degrees, gamma 19.5 kN/m3. A 49 kN/m strip load, 5 m back from the wall, runs the length of the wall. Structure plus soil: 1290 kN/m of total vertical resistance. 19 degrees of friction is stated between base and soil. The phreatic surface behind the wall lies 3 m down. A retaining wall holds back a backfill 7.75 m high.
 
 Find both p_h_knm (kN/m) and fs_sliding, the sliding FS. Neglect wall friction unless a value is stated.
+
+Take the lateral thrust of the line load on the wall as 0.55Q when m ≤ 0.4 and 0.64Q/(m² + 1) when m > 0.4, where m is the load's distance from the wall divided by H. Use γ_w = 9.81 kN/m³ and the stated unit weight both above and below the water table (γ′ = γ − γ_w below it), and take no uplift on the base.
 
 **Answer**
 
@@ -2676,11 +2539,10 @@ Find both p_h_knm (kN/m) and fs_sliding, the sliding FS. Neglect wall friction u
 | `fs_sliding` | 1.84412 | - | ±2 % |
 
 ---
-
 ### RW-407-49a409b2c97d
 
-- Template: `RW-407`; family: `retaining_v03.line_load_water`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-407`; family: `retaining_v03.line_load_water`
+- Source: published_example
 
 **Problem**
 
@@ -2690,6 +2552,8 @@ The backfill is a clean sand, friction angle 42 degrees, unit weight 20.5 kN/m3,
 
 Quantify fs_sliding together with p_h_knm, its driving force in kN/m. Neglect wall friction unless a value is stated.
 
+Take the lateral thrust of the line load on the wall as 0.55Q when m ≤ 0.4 and 0.64Q/(m² + 1) when m > 0.4, where m is the load's distance from the wall divided by H. Use γ_w = 9.81 kN/m³ and the stated unit weight both above and below the water table (γ′ = γ − γ_w below it), and take no uplift on the base.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2698,17 +2562,18 @@ Quantify fs_sliding together with p_h_knm, its driving force in kN/m. Neglect wa
 | `fs_sliding` | 1.77617 | - | ±2 % |
 
 ---
-
 ### RW-407-49f948f10344
 
-- Template: `RW-407`; family: `retaining_v03.line_load_water`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-407`; family: `retaining_v03.line_load_water`
+- Source: published_example
 
 **Problem**
 
 Establish the total horizontal thrust p_h_knm (kN/m) and the factor of safety against sliding, fs_sliding for the conditions below. Neglect wall friction unless a value is stated.
 
 The wall's retained height is 6 m, backfill above the base. The backfill is a clean sand, friction angle 41 degrees, unit weight 19 kN/m3, with no effective cohesion. The phreatic surface behind the wall lies 4.5 m down. 1.5 m behind the wall, a line load of 24 kN/m acts parallel to it. The total vertical resistance, wall and soil together, is 270 kN/m. Sliding resistance uses a base friction angle of 23 degrees.
+
+Take the lateral thrust of the line load on the wall as 0.55Q when m ≤ 0.4 and 0.64Q/(m² + 1) when m > 0.4, where m is the load's distance from the wall divided by H. Use γ_w = 9.81 kN/m³ and the stated unit weight both above and below the water table (γ′ = γ − γ_w below it), and take no uplift on the base.
 
 **Answer**
 
@@ -2718,17 +2583,18 @@ The wall's retained height is 6 m, backfill above the base. The backfill is a cl
 | `fs_sliding` | 1.23271 | - | ±2 % |
 
 ---
-
 ### RW-407-546695b8357a
 
-- Template: `RW-407`; family: `retaining_v03.line_load_water`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-407`; family: `retaining_v03.line_load_water`
+- Source: published_example
 
 **Problem**
 
 Establish the total horizontal thrust p_h_knm (kN/m) and the factor of safety against sliding, fs_sliding for the conditions below. Neglect wall friction unless a value is stated.
 
 Behind a retaining wall, the backfill rises 7 m above the base. Cohesionless backfill: phi 34 degrees, gamma 19 kN/m3. Groundwater holds steady at 3.5 m depth behind the wall. A line load of 41 kN/m runs parallel to the wall, 1.5 m behind it. 900 kN/m is the combined weight of wall and backfill. Set delta_b to 22 degrees for the base of the wall.
+
+Take the lateral thrust of the line load on the wall as 0.55Q when m ≤ 0.4 and 0.64Q/(m² + 1) when m > 0.4, where m is the load's distance from the wall divided by H. Use γ_w = 9.81 kN/m³ and the stated unit weight both above and below the water table (γ′ = γ − γ_w below it), and take no uplift on the base.
 
 **Answer**
 
@@ -2738,11 +2604,10 @@ Behind a retaining wall, the backfill rises 7 m above the base. Cohesionless bac
 | `fs_sliding` | 1.84344 | - | ±2 % |
 
 ---
-
 ### RW-407-58eb0910e689
 
-- Template: `RW-407`; family: `retaining_v03.line_load_water`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-407`; family: `retaining_v03.line_load_water`
+- Source: published_example
 
 **Problem**
 
@@ -2752,6 +2617,8 @@ Cohesionless backfill: phi 37 degrees, gamma 20.5 kN/m3. Piezometers show the wa
 
 Evaluate two figures: the total horizontal thrust p_h_knm (kN/m) and fs_sliding. Neglect wall friction unless a value is stated.
 
+Take the lateral thrust of the line load on the wall as 0.55Q when m ≤ 0.4 and 0.64Q/(m² + 1) when m > 0.4, where m is the load's distance from the wall divided by H. Use γ_w = 9.81 kN/m³ and the stated unit weight both above and below the water table (γ′ = γ − γ_w below it), and take no uplift on the base.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2760,17 +2627,18 @@ Evaluate two figures: the total horizontal thrust p_h_knm (kN/m) and fs_sliding.
 | `fs_sliding` | 1.46281 | - | ±2 % |
 
 ---
-
 ### RW-407-6ac4b47ddd4b
 
-- Template: `RW-407`; family: `retaining_v03.line_load_water`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-407`; family: `retaining_v03.line_load_water`
+- Source: published_example
 
 **Problem**
 
 Investigation logs a clean backfill sand whose friction angle is 41 degrees at 19.5 kN/m3. Line loading of 36 kN/m applies 1.5 m behind the top of the wall. ΣV = 480 kN/m for the wall and the backfill above the heel. delta_b = 23 degrees governs sliding resistance at the base. The phreatic surface behind the wall lies 1.5 m down. Standing 6 m tall, the backfill leans on the wall.
 
 Find the pair p_h_knm, fs_sliding — total thrust in kN/m, then sliding FS. Neglect wall friction unless a value is stated.
+
+Take the lateral thrust of the line load on the wall as 0.55Q when m ≤ 0.4 and 0.64Q/(m² + 1) when m > 0.4, where m is the load's distance from the wall divided by H. Use γ_w = 9.81 kN/m³ and the stated unit weight both above and below the water table (γ′ = γ − γ_w below it), and take no uplift on the base.
 
 **Answer**
 
@@ -2780,11 +2648,10 @@ Find the pair p_h_knm, fs_sliding — total thrust in kN/m, then sliding FS. Neg
 | `fs_sliding` | 1.18876 | - | ±2 % |
 
 ---
-
 ### RW-407-83b2cef24894
 
-- Template: `RW-407`; family: `retaining_v03.line_load_water`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-407`; family: `retaining_v03.line_load_water`
+- Source: published_example
 
 **Problem**
 
@@ -2794,6 +2661,8 @@ Investigation logs a clean backfill sand whose friction angle is 42 degrees at 2
 
 Quantify fs_sliding together with p_h_knm, its driving force in kN/m. Neglect wall friction unless a value is stated.
 
+Take the lateral thrust of the line load on the wall as 0.55Q when m ≤ 0.4 and 0.64Q/(m² + 1) when m > 0.4, where m is the load's distance from the wall divided by H. Use γ_w = 9.81 kN/m³ and the stated unit weight both above and below the water table (γ′ = γ − γ_w below it), and take no uplift on the base.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2802,11 +2671,10 @@ Quantify fs_sliding together with p_h_knm, its driving force in kN/m. Neglect wa
 | `fs_sliding` | 1.42679 | - | ±2 % |
 
 ---
-
 ### RW-407-b414ef47b402
 
-- Template: `RW-407`; family: `retaining_v03.line_load_water`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-407`; family: `retaining_v03.line_load_water`
+- Source: published_example
 
 **Problem**
 
@@ -2816,6 +2684,8 @@ phi = 41 degrees and gamma = 20.5 kN/m3 describe the clean backfill sand; cohesi
 
 Evaluate two figures: the total horizontal thrust p_h_knm (kN/m) and fs_sliding. Neglect wall friction unless a value is stated.
 
+Take the lateral thrust of the line load on the wall as 0.55Q when m ≤ 0.4 and 0.64Q/(m² + 1) when m > 0.4, where m is the load's distance from the wall divided by H. Use γ_w = 9.81 kN/m³ and the stated unit weight both above and below the water table (γ′ = γ − γ_w below it), and take no uplift on the base.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2824,57 +2694,54 @@ Evaluate two figures: the total horizontal thrust p_h_knm (kN/m) and fs_sliding.
 | `fs_sliding` | 1.62804 | - | ±2 % |
 
 ---
-
 ### RW-408-030c635b7461
 
-- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`
+- Source: published_example
 
 **Problem**
 
 Establish fs_sliding, the factor of safety against sliding, plus the adequacy verdict for the conditions below. Neglect wall friction unless a value is stated.
 
-Wall geometry, in feet: 16 retained height on a 10 ft base. A granular fill, 117.5 pcf, sits behind the cantilever wall. The site investigation found the backfill dry throughout. The active earth pressure coefficient is given as Ka = 0.26. Set delta_b to 19 degrees for the base of the wall. The three resisting components, in kips/ft, come to: the vertical stem: 2.94567 kips/ft, 3 ft from the toe; the base carries 2.00841 kips/ft at 5 ft out from the toe; the heel backfill: 8.43534 kips/ft, 7.5 ft from the toe. Judge this design on sliding alone: 1.5 is the floor.
+Wall geometry, in feet: 16 retained height on a 8.61 ft base. A granular fill, 117.5 pcf, sits behind the cantilever wall. The site investigation found the backfill dry throughout. The active earth pressure coefficient is given as Ka = 0.26. Set delta_b to 19 degrees for the base of the wall. The three resisting components, in kips/ft, come to: the vertical stem: 2.48728 kips/ft, 2.7025 ft from the toe; the base carries 1.57853 kips/ft at 4.305 ft out from the toe; the heel backfill: 9.31666 kips/ft, 5.93125 ft from the toe. Judge this design on sliding alone: 1.5 is the floor.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 1.179 | - | ±2 % |
+| `fs_sliding` | 1.17839 | - | ±2 % |
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### RW-408-119d378ed2e4
 
-- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`
+- Source: published_example
 
 **Problem**
 
 Establish the sliding factor of safety fs_sliding and a pass-or-fail verdict for the conditions below. Neglect wall friction unless a value is stated.
 
-Base width is 8.5 ft; the wall retains 20 ft of backfill above it. Backfill unit weight is 110 pcf throughout the retained soil. Water was not struck in any of the borings behind the wall. The active pressure coefficient, Ka, is pinned at 0.35. The design base friction angle is 18 degrees. Reading the kips/ft table component by component: moment arm 2.55 ft: the wall stem weighs in at 6.17454 kips/ft; the concrete base: 5.86581 kips/ft, 4.25 ft from the toe; at an arm of 6.375 ft, the earth over the heel weighs 18.8323 kips/ft. Adequate means FS_sliding clears 1.5; nothing else is checked.
+Base width is 17.12 ft; the wall retains 20 ft of backfill above it. Backfill unit weight is 110 pcf throughout the retained soil. Water was not struck in any of the borings behind the wall. The active pressure coefficient, Ka, is pinned at 0.35. The design base friction angle is 18 degrees. Reading the kips/ft table component by component: moment arm 4.78 ft: the wall stem weighs in at 2.8234 kips/ft; the concrete base: 3.97573 kips/ft, 8.56 ft from the toe; at an arm of 11.2 ft, the earth over the heel weighs 24.0683 kips/ft. Adequate means FS_sliding clears 1.5; nothing else is checked.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 1.30275 | - | ±2 % |
+| `fs_sliding` | 1.30253 | - | ±2 % |
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### RW-408-21531b474eaa
 
-- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`
+- Source: published_example
 
 **Problem**
 
-The base spans 8.5 ft under a 15 ft retained backfill.
+The base spans 11.37 ft under a 15 ft retained backfill.
 
-Compacted fill at 120 pcf makes up the backfill. Groundwater lies well below the base of the wall. The active pressure coefficient, Ka, is pinned at 0.34. The interface between base and soil carries 18 degrees of friction. Reading the kips/ft table component by component: 2.55 ft from the toe, the upright stem contributes 3.61773 kips/ft; moment arm 4.25 ft: the footing slab weighs in at 4.30682 kips/ft; the soil over the heel: 9.30274 kips/ft, 6.375 ft from the toe. A sliding FS of 1.5 or more is the whole adequacy test.
+Compacted fill at 120 pcf makes up the backfill. Groundwater lies well below the base of the wall. The active pressure coefficient, Ka, is pinned at 0.34. The interface between base and soil carries 18 degrees of friction. Reading the kips/ft table component by component: 3.3675 ft from the toe, the upright stem contributes 2.08546 kips/ft; moment arm 5.685 ft: the footing slab weighs in at 3.47424 kips/ft; the soil over the heel: 11.6649 kips/ft, 7.63125 ft from the toe. A sliding FS of 1.5 or more is the whole adequacy test.
 
 Evaluate fs_sliding and whether the design passes the sliding check — the verdict. Neglect wall friction unless a value is stated.
 
@@ -2882,81 +2749,77 @@ Evaluate fs_sliding and whether the design passes the sliding check — the verd
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 1.2195 | - | ±2 % |
+| `fs_sliding` | 1.21931 | - | ±2 % |
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### RW-408-2a7336a11fd2
 
-- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`
+- Source: published_example
 
 **Problem**
 
 Establish fs_sliding together with the adequacy verdict for this design for the conditions below. Neglect wall friction unless a value is stated.
 
-A cantilever retaining wall is 18 ft tall on a base 10 ft wide. Granular backfill behind the wall weighs 117.5 pcf. The zone behind the wall tested dry in every boring. For this wall, Ka = 0.27 is the design's stated active coefficient. 16 degrees of friction is stated between base and soil. The wall's resisting weights, kips/ft each: the upright stem weighs 6.0463 kips/ft, arm 3 ft from the toe; 5 ft from the toe, the base footing contributes 4.79534 kips/ft; 10.0077 kips/ft for the backfill over the heel, acting 7.5 ft from the toe. Judge this design on sliding alone: 1.5 is the floor.
+A cantilever retaining wall is 18 ft tall on a base 11.74 ft wide. Granular backfill behind the wall weighs 117.5 pcf. The zone behind the wall tested dry in every boring. For this wall, Ka = 0.27 is the design's stated active coefficient. 16 degrees of friction is stated between base and soil. The wall's resisting weights, kips/ft each: the upright stem weighs 3.57997 kips/ft, arm 3.66 ft from the toe; 5.87 ft from the toe, the base footing contributes 3.30032 kips/ft; 13.9656 kips/ft for the backfill over the heel, acting 8.0625 ft from the toe. Judge this design on sliding alone: 1.5 is the floor.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 1.16325 | - | ±2 % |
+| `fs_sliding` | 1.16306 | - | ±2 % |
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### RW-408-56ad799c237a
 
-- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`
+- Source: published_example
 
 **Problem**
 
 Establish the sliding factor of safety fs_sliding and a pass-or-fail verdict for the conditions below. Neglect wall friction unless a value is stated.
 
-The wall retains 16 ft of backfill on a base 7 ft across. The retained material is compacted granular fill, 125 pcf. The retained backfill is dry; no water table was found. The stated coefficient of active pressure is Ka = 0.33. Set delta_b to 14 degrees for the base of the wall. The three resisting components, in kips/ft, come to: 7.27584 kips/ft for the wall stem, acting 2.1 ft from the toe; the base footing contributes 4.60803 kips/ft at a 3.5 ft moment arm; moment arm 5.25 ft: the backfill over the heel weighs in at 12.3689 kips/ft. A sliding FS of 1.5 or more is the whole adequacy test.
+The wall retains 16 ft of backfill on a base 14.88 ft across. The retained material is compacted granular fill, 125 pcf. The retained backfill is dry; no water table was found. The stated coefficient of active pressure is Ka = 0.33. Set delta_b to 14 degrees for the base of the wall. The three resisting components, in kips/ft, come to: 3.31841 kips/ft for the wall stem, acting 4.47 ft from the toe; the base footing contributes 3.45554 kips/ft at a 7.44 ft moment arm; moment arm 10.05 ft: the backfill over the heel weighs in at 17.4845 kips/ft. A sliding FS of 1.5 or more is the whole adequacy test.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 1.14525 | - | ±2 % |
+| `fs_sliding` | 1.14552 | - | ±2 % |
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### RW-408-6d118d885037
 
-- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`
+- Source: published_example
 
 **Problem**
 
 Establish fs_sliding and the adequacy call for this cantilever wall for the conditions below. Neglect wall friction unless a value is stated.
 
-Wall geometry, in feet: 16 retained height on a 12 ft base. Compacted fill at 107.5 pcf makes up the backfill. None of the borings behind the wall met a water table. For this wall, Ka = 0.3 is the design's stated active coefficient. The design base friction angle is 14 degrees. Weight and arm, from the toe, stated in kips/ft: the wall stem: 4.47471 kips/ft, 3.6 ft from the toe; the base footing adds 3.86452 kips/ft with a 6 ft toe arm; at an arm of 9 ft, the fill over the heel weighs 12.0004 kips/ft. Adequacy requires FS_sliding ≥ 1.5.
+Wall geometry, in feet: 16 retained height on a 14.02 ft base. Compacted fill at 107.5 pcf makes up the backfill. None of the borings behind the wall met a water table. For this wall, Ka = 0.3 is the design's stated active coefficient. The design base friction angle is 14 degrees. Weight and arm, from the toe, stated in kips/ft: the wall stem: 2.4335 kips/ft, 4.055 ft from the toe; the base footing adds 3.25583 kips/ft with a 7.01 ft toe arm; at an arm of 9.3125 ft, the fill over the heel weighs 14.6553 kips/ft. Adequacy requires FS_sliding ≥ 1.5.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 1.2285 | - | ±2 % |
+| `fs_sliding` | 1.22881 | - | ±2 % |
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### RW-408-7d27c99a3823
 
-- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`
+- Source: published_example
 
 **Problem**
 
-Base width is 8 ft; the wall retains 23 ft of backfill above it. Water was not struck in any of the borings behind the wall.
+Base width is 25.36 ft; the wall retains 23 ft of backfill above it. Water was not struck in any of the borings behind the wall.
 
-A granular fill, 110 pcf, sits behind the cantilever wall. With Ka = 0.32 already fixed, the design carries it into the stability chain. The base-to-soil interface carries 17 degrees of friction. The stabilising weight table, in kips per foot of wall: the concrete stem contributes 10.9356 kips/ft at a 2.4 ft moment arm; the concrete base pulls its weight at 10.9356 kips/ft, 4 ft out; 30.2031 kips/ft for the backfill above the heel, acting 6 ft from the toe. Only the sliding criterion governs here: 1.5 minimum FS.
+A granular fill, 110 pcf, sits behind the cantilever wall. With Ka = 0.32 already fixed, the design carries it into the stability chain. The base-to-soil interface carries 17 degrees of friction. The stabilising weight table, in kips per foot of wall: the concrete stem contributes 3.42016 kips/ft at a 6.865 ft moment arm; the concrete base pulls its weight at 6.50921 kips/ft, 12.68 ft out; 42.1431 kips/ft for the backfill above the heel, acting 16.375 ft from the toe. Only the sliding criterion governs here: 1.5 minimum FS.
 
 Quantify the wall's verdict, plus fs_sliding, its sliding factor of safety. Neglect wall friction unless a value is stated.
 
@@ -2964,21 +2827,20 @@ Quantify the wall's verdict, plus fs_sliding, its sliding factor of safety. Negl
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 1.71 | - | ±2 % |
+| `fs_sliding` | 1.70994 | - | ±2 % |
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### RW-408-ad6631b84e02
 
-- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`
+- Source: published_example
 
 **Problem**
 
-The base spans 7.5 ft under a 16 ft retained backfill.
+The base spans 12.49 ft under a 16 ft retained backfill.
 
-The retained material is compacted granular fill, 105 pcf. The zone behind the wall tested dry in every boring. Ka has been set at 0.26 for this design. Set delta_b to 19 degrees for the base of the wall. Per foot of wall, in kips: moment arm 2.25 ft: the vertical stem weighs in at 5.37056 kips/ft; 2.68528 kips/ft for the base slab, acting 3.75 ft from the toe; at an arm of 5.625 ft, the heel backfill weighs 9.84602 kips/ft. The wall passes when the sliding factor of safety is at or above 1.5.
+The retained material is compacted granular fill, 105 pcf. The zone behind the wall tested dry in every boring. Ka has been set at 0.26 for this design. Set delta_b to 19 degrees for the base of the wall. Per foot of wall, in kips: moment arm 3.8725 ft: the vertical stem weighs in at 3.39174 kips/ft; 2.28988 kips/ft for the base slab, acting 6.245 ft from the toe; at an arm of 8.55625 ft, the heel backfill weighs 12.2261 kips/ft. The wall passes when the sliding factor of safety is at or above 1.5.
 
 Evaluate the wall's verdict, plus fs_sliding, its sliding factor of safety. Neglect wall friction unless a value is stated.
 
@@ -2986,35 +2848,33 @@ Evaluate the wall's verdict, plus fs_sliding, its sliding factor of safety. Negl
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 1.764 | - | ±2 % |
+| `fs_sliding` | 1.76457 | - | ±2 % |
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### RW-408-f8f74d701d9f
 
-- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `RW-408`; family: `retaining_v03.cantilever_verdict_us`
+- Source: published_example
 
 **Problem**
 
 Establish the sliding factor of safety fs_sliding and a pass-or-fail verdict for the conditions below. Neglect wall friction unless a value is stated.
 
-Base width is 11 ft; the wall retains 16 ft of backfill above it. The soil behind the wall is granular fill weighing 115 pcf. Groundwater lies well below the base of the wall. Design has already fixed the active pressure coefficient at Ka = 0.31. Take 23 degrees as the base's friction angle. The three resisting components, in kips/ft, come to: the stem wall: 4.52669 kips/ft, 3.3 ft from the toe; the base footing adds 3.70366 kips/ft with a 5.5 ft toe arm; 12.3455 kips/ft for the earth over the heel, acting 8.25 ft from the toe. Adequate means FS_sliding clears 1.5; nothing else is checked.
+Base width is 13.53 ft; the wall retains 16 ft of backfill above it. The soil behind the wall is granular fill weighing 115 pcf. Groundwater lies well below the base of the wall. Design has already fixed the active pressure coefficient at Ka = 0.31. Take 23 degrees as the base's friction angle. The three resisting components, in kips/ft, come to: the stem wall: 2.44694 kips/ft, 3.9325 ft from the toe; the base footing adds 2.97667 kips/ft with a 6.765 ft toe arm; 15.1491 kips/ft for the earth over the heel, acting 9.00625 ft from the toe. Adequate means FS_sliding clears 1.5; nothing else is checked.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `fs_sliding` | 1.914 | - | ±2 % |
+| `fs_sliding` | 1.9137 | - | ±2 % |
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### T4P-RW-01-3e49d77abb2e
 
-- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3033,11 +2893,10 @@ Compute three numbers: P_active in kN/m, h_resultant in m, P_water in kN/m.
 | `P_water` | 371.259 | kN/m | ±2 % |
 
 ---
-
 ### T4P-RW-01-4bc1d66a330c
 
-- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3055,11 +2914,10 @@ Neglect wall friction unless a value is stated. Use Rankine K_a = tan²(45° −
 | `P_water` | 86.5242 | kN/m | ±2 % |
 
 ---
-
 ### T4P-RW-01-617acbd02e9d
 
-- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3078,11 +2936,10 @@ Compute the effective active thrust P_active (kN/m), its height h_resultant (m) 
 | `P_water` | 388.525 | kN/m | ±2 % |
 
 ---
-
 ### T4P-RW-01-74b769a38c0c
 
-- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3099,11 +2956,10 @@ Assume hydrostatic pore pressure and moist γ above the water table and γ_sat b
 | `P_water` | 346.097 | kN/m | ±2 % |
 
 ---
-
 ### T4P-RW-01-7fc16ad204a2
 
-- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3120,11 +2976,10 @@ Basis: Rankine K_a = tan²(45° − φ′/2); moist γ above the water table and
 | `P_water` | 388.525 | kN/m | ±2 % |
 
 ---
-
 ### T4P-RW-01-84acfd08be0c
 
-- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3143,11 +2998,10 @@ Groundwater behind the wall stands 3.5 m below the crest and does not flow. Adop
 | `P_water` | 388.525 | kN/m | ±2 % |
 
 ---
-
 ### T4P-RW-01-902d1131625c
 
-- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3164,11 +3018,10 @@ Basis: Rankine K_a = tan²(45° − φ′/2); moist γ above the water table and
 | `P_water` | 615.283 | kN/m | ±2 % |
 
 ---
-
 ### T4P-RW-01-bf75fc6b8e7c
 
-- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3187,11 +3040,10 @@ Work with Rankine K_a = tan²(45° − φ′/2), moist γ above the water table 
 | `P_water` | 329.812 | kN/m | ±2 % |
 
 ---
-
 ### T4P-RW-01-f6a651fdba74
 
-- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-01`; family: `v04_public.retaining_wall.water_in_backfill`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3210,11 +3062,10 @@ Find the soil-skeleton thrust P_active, the height h_resultant at which it acts 
 | `P_water` | 461.511 | kN/m | ±2 % |
 
 ---
-
 ### T4P-RW-02-359682551b9a
 
-- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3234,11 +3085,10 @@ Find what width the sliding check needs (B_sliding), what the overturning check 
 | `B_design` | 3.31093 | m | ±2 % |
 
 ---
-
 ### T4P-RW-02-4676a9eb3239
 
-- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3258,11 +3108,10 @@ Find the active thrust P_active (kN/m), the widths B_sliding and B_overturning t
 | `B_design` | 2.47558 | m | ±2 % |
 
 ---
-
 ### T4P-RW-02-70ea36df2091
 
-- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3282,11 +3131,10 @@ Following the office method, the full Coulomb thrust P_active = ½K_AγH² is ap
 | `B_design` | 3.16473 | m | ±2 % |
 
 ---
-
 ### T4P-RW-02-9e976c0b63b0
 
-- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3305,11 +3153,10 @@ Neglect wall friction unless a value is stated. Following the office method, the
 | `B_design` | 2.02688 | m | ±2 % |
 
 ---
-
 ### T4P-RW-02-abd63f2ca051
 
-- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3329,11 +3176,10 @@ Find P_active per metre, then B_sliding and B_overturning in metres and the gove
 | `B_design` | 4.52042 | m | ±2 % |
 
 ---
-
 ### T4P-RW-02-b8e01c4329d3
 
-- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3353,11 +3199,10 @@ Find what width the sliding check needs (B_sliding), what the overturning check 
 | `B_design` | 3.11931 | m | ±2 % |
 
 ---
-
 ### T4P-RW-02-cd3505d1827d
 
-- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3377,11 +3222,10 @@ Find the active thrust P_active (kN/m), the widths B_sliding and B_overturning t
 | `B_design` | 3.04947 | m | ±2 % |
 
 ---
-
 ### T4P-RW-02-ceb49660edc8
 
-- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3401,11 +3245,10 @@ Use Coulomb's K_A for a vertical back and level fill with wall friction δ; the 
 | `B_design` | 2.20958 | m | ±2 % |
 
 ---
-
 ### T4P-RW-02-dbd90b2d3912
 
-- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-02`; family: `v04_public.retaining_wall.coulomb_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3425,11 +3268,10 @@ Find P_active per metre, then B_sliding and B_overturning in metres and the gove
 | `B_design` | 2.36333 | m | ±2 % |
 
 ---
-
 ### T4P-RW-03-23a9f03d93e2
 
-- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3437,6 +3279,8 @@ Height of the structure: 11.3 m. Its back is vertical with a rough finish, and i
 Dry dense sand fills to a horizontal surface: γ 21.2 kN/m³, φ′ 40°, and δ 20° on the back face. A deep water table leaves the whole retained mass dry.
 
 Neglect wall friction unless a value is stated. Apply Coulomb (1776), then Lancellotta (2002), active case: K_A = [cos δ / (1 + sin φ′)]·[cos δ − √(sin²φ′ − sin²δ)]·exp(−2θ tan φ′) with θ = ½[arcsin(sin δ / sin φ′) − δ], then the Paik and Salgado (2003) arching solution. Read h_resultant above the base; P_coulomb = ½K_AγH² is the full Coulomb thrust inclined at δ, while P_lancellotta = ½K_AγH² and P_arching are each the normal (horizontal) component. Give P_coulomb, P_lancellotta and P_arching in kN/m, and the height h_resultant (m) of the arching thrust.
+
+Paik and Salgado arching: N = (1 + sin φ′)/(1 − sin φ′); θ = arctan{[(N − 1) + √((N − 1)² − 4N tan²δ)]/(2 tan δ)}; K_awn = 3(N cos²θ + sin²θ)/(3N − (N − 1) cos²θ); a = K_awn·√N·tan δ; K_AW = K_awn/(1 − a)·[2/(1 + a) − 1]; horizontal thrust ½·K_AW·γ·H², acting 2(1 + a)H/[3(2 + a)] above the base.
 
 **Answer**
 
@@ -3448,11 +3292,10 @@ Neglect wall friction unless a value is stated. Apply Coulomb (1776), then Lance
 | `h_resultant` | 4.07304 | m | ±2 % |
 
 ---
-
 ### T4P-RW-03-4be63f403dec
 
-- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3461,6 +3304,8 @@ Wanted: per metre run P_coulomb, P_lancellotta and P_arching, then h_resultant i
 The fill, a dry medium dense sand of 17.8 kN/m³ with φ′ = 31°, mobilises δ = 19° along the wall. A deep water table leaves the whole retained mass dry. Retained height 7.3 m against an upright wall whose back is rough; wall material 23 kN/m³.
 
 Apply Coulomb (1776), then Lancellotta (2002), active case: K_A = [cos δ / (1 + sin φ′)]·[cos δ − √(sin²φ′ − sin²δ)]·exp(−2θ tan φ′) with θ = ½[arcsin(sin δ / sin φ′) − δ], then the Paik and Salgado (2003) arching solution. Read h_resultant above the base; P_coulomb = ½K_AγH² is the full Coulomb thrust inclined at δ, while P_lancellotta = ½K_AγH² and P_arching are each the normal (horizontal) component. Neglect wall friction unless a value is stated.
+
+Paik and Salgado arching: N = (1 + sin φ′)/(1 − sin φ′); θ = arctan{[(N − 1) + √((N − 1)² − 4N tan²δ)]/(2 tan δ)}; K_awn = 3(N cos²θ + sin²θ)/(3N − (N − 1) cos²θ); a = K_awn·√N·tan δ; K_AW = K_awn/(1 − a)·[2/(1 + a) − 1]; horizontal thrust ½·K_AW·γ·H², acting 2(1 + a)H/[3(2 + a)] above the base.
 
 **Answer**
 
@@ -3472,17 +3317,18 @@ Apply Coulomb (1776), then Lancellotta (2002), active case: K_A = [cos δ / (1 +
 | `h_resultant` | 2.66356 | m | ±2 % |
 
 ---
-
 ### T4P-RW-03-6c1aae86063f
 
-- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`
+- Source: dual_implementation
 
 **Problem**
 
 Wall data: height 13.7 m, back face vertical and rough, unit weight of the wall 23.5 kN/m³. Backfill properties: medium dense sand, c′ = 0, friction angle 34°, unit weight 18.4 kN/m³; the wall-sand interface angle is 19°. A deep water table leaves the whole retained mass dry.
 
 Three answers come from Coulomb (1776), Lancellotta (2002), active case: K_A = [cos δ / (1 + sin φ′)]·[cos δ − √(sin²φ′ − sin²δ)]·exp(−2θ tan φ′) with θ = ½[arcsin(sin δ / sin φ′) − δ] and the Paik and Salgado (2003) arching solution in turn. Since P_coulomb = ½K_AγH² is the full Coulomb thrust inclined at δ, while P_lancellotta = ½K_AγH² and P_arching are each the normal (horizontal) component, keep them apart, and state h_resultant above the base. Report P_coulomb, P_lancellotta and P_arching in kN/m, and the height h_resultant (m) of the arching thrust. Neglect wall friction unless a value is stated.
+
+Paik and Salgado arching: N = (1 + sin φ′)/(1 − sin φ′); θ = arctan{[(N − 1) + √((N − 1)² − 4N tan²δ)]/(2 tan δ)}; K_awn = 3(N cos²θ + sin²θ)/(3N − (N − 1) cos²θ); a = K_awn·√N·tan δ; K_AW = K_awn/(1 − a)·[2/(1 + a) − 1]; horizontal thrust ½·K_AW·γ·H², acting 2(1 + a)H/[3(2 + a)] above the base.
 
 **Answer**
 
@@ -3494,11 +3340,10 @@ Three answers come from Coulomb (1776), Lancellotta (2002), active case: K_A = [
 | `h_resultant` | 4.96996 | m | ±2 % |
 
 ---
-
 ### T4P-RW-03-852874f12f6c
 
-- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3507,6 +3352,8 @@ The retained dense sand is level, dry and cohesionless (φ′ = 38°, γ = 17.3 
 The vertical back of a cast-in-place wall (23.5 kN/m³ concrete) is left rough over its full 12.1 m height. Three answers come from Coulomb (1776), Lancellotta (2002), active case: K_A = [cos δ / (1 + sin φ′)]·[cos δ − √(sin²φ′ − sin²δ)]·exp(−2θ tan φ′) with θ = ½[arcsin(sin δ / sin φ′) − δ] and the Paik and Salgado (2003) arching solution in turn. Since P_coulomb = ½K_AγH² is the full Coulomb thrust inclined at δ, while P_lancellotta = ½K_AγH² and P_arching are each the normal (horizontal) component, keep them apart, and state h_resultant above the base.
 
 Find the Coulomb, Lancellotta and arching thrusts as P_coulomb, P_lancellotta, P_arching, with h_resultant. Neglect wall friction unless a value is stated.
+
+Paik and Salgado arching: N = (1 + sin φ′)/(1 − sin φ′); θ = arctan{[(N − 1) + √((N − 1)² − 4N tan²δ)]/(2 tan δ)}; K_awn = 3(N cos²θ + sin²θ)/(3N − (N − 1) cos²θ); a = K_awn·√N·tan δ; K_AW = K_awn/(1 − a)·[2/(1 + a) − 1]; horizontal thrust ½·K_AW·γ·H², acting 2(1 + a)H/[3(2 + a)] above the base.
 
 **Answer**
 
@@ -3518,11 +3365,10 @@ Find the Coulomb, Lancellotta and arching thrusts as P_coulomb, P_lancellotta, P
 | `h_resultant` | 4.39619 | m | ±2 % |
 
 ---
-
 ### T4P-RW-03-896d00c7f73e
 
-- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3531,6 +3377,8 @@ Shear box tests on the dense fill give φ′ = 40° and an interface angle of 22
 A rough-backed vertical wall rises 11 m; it is built of material weighing 24 kN/m³. Methods: Coulomb (1776); Lancellotta (2002), active case: K_A = [cos δ / (1 + sin φ′)]·[cos δ − √(sin²φ′ − sin²δ)]·exp(−2θ tan φ′) with θ = ½[arcsin(sin δ / sin φ′) − δ]; the Paik and Salgado (2003) arching solution. Here P_coulomb = ½K_AγH² is the full Coulomb thrust inclined at δ, while P_lancellotta = ½K_AγH² and P_arching are each the normal (horizontal) component; give h_resultant above the base.
 
 Find P_coulomb, P_lancellotta and P_arching in kN/m, and the height h_resultant (m) of the arching thrust. Neglect wall friction unless a value is stated.
+
+Paik and Salgado arching: N = (1 + sin φ′)/(1 − sin φ′); θ = arctan{[(N − 1) + √((N − 1)² − 4N tan²δ)]/(2 tan δ)}; K_awn = 3(N cos²θ + sin²θ)/(3N − (N − 1) cos²θ); a = K_awn·√N·tan δ; K_AW = K_awn/(1 − a)·[2/(1 + a) − 1]; horizontal thrust ½·K_AW·γ·H², acting 2(1 + a)H/[3(2 + a)] above the base.
 
 **Answer**
 
@@ -3542,11 +3390,10 @@ Find P_coulomb, P_lancellotta and P_arching in kN/m, and the height h_resultant 
 | `h_resultant` | 3.99803 | m | ±2 % |
 
 ---
-
 ### T4P-RW-03-b42c4ab5cfe4
 
-- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3554,6 +3401,8 @@ Retained height 8.6 m against an upright wall whose back is rough; wall material
 Backfill properties: medium dense sand, c′ = 0, friction angle 32°, unit weight 17.6 kN/m³; the wall-sand interface angle is 21°. A deep water table leaves the whole retained mass dry.
 
 Neglect wall friction unless a value is stated. Use the Paik and Salgado (2003) arching solution alongside Coulomb (1776) and Lancellotta (2002), active case: K_A = [cos δ / (1 + sin φ′)]·[cos δ − √(sin²φ′ − sin²δ)]·exp(−2θ tan φ′) with θ = ½[arcsin(sin δ / sin φ′) − δ]. Report h_resultant above the base, noting that P_coulomb = ½K_AγH² is the full Coulomb thrust inclined at δ, while P_lancellotta = ½K_AγH² and P_arching are each the normal (horizontal) component. Give how hard the sand pushes by each method (P_coulomb, P_lancellotta, P_arching, kN/m) and how high the arching resultant sits (h_resultant, m).
+
+Paik and Salgado arching: N = (1 + sin φ′)/(1 − sin φ′); θ = arctan{[(N − 1) + √((N − 1)² − 4N tan²δ)]/(2 tan δ)}; K_awn = 3(N cos²θ + sin²θ)/(3N − (N − 1) cos²θ); a = K_awn·√N·tan δ; K_AW = K_awn/(1 − a)·[2/(1 + a) − 1]; horizontal thrust ½·K_AW·γ·H², acting 2(1 + a)H/[3(2 + a)] above the base.
 
 **Answer**
 
@@ -3565,11 +3414,10 @@ Neglect wall friction unless a value is stated. Use the Paik and Salgado (2003) 
 | `h_resultant` | 3.16397 | m | ±2 % |
 
 ---
-
 ### T4P-RW-03-cbeedd87d10f
 
-- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3578,6 +3426,8 @@ Three design offices compare thrusts on the same rough, vertical wall, 6.5 m hig
 Work out the Coulomb, Lancellotta and arching thrusts as P_coulomb, P_lancellotta, P_arching, with h_resultant.
 
 The water table is far below the base. Backfill properties: medium dense sand, c′ = 0, friction angle 33°, unit weight 18.6 kN/m³; the wall-sand interface angle is 21°. Compute the thrust three ways, by Coulomb (1776), by Lancellotta (2002), active case: K_A = [cos δ / (1 + sin φ′)]·[cos δ − √(sin²φ′ − sin²δ)]·exp(−2θ tan φ′) with θ = ½[arcsin(sin δ / sin φ′) − δ] and by the Paik and Salgado (2003) arching solution; P_coulomb = ½K_AγH² is the full Coulomb thrust inclined at δ, while P_lancellotta = ½K_AγH² and P_arching are each the normal (horizontal) component, with h_resultant above the base. Neglect wall friction unless a value is stated.
+
+Paik and Salgado arching: N = (1 + sin φ′)/(1 − sin φ′); θ = arctan{[(N − 1) + √((N − 1)² − 4N tan²δ)]/(2 tan δ)}; K_awn = 3(N cos²θ + sin²θ)/(3N − (N − 1) cos²θ); a = K_awn·√N·tan δ; K_AW = K_awn/(1 − a)·[2/(1 + a) − 1]; horizontal thrust ½·K_AW·γ·H², acting 2(1 + a)H/[3(2 + a)] above the base.
 
 **Answer**
 
@@ -3589,11 +3439,10 @@ The water table is far below the base. Backfill properties: medium dense sand, c
 | `h_resultant` | 2.38603 | m | ±2 % |
 
 ---
-
 ### T4P-RW-03-db760540a531
 
-- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3602,6 +3451,8 @@ Dry dense sand fills to a horizontal surface: γ 21.3 kN/m³, φ′ 41°, and δ
 A rough-backed vertical wall rises 7.5 m; it is built of material weighing 23.5 kN/m³. Compute the thrust three ways, by Coulomb (1776), by Lancellotta (2002), active case: K_A = [cos δ / (1 + sin φ′)]·[cos δ − √(sin²φ′ − sin²δ)]·exp(−2θ tan φ′) with θ = ½[arcsin(sin δ / sin φ′) − δ] and by the Paik and Salgado (2003) arching solution; P_coulomb = ½K_AγH² is the full Coulomb thrust inclined at δ, while P_lancellotta = ½K_AγH² and P_arching are each the normal (horizontal) component, with h_resultant above the base.
 
 Find four results: P_coulomb, P_lancellotta, P_arching (kN/m) and h_resultant (m) for the arching case. Neglect wall friction unless a value is stated.
+
+Paik and Salgado arching: N = (1 + sin φ′)/(1 − sin φ′); θ = arctan{[(N − 1) + √((N − 1)² − 4N tan²δ)]/(2 tan δ)}; K_awn = 3(N cos²θ + sin²θ)/(3N − (N − 1) cos²θ); a = K_awn·√N·tan δ; K_AW = K_awn/(1 − a)·[2/(1 + a) − 1]; horizontal thrust ½·K_AW·γ·H², acting 2(1 + a)H/[3(2 + a)] above the base.
 
 **Answer**
 
@@ -3613,11 +3464,10 @@ Find four results: P_coulomb, P_lancellotta, P_arching (kN/m) and h_resultant (m
 | `h_resultant` | 2.73188 | m | ±2 % |
 
 ---
-
 ### T4P-RW-03-e2a2cce89e8b
 
-- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-03`; family: `v04_public.retaining_wall.three_thrusts`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3626,6 +3476,8 @@ The vertical back of a cast-in-place wall (22.5 kN/m³ concrete) is left rough o
 Work out four results: P_coulomb, P_lancellotta, P_arching (kN/m) and h_resultant (m) for the arching case.
 
 Seasonal groundwater remains below the footing at all times. Dry dense sand fills to a horizontal surface: γ 18.9 kN/m³, φ′ 38°, and δ 25° on the back face. The checker wants Coulomb (1776) compared with Lancellotta (2002), active case: K_A = [cos δ / (1 + sin φ′)]·[cos δ − √(sin²φ′ − sin²δ)]·exp(−2θ tan φ′) with θ = ½[arcsin(sin δ / sin φ′) − δ] and with the Paik and Salgado (2003) arching solution (P_coulomb = ½K_AγH² is the full Coulomb thrust inclined at δ, while P_lancellotta = ½K_AγH² and P_arching are each the normal (horizontal) component; h_resultant above the base). Neglect wall friction unless a value is stated.
+
+Paik and Salgado arching: N = (1 + sin φ′)/(1 − sin φ′); θ = arctan{[(N − 1) + √((N − 1)² − 4N tan²δ)]/(2 tan δ)}; K_awn = 3(N cos²θ + sin²θ)/(3N − (N − 1) cos²θ); a = K_awn·√N·tan δ; K_AW = K_awn/(1 − a)·[2/(1 + a) − 1]; horizontal thrust ½·K_AW·γ·H², acting 2(1 + a)H/[3(2 + a)] above the base.
 
 **Answer**
 
@@ -3637,11 +3489,10 @@ Seasonal groundwater remains below the footing at all times. Dry dense sand fill
 | `h_resultant` | 4.77362 | m | ±2 % |
 
 ---
-
 ### T4P-RW-04-4830d04e502f
 
-- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3659,11 +3510,10 @@ Design rule: d = m f, m being 1.25. For f, take moments about the rotation point
 | `d_embedment` | 7.48964 | m | ±2 % |
 
 ---
-
 ### T4P-RW-04-49a73cb5dad0
 
-- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3680,11 +3530,10 @@ Neglect wall friction unless a value is stated. Assume the lower sand continues 
 | `d_embedment` | 6.08148 | m | ±2 % |
 
 ---
-
 ### T4P-RW-04-543bf04c9d2e
 
-- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3702,11 +3551,10 @@ Simplified analysis: take moments about the rotation point O at depth f below dr
 | `d_embedment` | 6.74873 | m | ±2 % |
 
 ---
-
 ### T4P-RW-04-5956694fdb3f
 
-- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3724,11 +3572,10 @@ Compute in metres the depth to the pivot, f_rotation, and the penetration below 
 | `d_embedment` | 5.79718 | m | ±2 % |
 
 ---
-
 ### T4P-RW-04-5bb902710162
 
-- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3745,11 +3592,10 @@ Neglect wall friction unless a value is stated. With Rankine K_a and K_p = 1/K_a
 | `d_embedment` | 6.03061 | m | ±2 % |
 
 ---
-
 ### T4P-RW-04-7dc422b5820f
 
-- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3765,11 +3611,10 @@ The office method is to take moments about the rotation point O at depth f below
 | `d_embedment` | 5.70413 | m | ±2 % |
 
 ---
-
 ### T4P-RW-04-83ecd717307d
 
-- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3787,11 +3632,10 @@ Compute f_rotation and d_embedment (m).
 | `d_embedment` | 6.21121 | m | ±2 % |
 
 ---
-
 ### T4P-RW-04-8cc6acdc4a6b
 
-- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3807,11 +3651,10 @@ Use Rankine K_a and K_p = 1/K_a for each sand, noting that the lower sand contin
 | `d_embedment` | 6.36417 | m | ±2 % |
 
 ---
-
 ### T4P-RW-04-edb1a88f9bb0
 
-- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-04`; family: `v04_public.retaining_wall.two_sand_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3827,11 +3670,10 @@ Use Rankine K_a and K_p = 1/K_a for each sand, noting that the lower sand contin
 | `d_embedment` | 5.14018 | m | ±2 % |
 
 ---
-
 ### T4P-RW-05-161f815c6bae
 
-- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3850,11 +3692,10 @@ Compute FS_sliding, FS_overturning for today's condition, plus z_w_limit.
 | `z_w_limit` | 4.52059 | m | ±2 % |
 
 ---
-
 ### T4P-RW-05-985b85be529b
 
-- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3873,11 +3714,10 @@ Silt has sealed the drainage blanket, so groundwater stands 4.5 m below the top 
 | `z_w_limit` | 3.9515 | m | ±2 % |
 
 ---
-
 ### T4P-RW-05-a925ea4cf856
 
-- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3895,11 +3735,10 @@ Neglect wall friction unless a value is stated. The owner requires 1.4 on slidin
 | `z_w_limit` | 2.2753 | m | ±2 % |
 
 ---
-
 ### T4P-RW-05-b253dad5797c
 
-- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3916,11 +3755,10 @@ Use Rankine K_a for the smooth vertical back and moist γ above the water and γ
 | `z_w_limit` | 0.875366 | m | ±2 % |
 
 ---
-
 ### T4P-RW-05-b9d289ab41b4
 
-- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3938,11 +3776,10 @@ Neglect wall friction unless a value is stated. Assume no uplift under the base 
 | `z_w_limit` | 2.24684 | m | ±2 % |
 
 ---
-
 ### T4P-RW-05-d4bd40adaf0f
 
-- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3961,11 +3798,10 @@ Find FS_sliding and FS_overturning in the present drain state, and z_w_limit in 
 | `z_w_limit` | 1.48104 | m | ±2 % |
 
 ---
-
 ### T4P-RW-05-e2555d1bd6cd
 
-- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`
+- Source: dual_implementation
 
 **Problem**
 
@@ -3984,11 +3820,10 @@ Inspection finds every weep hole flowing, so although groundwater could stand 4 
 | `z_w_limit` | 2.3086 | m | ±2 % |
 
 ---
-
 ### T4P-RW-05-f5daba359240
 
-- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4006,11 +3841,10 @@ Neglect wall friction unless a value is stated. Use Rankine K_a for the smooth v
 | `z_w_limit` | 1.66129 | m | ±2 % |
 
 ---
-
 ### T4P-RW-05-fefa0b84de4f
 
-- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-05`; family: `v04_public.retaining_wall.drainage_water_limit`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4029,11 +3863,10 @@ Find the present factors of safety FS_sliding and FS_overturning, then z_w_limit
 | `z_w_limit` | 2.01579 | m | ±2 % |
 
 ---
-
 ### T4P-RW-06-21d409a6cefb
 
-- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4052,11 +3885,10 @@ Find three widths in ft: B_sliding, B_overturning and the governing B_required. 
 | `B_required` | 9.45224 | ft | ±2 % |
 
 ---
-
 ### T4P-RW-06-330b6d241dc0
 
-- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4073,11 +3905,10 @@ Use Rankine K_a (smooth vertical back, level fill); the surcharge adds a uniform
 | `B_required` | 11.3108 | ft | ±2 % |
 
 ---
-
 ### T4P-RW-06-3dbae2f54ce0
 
-- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4096,11 +3927,10 @@ Find the widths B_sliding and B_overturning that just meet each factor and the g
 | `B_required` | 12.7561 | ft | ±2 % |
 
 ---
-
 ### T4P-RW-06-44c6b68a5e16
 
-- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4119,11 +3949,10 @@ Find in ft the base width for sliding (B_sliding), for overturning (B_overturnin
 | `B_required` | 11.7086 | ft | ±2 % |
 
 ---
-
 ### T4P-RW-06-6124daa199b0
 
-- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4142,11 +3971,10 @@ Compute the minimum base widths for each criterion and the controlling width B_r
 | `B_required` | 13.1549 | ft | ±2 % |
 
 ---
-
 ### T4P-RW-06-997a27946bd5
 
-- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4164,11 +3992,10 @@ Neglect wall friction unless a value is stated. Take moments about the toe, the 
 | `B_required` | 11.4318 | ft | ±2 % |
 
 ---
-
 ### T4P-RW-06-9db0254a9328
 
-- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4187,11 +4014,10 @@ Compute in ft the base width for sliding (B_sliding), for overturning (B_overtur
 | `B_required` | 11.1649 | ft | ±2 % |
 
 ---
-
 ### T4P-RW-06-b7ffc75d7067
 
-- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4210,11 +4036,10 @@ Level medium dense sand of 122 pcf and 34° fills behind; take 0.45 as the coeff
 | `B_required` | 11.3463 | ft | ±2 % |
 
 ---
-
 ### T4P-RW-06-d2753bd77367
 
-- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-06`; family: `v04_public.retaining_wall.surcharge_width_us`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4233,11 +4058,10 @@ Use Rankine K_a (smooth vertical back, level fill); the surcharge adds a uniform
 | `B_required` | 11.5279 | ft | ±2 % |
 
 ---
-
 ### T4P-RW-07-043db62ee7da
 
-- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4254,11 +4078,10 @@ Neglect wall friction unless a value is stated. Analyse the short term: Rankine 
 | `z_tension` | 1.39218 | m | ±2 % |
 
 ---
-
 ### T4P-RW-07-0eb4d124e100
 
-- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4276,11 +4099,10 @@ Find P_active from both layers together, and the thickness of clay in tension, z
 | `z_tension` | 1.82529 | m | ±2 % |
 
 ---
-
 ### T4P-RW-07-1eedc1afc432
 
-- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4296,11 +4118,10 @@ End-of-construction rules: short-term clay pressure σ_a = σ_v − 2 s_u (φ = 
 | `z_tension` | 1.87841 | m | ±2 % |
 
 ---
-
 ### T4P-RW-07-863574104bde
 
-- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4318,11 +4139,10 @@ Use Rankine K_a in the sand and the short-term clay pressure σ_a = σ_v − 2 s
 | `z_tension` | 4.1593 | m | ±2 % |
 
 ---
-
 ### T4P-RW-07-9dc36d4c6074
 
-- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4339,11 +4159,10 @@ Neglect wall friction unless a value is stated. Take z_tension measured down fro
 | `z_tension` | 1.47069 | m | ±2 % |
 
 ---
-
 ### T4P-RW-07-a072d22b3167
 
-- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4361,11 +4180,10 @@ The clay has had no time to drain, so use the short-term clay pressure σ_a = σ
 | `z_tension` | 5.48187 | m | ±2 % |
 
 ---
-
 ### T4P-RW-07-e8d6afd33be1
 
-- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4383,11 +4201,10 @@ Compute two answers: z_tension (m) and the active force P_active (kN/m).
 | `z_tension` | 1.71429 | m | ±2 % |
 
 ---
-
 ### T4P-RW-07-ee01daca2444
 
-- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4405,11 +4222,10 @@ There is no free water in the backfill. 7.4 m of medium stiff clay (s_u = 40 kPa
 | `z_tension` | 2.31489 | m | ±2 % |
 
 ---
-
 ### T4P-RW-07-fef0b5c382b6
 
-- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-07`; family: `v04_public.retaining_wall.sand_over_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4427,11 +4243,10 @@ The clay has had no time to drain, so use the short-term clay pressure σ_a = σ
 | `z_tension` | 2.06763 | m | ±2 % |
 
 ---
-
 ### T4P-RW-08-160cac8a47c7
 
-- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4449,11 +4264,10 @@ Find the required depth of the sheets below the dredged floor, D_embedment, and 
 | `M_max` | 600.034 | kN·m/m | ±2 % |
 
 ---
-
 ### T4P-RW-08-3f29106d884f
 
-- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4470,11 +4284,10 @@ Neglect wall friction unless a value is stated. Note that below dredge level bot
 | `M_max` | 1308.73 | kN·m/m | ±2 % |
 
 ---
-
 ### T4P-RW-08-56280ee54b9b
 
-- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4492,11 +4305,10 @@ Groundwater behind the piles and the open water in front are both at dredge leve
 | `M_max` | 484.619 | kN·m/m | ±2 % |
 
 ---
-
 ### T4P-RW-08-8309b3e73d1a
 
-- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4514,11 +4326,10 @@ Find how far the sheets must go below dredge level (D_embedment) and the peak mo
 | `M_max` | 483.989 | kN·m/m | ±2 % |
 
 ---
-
 ### T4P-RW-08-88b34b30f8f1
 
-- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4536,11 +4347,10 @@ Compute two values: D_embedment (m), M_max (kN·m/m).
 | `M_max` | 532.033 | kN·m/m | ±2 % |
 
 ---
-
 ### T4P-RW-08-8e86c071ea35
 
-- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4557,11 +4367,10 @@ Neglect wall friction unless a value is stated. Rules: D_embedment = 1.2 f; M_ma
 | `M_max` | 370.138 | kN·m/m | ±2 % |
 
 ---
-
 ### T4P-RW-08-b3e469cd0efc
 
-- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4579,11 +4388,10 @@ Note that below dredge level both sides carry γ_sat − γ_w and the water pres
 | `M_max` | 834.481 | kN·m/m | ±2 % |
 
 ---
-
 ### T4P-RW-08-bc29b3f803cb
 
-- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`
+- Source: dual_implementation
 
 **Problem**
 
@@ -4601,11 +4409,10 @@ Compute the design penetration D_embedment and the maximum moment per metre run,
 | `M_max` | 494.101 | kN·m/m | ±2 % |
 
 ---
-
 ### T4P-RW-08-efe479d9c8c4
 
-- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-RW-08`; family: `v04_public.retaining_wall.sheet_pile_water`
+- Source: dual_implementation
 
 **Problem**
 

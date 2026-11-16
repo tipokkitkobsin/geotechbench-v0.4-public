@@ -5,8 +5,8 @@
 ---
 ### GT-003
 
-- Template: `GT-003`; family: `gt_cited.fhwa_ex_8_3_consolidation`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 8-3 (consolidation settlement), pp. 8-54 to 8-55
+- Template: `GT-003`; family: `gt_cited.fhwa_ex_8_3_consolidation`
+- Source: FHWA NHI-06-089 (2006), Example 8-3 (consolidation settlement), pp. 8-54 to 8-55
 
 **Problem**
 
@@ -19,11 +19,10 @@ A 10 ft × 10 ft square footing carries a 130 kip axial load. The footing is fou
 | `delta_p_psf` | 208 | psf | ±0.5 % |
 
 ---
-
 ### GT-004
 
-- Template: `GT-004`; family: `gt_cited.fhwa_ex_8_3_consolidation`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 8-3 (consolidation settlement), pp. 8-54 to 8-55
+- Template: `GT-004`; family: `gt_cited.fhwa_ex_8_3_consolidation`
+- Source: FHWA NHI-06-089 (2006), Example 8-3 (consolidation settlement), pp. 8-54 to 8-55
 
 **Problem**
 
@@ -36,11 +35,10 @@ A 10 ft × 10 ft square footing carries a 130 kip axial load. The footing is fou
 | `delta_h_in` | 1.1 | in | ±1 % |
 
 ---
-
 ### GT-005
 
-- Template: `GT-005`; family: `gt_cited.fhwa_ex_8_3_consolidation`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 8-3 (consolidation settlement), pp. 8-54 to 8-55
+- Template: `GT-005`; family: `gt_cited.fhwa_ex_8_3_consolidation`
+- Source: FHWA NHI-06-089 (2006), Example 8-3 (consolidation settlement), pp. 8-54 to 8-55
 
 **Problem**
 
@@ -53,11 +51,10 @@ A 10 ft × 10 ft square footing carries a 130 kip axial load. The footing is fou
 | `p_o_psf` | 2145 | psf | ±0.5 % |
 
 ---
-
 ### GT-006
 
-- Template: `GT-006`; family: `gt_cited.fhwa_ex_8_2`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 8-2, p. 8-52
+- Template: `GT-006`; family: `gt_cited.fhwa_ex_8_2`
+- Source: FHWA NHI-06-089 (2006), Example 8-2, p. 8-52
 
 **Problem**
 
@@ -70,11 +67,10 @@ A 6 ft × 24 ft footing is founded at a depth of 3 ft below ground elevation wit
 | `s_i_in` | 0.13 | in | ±1 % |
 
 ---
-
 ### GT-007
 
-- Template: `GT-007`; family: `gt_cited.fhwa_ex_8_2`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 8-2, p. 8-52
+- Template: `GT-007`; family: `gt_cited.fhwa_ex_8_2`
+- Source: FHWA NHI-06-089 (2006), Example 8-2, p. 8-52
 
 **Problem**
 
@@ -87,11 +83,10 @@ A 6 ft × 24 ft footing is founded at a depth of 3 ft below ground elevation wit
 | `s_i_in` | 0.156 | in | ±1 % |
 
 ---
-
 ### GT-008
 
-- Template: `GT-008`; family: `gt_cited.fhwa_ex_8_2`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 8-2, p. 8-48
+- Template: `GT-008`; family: `gt_cited.fhwa_ex_8_2`
+- Source: FHWA NHI-06-089 (2006), Example 8-2, p. 8-48
 
 **Problem**
 
@@ -104,11 +99,10 @@ A 6 ft × 24 ft footing is founded at a depth of 3 ft below ground elevation wit
 | `i_zb` | 0.133 | - | ±0.5 % |
 
 ---
-
 ### GT-009
 
-- Template: `GT-009`; family: `gt_cited.fhwa_ex_8_2`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 8-2, p. 8-49
+- Template: `GT-009`; family: `gt_cited.fhwa_ex_8_2`
+- Source: FHWA NHI-06-089 (2006), Example 8-2, p. 8-49
 
 **Problem**
 
@@ -121,11 +115,10 @@ A 6 ft × 24 ft footing is founded at a depth of 3 ft below ground elevation wit
 | `d_i_ft` | 16 | ft | ±1 % |
 
 ---
-
 ### GT-010
 
-- Template: `GT-010`; family: `gt_cited.fhwa_ex_8_2`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 8-2, pp. 8-49 to 8-50
+- Template: `GT-010`; family: `gt_cited.fhwa_ex_8_2`
+- Source: FHWA NHI-06-089 (2006), Example 8-2, pp. 8-49 to 8-50
 
 **Problem**
 
@@ -138,11 +131,10 @@ A 6 ft × 24 ft footing is founded at a depth of 3 ft below ground elevation wit
 | `i_zp` | 0.64 | - | ±1 % |
 
 ---
-
 ### GT-011
 
-- Template: `GT-011`; family: `gt_cited.fhwa_ex_8_2`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 8-2, p. 8-52
+- Template: `GT-011`; family: `gt_cited.fhwa_ex_8_2`
+- Source: FHWA NHI-06-089 (2006), Example 8-2, p. 8-52
 
 **Problem**
 
@@ -155,11 +147,10 @@ A 6 ft × 24 ft footing is founded at a depth of 3 ft below ground elevation wit
 | `c_1` | 0.896 | - | ±0.5 % |
 
 ---
-
 ### GT-012
 
-- Template: `GT-012`; family: `gt_cited.fhwa_ex_8_2`; dataset version 0.2.0
-- Source: tier `gt_cited`; FHWA NHI-06-089 (2006), Example 8-2, p. 8-51
+- Template: `GT-012`; family: `gt_cited.fhwa_ex_8_2`
+- Source: FHWA NHI-06-089 (2006), Example 8-2, p. 8-51
 
 **Problem**
 
@@ -172,11 +163,10 @@ A 6 ft × 24 ft footing is founded at a depth of 3 ft below ground elevation wit
 | `x_factor` | 1.42 | - | ±0.5 % |
 
 ---
-
 ### M4P-121
 
-- Template: `fhwa-nhi-06-088__ex-7-2`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 7-2, p. 7-18
+- Template: `fhwa-nhi-06-088__ex-7-2`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 7-2, p. 7-18
 
 **Problem**
 
@@ -189,11 +179,10 @@ For the geometry shown in the following figure, determine the settlement at the 
 | `p_o_psf` | 600 | psf | ±8.34 % |
 
 ---
-
 ### M4P-122
 
-- Template: `fhwa-nhi-06-088__ex-7-2`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 7-2, p. 7-18
+- Template: `fhwa-nhi-06-088__ex-7-2`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 7-2, p. 7-18
 
 **Problem**
 
@@ -206,11 +195,10 @@ For the geometry shown in the following figure, determine the settlement at the 
 | `delta_p_psf` | 2400 | psf | ±2.09 % |
 
 ---
-
 ### M4P-123
 
-- Template: `fhwa-nhi-06-088__ex-7-2`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 7-2, p. 7-18
+- Template: `fhwa-nhi-06-088__ex-7-2`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 7-2, p. 7-18
 
 **Problem**
 
@@ -223,11 +211,10 @@ For the geometry shown in the following figure, determine the settlement at the 
 | `settlement_ft` | 0.12 | ft | ±4.17 % |
 
 ---
-
 ### M4P-131
 
-- Template: `fhwa-nhi-06-088__ex-7-3`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 7-3, p. 7-37, 7-38
+- Template: `fhwa-nhi-06-088__ex-7-3`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 7-3, p. 7-37, 7-38
 
 **Problem**
 
@@ -240,11 +227,10 @@ Determine the magnitude of and the time for 90% consolidation for the primary se
 | `settlement_ft` | 1.75 | ft | ±0.5 % |
 
 ---
-
 ### M4P-132
 
-- Template: `fhwa-nhi-06-088__ex-7-3`; family: `manual_v04.fhwa-nhi-06-088`; dataset version 0.4.0
-- Source: tier `manual_v04`; Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 7-3, p. 7-37, 7-38
+- Template: `fhwa-nhi-06-088__ex-7-3`; family: `manual_v04.fhwa-nhi-06-088`
+- Source: Soils and Foundations Reference Manual, Volume I (FHWA NHI-06-088) (2006), Ex 7-3, p. 7-37, 7-38
 
 **Problem**
 
@@ -257,17 +243,18 @@ Determine the magnitude of and the time for 90% consolidation for the primary se
 | `t90_days` | 424 | days | ±0.5 % |
 
 ---
-
 ### ST-206-1d6f8b39f3be
 
-- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`
+- Source: published_example
 
 **Problem**
 
-The sand body logs a unit weight of 20 kN/m3. In the sand below founding level, Es measures 14.5 MPa through the upper 1.32 m, then 10 MPa over the subsequent 1.32 m, then 24 MPa across the subsequent 1.32 m, then 16 MPa through the subsequent 1.32 m. Net pressure on the base works out at 250 kPa. One estimate applies at completion, another a year beyond it. Groundwater rests 1.2 m under the ground surface. A 2.2 m by 6.16 m rectangular pad bears 1.2 m down.
+The sand body logs a unit weight of 20 kN/m3. In the sand below founding level, the correlated Es reads 14.5 MPa through the upper 1.32 m, then 10 MPa over the subsequent 1.32 m, then 24 MPa across the subsequent 1.32 m, then 16 MPa through the subsequent 1.32 m. Net pressure on the base works out at 250 kPa. One estimate applies at completion, another a year beyond it. Groundwater rests 1.2 m under the ground surface. A 2.2 m by 6.16 m rectangular pad bears 1.2 m down.
 
 Determine s_immediate_mm and s_1yr_mm in mm, for construction end and one year on. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -277,11 +264,10 @@ Determine s_immediate_mm and s_1yr_mm in mm, for construction end and one year o
 | `s_1yr_mm` | 32.7243 | mm | ±2 % |
 
 ---
-
 ### ST-206-3461f8120074
 
-- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`
+- Source: published_example
 
 **Problem**
 
@@ -291,6 +277,8 @@ The founding sand weighs 19.5 kN/m3 from grade down. The moduli stack up below t
 
 Assess two settlements in mm: s_immediate_mm at construction completion, s_1yr_mm at one year. Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. Take γ_w = 9.81 kN/m³.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -299,11 +287,10 @@ Assess two settlements in mm: s_immediate_mm at construction completion, s_1yr_m
 | `s_1yr_mm` | 26.4656 | mm | ±2 % |
 
 ---
-
 ### ST-206-3caab25e31f9
 
-- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`
+- Source: published_example
 
 **Problem**
 
@@ -313,6 +300,8 @@ Ground conditions: sand at 19 kN/m3 beneath the base. Es varies with depth below
 
 Assess the settlement pair s_immediate_mm (end of construction) and s_1yr_mm (one year on), mm. Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. Take γ_w = 9.81 kN/m³.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -321,17 +310,18 @@ Assess the settlement pair s_immediate_mm (end of construction) and s_1yr_mm (on
 | `s_1yr_mm` | 28.3421 | mm | ±2 % |
 
 ---
-
 ### ST-206-4386b728025e
 
-- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`
+- Source: published_example
 
 **Problem**
 
 Estimate the settlement pair s_immediate_mm (end of construction) and s_1yr_mm (one year on), mm for the case described below.
 
 Bearing at 1.2 m depth, the square footing spans 2.6 m per side. Uniform sand at 19.5 kN/m3 lies beneath the footing. Sub-layer moduli under the base run the upper 1.3 m at Es = 12.5 MPa, the subsequent 1.3 m at 11 MPa, the subsequent 1.3 m at 20.5 MPa, and the bottom 1.3 m at 15 MPa. The phreatic surface reads 1.2 m below grade. Net of the excavated overburden, the base pressure is 170 kPa. The schedule calls for values at handover and twelve months on. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -341,17 +331,18 @@ Bearing at 1.2 m depth, the square footing spans 2.6 m per side. Uniform sand at
 | `s_1yr_mm` | 22.2254 | mm | ±2 % |
 
 ---
-
 ### ST-206-724e945f3299
 
-- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`
+- Source: published_example
 
 **Problem**
 
 The sand body logs a unit weight of 18.5 kN/m3. Es with depth below the base: 19 MPa through the upper 1 m, then 23.5 MPa over the subsequent 1 m, then 15.5 MPa across the subsequent 1 m, then 15 MPa through the subsequent 1 m. The footing transmits a net bearing pressure of 250 kPa. Completion and the first anniversary both need settlement figures. Piezometers put the water table at 1.1 m depth. Set 1.6 m into the ground, the footing measures 2 m square.
 
 Determine the settlement s_immediate_mm at the end of construction and s_1yr_mm one year after it, both in mm. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -361,17 +352,18 @@ Determine the settlement s_immediate_mm at the end of construction and s_1yr_mm 
 | `s_1yr_mm` | 19.1592 | mm | ±2 % |
 
 ---
-
 ### ST-206-a1b97d1e44dd
 
-- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`
+- Source: published_example
 
 **Problem**
 
 The granular deposit weighs 18 kN/m3. The moduli stack up below the base as the upper 1.08 m at Es = 16 MPa, the subsequent 1.08 m at 24 MPa, the subsequent 1.08 m at 8 MPa, and the bottom 1.08 m at 20.5 MPa. The base carries 210 kPa net. Estimates are wanted when construction finishes and again at one year. At 1.2 m down, the borings met water. Founding depth 1 m; plan 1.8 by 5.04 m.
 
 Determine the settlement pair s_immediate_mm (end of construction) and s_1yr_mm (one year on), mm. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -381,17 +373,18 @@ Determine the settlement pair s_immediate_mm (end of construction) and s_1yr_mm 
 | `s_1yr_mm` | 21.0198 | mm | ±2 % |
 
 ---
-
 ### ST-206-dd42f0f0eca0
 
-- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`
+- Source: published_example
 
 **Problem**
 
 Sand at 18.5 kN/m3 extends well below the footing. Es varies with depth below the base — 10.5 MPa for the upper 1.2 m; 13.5 MPa for the subsequent 1.2 m; 17.5 MPa for the subsequent 1.2 m; 13 MPa for the bottom 1.2 m. 170 kPa of net bearing pressure reaches the soil. Two epochs govern — the end of construction, then one year after. Site monitoring shows water at 1.2 m depth. The footing is square — 2.4 m each way — with its base 1.2 m down.
 
 Determine s_immediate_mm and s_1yr_mm in mm, for construction end and one year on. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -401,17 +394,18 @@ Determine s_immediate_mm and s_1yr_mm in mm, for construction end and one year o
 | `s_1yr_mm` | 20.9667 | mm | ±2 % |
 
 ---
-
 ### ST-206-fb3046d2dba5
 
-- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`
+- Source: published_example
 
 **Problem**
 
 Borings log a uniform sand of total unit weight 19 kN/m3. Beneath the base the sand grades as the first 1.1 m at Es = 9.5 MPa, the next 1.1 m at 15 MPa, the next 1.1 m at 14.5 MPa, and the final 1.1 m at 12.5 MPa. The bearing surface sees 200 kPa net. Two timestamps apply: works complete, and a year afterwards. Groundwater settles at 1.3 m beneath the surface. A spread footing 2.2 m square carries its base 1 m deep.
 
 Determine the settlement s_immediate_mm at the end of construction and s_1yr_mm one year after it, both in mm. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -421,11 +415,10 @@ Determine the settlement s_immediate_mm at the end of construction and s_1yr_mm 
 | `s_1yr_mm` | 24.5896 | mm | ±2 % |
 
 ---
-
 ### ST-206-fbfa0e0e7507
 
-- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-206`; family: `settlement_v02.two_duration_schmertmann`
+- Source: published_example
 
 **Problem**
 
@@ -435,6 +428,8 @@ The sand body logs a unit weight of 19.5 kN/m3. Modulus profiling gives 4 sub-la
 
 Assess the mm values s_immediate_mm (at completion) and s_1yr_mm (a year later). Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. Take γ_w = 9.81 kN/m³.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -443,11 +438,10 @@ Assess the mm values s_immediate_mm (at completion) and s_1yr_mm (a year later).
 | `s_1yr_mm` | 15.9883 | mm | ±2 % |
 
 ---
-
 ### ST-207-1f96040fc998
 
-- Template: `ST-207`; family: `settlement_v02.us_combined_chain`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-207`; family: `settlement_v02.us_combined_chain`
+- Source: published_example
 
 **Problem**
 
@@ -457,6 +451,8 @@ Sand of total unit weight 105 pcf sits directly under the footing. Sub-layer mod
 
 Provide in inches, the total settlement s_total_in summing immediate and consolidation parts. Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. For the consolidation part, treat the clay as one layer, find its stress increase by a 2:1 spread to the clay's mid-depth, and take the ultimate primary consolidation settlement. Take γ_w = 62.4 pcf.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -464,17 +460,18 @@ Provide in inches, the total settlement s_total_in summing immediate and consoli
 | `s_total_in` | 2.2168 | in | ±2 % |
 
 ---
-
 ### ST-207-33ab038a6233
 
-- Template: `ST-207`; family: `settlement_v02.us_combined_chain`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-207`; family: `settlement_v02.us_combined_chain`
+- Source: published_example
 
 **Problem**
 
 Estimate the footing's combined settlement s_total_in, immediate and consolidation together, in inches for the case described below.
 
 The square pad (5 ft by 5 ft) is founded 2 ft below the surface. Column action delivers 112 kips net at the base. The boreholes log the founding sand at 105 pcf. Modulus profiling gives 3 sub-layers beneath the base: Es of 120 tsf over the top 30 in, then 90 tsf across the following 45 in, then 160 tsf through the following 45 in. Drilling proves clay from 12 ft: normally consolidated, 5 ft thick, 100 pcf, Cc = 0.5, e0 = 0.95, bedrock beneath. Groundwater coincides with the top of the clay. Each contribution is reported on its own, timed to construction completion. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. For the consolidation part, treat the clay as one layer, find its stress increase by a 2:1 spread to the clay's mid-depth, and take the ultimate primary consolidation settlement. Take γ_w = 62.4 pcf.
 
 **Answer**
 
@@ -483,11 +480,10 @@ The square pad (5 ft by 5 ft) is founded 2 ft below the surface. Column action d
 | `s_total_in` | 2.42572 | in | ±2 % |
 
 ---
-
 ### ST-207-387d84d9da84
 
-- Template: `ST-207`; family: `settlement_v02.us_combined_chain`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-207`; family: `settlement_v02.us_combined_chain`
+- Source: published_example
 
 **Problem**
 
@@ -497,6 +493,8 @@ Ground conditions: sand at 110 pcf beneath the base. Modulus profiling gives 3 s
 
 Provide s_total_in — immediate and consolidation combined — in inch units. Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. For the consolidation part, treat the clay as one layer, find its stress increase by a 2:1 spread to the clay's mid-depth, and take the ultimate primary consolidation settlement. Take γ_w = 62.4 pcf.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -504,11 +502,10 @@ Provide s_total_in — immediate and consolidation combined — in inch units. N
 | `s_total_in` | 2.98213 | in | ±2 % |
 
 ---
-
 ### ST-207-6aad0044e0cf
 
-- Template: `ST-207`; family: `settlement_v02.us_combined_chain`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-207`; family: `settlement_v02.us_combined_chain`
+- Source: published_example
 
 **Problem**
 
@@ -518,6 +515,8 @@ The sand body logs a unit weight of 105 pcf. Working down from the base, the san
 
 Assess the footing's overall settlement s_total_in (inches). Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. For the consolidation part, treat the clay as one layer, find its stress increase by a 2:1 spread to the clay's mid-depth, and take the ultimate primary consolidation settlement. Take γ_w = 62.4 pcf.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -525,11 +524,10 @@ Assess the footing's overall settlement s_total_in (inches). Neglect secondary c
 | `s_total_in` | 1.72503 | in | ±2 % |
 
 ---
-
 ### ST-207-72653601d524
 
-- Template: `ST-207`; family: `settlement_v02.us_combined_chain`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-207`; family: `settlement_v02.us_combined_chain`
+- Source: published_example
 
 **Problem**
 
@@ -539,6 +537,8 @@ Sand at 100 pcf extends well below the footing. Modulus profiling gives 3 sub-la
 
 Provide one total: s_total_in, the summed settlement in inches. Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. For the consolidation part, treat the clay as one layer, find its stress increase by a 2:1 spread to the clay's mid-depth, and take the ultimate primary consolidation settlement. Take γ_w = 62.4 pcf.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -546,17 +546,18 @@ Provide one total: s_total_in, the summed settlement in inches. Neglect secondar
 | `s_total_in` | 3.01901 | in | ±2 % |
 
 ---
-
 ### ST-207-c20db89d3d16
 
-- Template: `ST-207`; family: `settlement_v02.us_combined_chain`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-207`; family: `settlement_v02.us_combined_chain`
+- Source: published_example
 
 **Problem**
 
 Estimate the sum of immediate and consolidation settlement, s_total_in, in inches for the case described below.
 
 Embedded 2 ft, the footing runs 5 ft square in plan. Loading tallies to 125 kips net at column base. The profile is sand weighing 100 pcf throughout. Sub-layer moduli under the base run the upper 30 in at Es = 90 tsf, the subsequent 45 in at 200 tsf, and the bottom 45 in at 170 tsf. The sand ends at 12 ft on normally consolidated clay (5 ft thick, 105 pcf, compression index 0.25, e0 1.3) over rock. The water table lies precisely at the sand-clay contact. Completion-stage values are wanted for each part. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. For the consolidation part, treat the clay as one layer, find its stress increase by a 2:1 spread to the clay's mid-depth, and take the ultimate primary consolidation settlement. Take γ_w = 62.4 pcf.
 
 **Answer**
 
@@ -565,11 +566,10 @@ Embedded 2 ft, the footing runs 5 ft square in plan. Loading tallies to 125 kips
 | `s_total_in` | 1.45862 | in | ±2 % |
 
 ---
-
 ### ST-207-e42a8c0360e5
 
-- Template: `ST-207`; family: `settlement_v02.us_combined_chain`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-207`; family: `settlement_v02.us_combined_chain`
+- Source: published_example
 
 **Problem**
 
@@ -579,6 +579,8 @@ The granular deposit weighs 105 pcf. CPT interpretation assigns the first 30 in 
 
 Provide the footing's combined settlement s_total_in, immediate and consolidation together, in inches. Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. For the consolidation part, treat the clay as one layer, find its stress increase by a 2:1 spread to the clay's mid-depth, and take the ultimate primary consolidation settlement. Take γ_w = 62.4 pcf.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -586,17 +588,18 @@ Provide the footing's combined settlement s_total_in, immediate and consolidatio
 | `s_total_in` | 3.15966 | in | ±2 % |
 
 ---
-
 ### ST-207-e70badaf2d04
 
-- Template: `ST-207`; family: `settlement_v02.us_combined_chain`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-207`; family: `settlement_v02.us_combined_chain`
+- Source: published_example
 
 **Problem**
 
-The site is sand throughout, weighing 105 pcf. In the sand below founding level, Es measures 170 tsf across the first 30 in, then 110 tsf through the next 45 in, then 90 tsf over the next 45 in. Rock underlies 6 ft of NC clay (100 pcf, compression index 0.25, void ratio 1.4) whose top is 12 ft deep. Component-by-component values apply at the close of building work. The sand-clay interface marks the water table. Set 2 ft into the ground, the footing measures 5 ft square. A net axial load of 150 kips reaches the base of the footing.
+The site is sand throughout, weighing 105 pcf. In the sand below founding level, the correlated Es reads 170 tsf across the first 30 in, then 110 tsf through the next 45 in, then 90 tsf over the next 45 in. Rock underlies 6 ft of NC clay (100 pcf, compression index 0.25, void ratio 1.4) whose top is 12 ft deep. Component-by-component values apply at the close of building work. The sand-clay interface marks the water table. Set 2 ft into the ground, the footing measures 5 ft square. A net axial load of 150 kips reaches the base of the footing.
 
 Determine s_total_in — immediate and consolidation combined — in inch units. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. For the consolidation part, treat the clay as one layer, find its stress increase by a 2:1 spread to the clay's mid-depth, and take the ultimate primary consolidation settlement. Take γ_w = 62.4 pcf.
 
 **Answer**
 
@@ -605,11 +608,10 @@ Determine s_total_in — immediate and consolidation combined — in inch units.
 | `s_total_in` | 2.0175 | in | ±2 % |
 
 ---
-
 ### ST-207-e77a5f9aa25b
 
-- Template: `ST-207`; family: `settlement_v02.us_combined_chain`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-207`; family: `settlement_v02.us_combined_chain`
+- Source: published_example
 
 **Problem**
 
@@ -619,6 +621,8 @@ The sand body logs a unit weight of 105 pcf. Working down from the base, the san
 
 Assess the sum of immediate and consolidation settlement, s_total_in, in inches. Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s. For the consolidation part, treat the clay as one layer, find its stress increase by a 2:1 spread to the clay's mid-depth, and take the ultimate primary consolidation settlement. Take γ_w = 62.4 pcf.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -626,17 +630,18 @@ Assess the sum of immediate and consolidation settlement, s_total_in, in inches.
 | `s_total_in` | 2.30651 | in | ±2 % |
 
 ---
-
 ### ST-208-00a8fb5e7084
 
-- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`
+- Source: published_example
 
 **Problem**
 
 Estimate the settlement figure s_immediate_mm (mm) and a verdict covering both limits for the case described below.
 
 Founding depth 1 m; plan 2.4 m square. Loading imposes 170.46 kPa of net pressure. Sand at 18.5 kN/m3 extends well below the footing. Cone soundings resolve the sand below the base into 3 bands: Es = 9 MPa across the first 1.2 m, then 7 MPa through the next 1.8 m, then 11.5 MPa over the next 1.8 m. The explored profile is dry. 40 mm marks the settlement ceiling. Next door the footing reads 17.5 mm of settlement; the frame limit is 15 mm differential. Gradations centre on D50 = 0.28 mm at a relative density near 53 percent. The relevant instant is construction handover. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s.
 
 **Answer**
 
@@ -646,11 +651,10 @@ Founding depth 1 m; plan 2.4 m square. Loading imposes 170.46 kPa of net pressur
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### ST-208-2c59c32d14d7
 
-- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -660,6 +664,8 @@ Borings log a uniform sand of total unit weight 19.5 kN/m3. Es with depth below 
 
 Provide the immediate settlement s_immediate_mm (mm) with a verdict across the two stated criteria. Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -668,11 +674,10 @@ Provide the immediate settlement s_immediate_mm (mm) with a verdict across the t
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### ST-208-48fa9d3c2b04
 
-- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -682,6 +687,8 @@ The founding sand weighs 18 kN/m3 from grade down. Modulus profiling gives 3 sub
 
 Provide the computed immediate settlement s_immediate_mm in mm and a pass-or-fail verdict on both criteria. Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -690,11 +697,10 @@ Provide the computed immediate settlement s_immediate_mm in mm and a pass-or-fai
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### ST-208-6e41cf8e88ce
 
-- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -704,6 +710,8 @@ The site is sand throughout, weighing 20 kN/m3. Sub-layer moduli under the base 
 
 Assess the immediate settlement s_immediate_mm (mm) with a verdict across the two stated criteria. Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -712,11 +720,10 @@ Assess the immediate settlement s_immediate_mm (mm) with a verdict across the tw
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### ST-208-808860031a21
 
-- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -726,6 +733,8 @@ The founding sand weighs 19 kN/m3 from grade down. CPT interpretation assigns th
 
 Assess mm of immediate settlement as s_immediate_mm, then the dual-criteria verdict. Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -734,11 +743,10 @@ Assess mm of immediate settlement as s_immediate_mm, then the dual-criteria verd
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### ST-208-a3da776defdb
 
-- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -748,6 +756,8 @@ The granular deposit weighs 18.5 kN/m3. Working down from the base, the sand's m
 
 Provide s_immediate_mm, the immediate settlement in mm, plus a verdict spanning both criteria. Neglect secondary compression.
 
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -756,17 +766,18 @@ Provide s_immediate_mm, the immediate settlement in mm, plus a verdict spanning 
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### ST-208-c01ca9b9f102
 
-- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`
+- Source: published_example
 
 **Problem**
 
 Estimate the computed immediate settlement s_immediate_mm in mm and a pass-or-fail verdict on both criteria for the case described below.
 
-Embedded 0.8 m, the footing runs 2.2 m square in plan. A net pressure of 245.99 kPa acts at base level. Ground conditions: sand at 18 kN/m3 beneath the base. In the sand below founding level, Es measures 6.5 MPa through the upper 1.1 m, then 11.5 MPa over the subsequent 1.65 m, then 14.5 MPa across the subsequent 1.65 m. Water was not met before exploration stopped. The structure tolerates a total settlement of 40 mm. The neighbour's settlement is 18 mm, and 10 mm is the differential ceiling. Sieve curves put D50 at 0.64 mm with relative density around 63 percent. Timing: the end of construction. Neglect secondary compression.
+Embedded 0.8 m, the footing runs 2.2 m square in plan. A net pressure of 245.99 kPa acts at base level. Ground conditions: sand at 18 kN/m3 beneath the base. In the sand below founding level, the correlated Es reads 6.5 MPa through the upper 1.1 m, then 11.5 MPa over the subsequent 1.65 m, then 14.5 MPa across the subsequent 1.65 m. Water was not met before exploration stopped. The structure tolerates a total settlement of 40 mm. The neighbour's settlement is 18 mm, and 10 mm is the differential ceiling. Sieve curves put D50 at 0.64 mm with relative density around 63 percent. Timing: the end of construction. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s.
 
 **Answer**
 
@@ -776,17 +787,18 @@ Embedded 0.8 m, the footing runs 2.2 m square in plan. A net pressure of 245.99 
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### ST-208-ef1fbedab838
 
-- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`
+- Source: published_example
 
 **Problem**
 
 The site is sand throughout, weighing 18.5 kN/m3. Sub-layer moduli under the base run the first 1.1 m at Es = 9.5 MPa, the next 1.65 m at 11 MPa, and the final 1.65 m at 13.5 MPa. The structure tolerates a total settlement of 40 mm. Relative to the adjacent footing at 42 mm, no more than 15 mm of differential settlement is permitted. Sieve curves put D50 at 0.58 mm with relative density around 63 percent. Construction completion defines the evaluation time. No groundwater was met within the depth of exploration. The footing is square — 2.2 m each way — with its base 1.2 m down. The base carries 373.06 kPa net.
 
 Determine the settlement figure s_immediate_mm (mm) and a verdict covering both limits. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s.
 
 **Answer**
 
@@ -796,17 +808,18 @@ Determine the settlement figure s_immediate_mm (mm) and a verdict covering both 
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### ST-208-f4995ae34fcf
 
-- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `ST-208`; family: `settlement_v02.two_criteria_verdict`
+- Source: published_example
 
 **Problem**
 
 The site is sand throughout, weighing 18.5 kN/m3. Es varies with depth below the base — 8 MPa for the top 1 m; 10 MPa for the following 1.5 m; 14 MPa for the last 1.5 m. The project brief limits settlement to 50 mm. Next door the footing reads 32 mm of settlement; the frame limit is 15 mm differential. Sieve curves put D50 at 0.28 mm with relative density around 57 percent. Evaluation occurs once the works are complete. No water table appears in the explored depth. The pad is square at 2 m and rests 1.6 m below ground. The base carries 344.48 kPa net.
 
 Determine s_immediate_mm in mm alongside the two-criteria verdict. Neglect secondary compression.
+
+Compute the sand's immediate settlement by Schmertmann's method as FHWA gives it: S = C1·C2·Δp·Σ[I_z·h/(X·E_s)], with I_z taken at the mid-depth of each stated sublayer. The I_z diagram rises from I_zb at the base to I_zp at depth D_p below it and falls to zero at depth D_I; I_zb = 0.1, D_p = B/2 and D_I = 2B for a square (L/B = 1), and 0.2, B and 4B at L/B = 10, each linear in L/B between. I_zp = 0.5 + 0.1√(Δp/σ′_vp), with σ′_vp the effective overburden at depth D_p below the base. C1 = 1 − 0.5σ′_v0/Δp, not less than 0.5, with σ′_v0 the effective overburden at the base; C2 = 1 + 0.2·log10(t/0.1), t in years, so C2 = 1 at the end of construction. The E_s values are correlated moduli: multiply each by the FHWA factor X, 1.25 for a square footing, interpolated linearly in L/B to 1.75 at L/B = 10, so that the strain sum uses X·E_s.
 
 **Answer**
 
@@ -816,11 +829,10 @@ Determine s_immediate_mm in mm alongside the two-criteria verdict. Neglect secon
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### T4P-ST-01-058126ae0dc2
 
-- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -838,11 +850,10 @@ Use Christian and Carrier's immediate settlement w_i = I0·I1·q_net·B/E_u, q_n
 | `B_required` | 3.98564 | m | ±2 % |
 
 ---
-
 ### T4P-ST-01-2a1cb5b51dc1
 
-- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -860,11 +871,10 @@ Take γ_w = 9.81 kN/m³. Compute Christian and Carrier's immediate settlement w_
 | `B_required` | 3.59958 | m | ±2 % |
 
 ---
-
 ### T4P-ST-01-2d08ea63aca3
 
-- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -882,11 +892,10 @@ Method: Christian and Carrier's immediate settlement w_i = I0·I1·q_net·B/E_u;
 | `B_required` | 2.70346 | m | ±2 % |
 
 ---
-
 ### T4P-ST-01-4ab838e72646
 
-- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -904,11 +913,10 @@ Use Christian and Carrier's immediate settlement w_i = I0·I1·q_net·B/E_u, q_n
 | `B_required` | 3.79723 | m | ±2 % |
 
 ---
-
 ### T4P-ST-01-5ee77928ee94
 
-- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -927,11 +935,10 @@ Immediate part: Christian and Carrier's immediate settlement w_i = I0·I1·q_net
 | `B_required` | 2.9018 | m | ±2 % |
 
 ---
-
 ### T4P-ST-01-814f62afcf1a
 
-- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -951,11 +958,10 @@ Immediate part: Christian and Carrier's immediate settlement w_i = I0·I1·q_net
 | `B_required` | 3.10186 | m | ±2 % |
 
 ---
-
 ### T4P-ST-01-bd6de1851519
 
-- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -974,11 +980,10 @@ Immediate part: Christian and Carrier's immediate settlement w_i = I0·I1·q_net
 | `B_required` | 3.28933 | m | ±2 % |
 
 ---
-
 ### T4P-ST-01-ebe8e7ace9c0
 
-- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -998,11 +1003,10 @@ Method: Christian and Carrier's immediate settlement w_i = I0·I1·q_net·B/E_u;
 | `B_required` | 3.40925 | m | ±2 % |
 
 ---
-
 ### T4P-ST-01-f9e0dddc2c6f
 
-- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-01`; family: `v04_public.shallow_settlement.clay_footing_width`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1022,11 +1026,10 @@ Neglect secondary compression. Immediate part: Christian and Carrier's immediate
 | `B_required` | 3.91267 | m | ±2 % |
 
 ---
-
 ### T4P-ST-02-23e26a4ae3a0
 
-- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1043,11 +1046,10 @@ Settlement by Burland and Burbidge's method, w = 0.10·I_c·(q_b − 2σ′_vp/3
 | `settlement` | 1.35518 | in. | ±2 % |
 
 ---
-
 ### T4P-ST-02-75690b58e08a
 
-- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1064,11 +1066,10 @@ Use Burland and Burbidge's method: w = 0.10·I_c·(q_b − 2σ′_vp/3)/p_A·(B/
 | `settlement` | 0.180451 | in. | ±2 % |
 
 ---
-
 ### T4P-ST-02-855b3ba7f6e4
 
-- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1087,11 +1088,10 @@ Use Burland and Burbidge's method: w = 0.10·I_c·(q_b − 2σ′_vp/3)/p_A·(B/
 | `settlement` | 0.475384 | in. | ±2 % |
 
 ---
-
 ### T4P-ST-02-8c72d922ca4c
 
-- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1110,11 +1110,10 @@ Use Burland and Burbidge's method: w = 0.10·I_c·(q_b − 2σ′_vp/3)/p_A·(B/
 | `settlement` | 0.427007 | in. | ±2 % |
 
 ---
-
 ### T4P-ST-02-9d24d411f44c
 
-- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1133,11 +1132,10 @@ Neglect secondary compression. 1 ton = 2000 lb. Apply Burland and Burbidge's met
 | `settlement` | 0.11811 | in. | ±2 % |
 
 ---
-
 ### T4P-ST-02-dbbe52540694
 
-- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1156,11 +1154,10 @@ Settlement by Burland and Burbidge's method, w = 0.10·I_c·(q_b − 2σ′_vp/3
 | `settlement` | 0.144842 | in. | ±2 % |
 
 ---
-
 ### T4P-ST-02-dc534341eff5
 
-- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1179,11 +1176,10 @@ Neglect secondary compression. Work with Burland and Burbidge's method. w = 0.10
 | `settlement` | 0.271625 | in. | ±2 % |
 
 ---
-
 ### T4P-ST-02-ea9d10f5df99
 
-- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1202,11 +1198,10 @@ Work with Burland and Burbidge's method. w = 0.10·I_c·(q_b − 2σ′_vp/3)/p_
 | `settlement` | 0.869814 | in. | ±2 % |
 
 ---
-
 ### T4P-ST-02-ff94494c0fe7
 
-- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-02`; family: `v04_public.shallow_settlement.spt_burland_burbidge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1223,11 +1218,10 @@ Use Burland and Burbidge's method: w = 0.10·I_c·(q_b − 2σ′_vp/3)/p_A·(B/
 | `settlement` | 0.101217 | in. | ±2 % |
 
 ---
-
 ### T4P-ST-03-2793dc3bf5b6
 
-- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1247,11 +1241,10 @@ Neglect secondary compression. Take ρ_w = 1.00 Mg/m³ and g = 9.81 m/s². For s
 | `t_90` | 5.21846 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-03-34d8d85aba0a
 
-- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1271,11 +1264,10 @@ Use ρ_w = 1.00 Mg/m³ and g = 9.81 m/s² for unit weights. Then the one-layer v
 | `t_90` | 19.2727 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-03-37da78cad404
 
-- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1295,11 +1287,10 @@ Neglect secondary compression. Two estimates are needed. In the first, the one-l
 | `t_90` | 9.86615 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-03-579b72d5e94b
 
-- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1318,11 +1309,10 @@ Work the settlement twice: the one-layer value takes the overburden at the clay'
 | `t_90` | 6.60462 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-03-5a29e0d0f02c
 
-- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1341,11 +1331,10 @@ Use ρ_w = 1.00 Mg/m³ and g = 9.81 m/s² for unit weights. Then the one-layer v
 | `t_90` | 21.2 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-03-7b2b03df9ce3
 
-- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1364,11 +1353,10 @@ Two estimates are needed. In the first, the one-layer value takes the overburden
 | `t_90` | 77.0909 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-03-a29a86df437e
 
-- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1387,11 +1375,10 @@ Work the settlement twice: the one-layer value takes the overburden at the clay'
 | `t_90` | 49.3382 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-03-b67d5f80a622
 
-- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1409,11 +1396,10 @@ Use ρ_w = 1.00 Mg/m³ and g = 9.81 m/s² for unit weights. Then the one-layer v
 | `t_90` | 20.8738 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-03-cbec09850287
 
-- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-03`; family: `v04_public.shallow_settlement.fill_sublayers_times`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1432,11 +1418,10 @@ Work the settlement twice: the one-layer value takes the overburden at the clay'
 | `t_90` | 41.552 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-04-04e286906e0e
 
-- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1454,11 +1439,10 @@ Neglect secondary compression. Use γ_w = 9.81 kN/m³, the exact Boussinesq stre
 | `s_edge` | 131.686 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-04-15fcad2c6f65
 
-- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1474,11 +1458,10 @@ Split the clay into 8 equal clay sublayers, each taking its stress increase and 
 | `s_edge` | 357.324 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-04-1a1e0dd64514
 
-- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1495,11 +1478,10 @@ Split the clay into 8 equal clay sublayers, each taking its stress increase and 
 | `s_edge` | 205.44 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-04-1ee4d2e189b9
 
-- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1516,11 +1498,10 @@ Use γ_w = 9.81 kN/m³, the exact Boussinesq stress beneath a uniformly loaded f
 | `s_edge` | 252.45 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-04-354544b419ee
 
-- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1538,11 +1519,10 @@ Neglect secondary compression. Split the clay into 5 equal clay sublayers, each 
 | `s_edge` | 402.892 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-04-5abce4ef2bc5
 
-- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1558,11 +1538,10 @@ Take the exact Boussinesq stress beneath a uniformly loaded flexible circle (no 
 | `s_edge` | 359.993 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-04-7af6b45641e6
 
-- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1578,11 +1557,10 @@ Assume the tank bears directly on the ground surface and γ_w = 9.81 kN/m³. For
 | `s_edge` | 194.403 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-04-819f734d9c6b
 
-- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1598,11 +1576,10 @@ Since the tank bears directly on the ground surface, apply the exact Boussinesq 
 | `s_edge` | 355.174 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-04-8270b59fb42f
 
-- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-04`; family: `v04_public.shallow_settlement.circular_tank`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1618,11 +1595,10 @@ Use γ_w = 9.81 kN/m³, the exact Boussinesq stress beneath a uniformly loaded f
 | `s_edge` | 434.853 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-05-01f4e5be7ab4
 
-- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1640,11 +1616,10 @@ Use a year of 365 days and γ_w = 9.81 kN/m³; treat the clay as one layer with 
 | `t_target` | 1.45489 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-05-2a44912a0456
 
-- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1662,11 +1637,10 @@ Here treat the clay as one layer with its overburden at mid-depth, with γ_w = 9
 | `t_target` | 0.786728 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-05-545f8731e060
 
-- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1685,11 +1659,10 @@ Neglect secondary compression. Use a year of 365 days and γ_w = 9.81 kN/m³; tr
 | `t_target` | 0.455179 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-05-76894eeabada
 
-- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1708,11 +1681,10 @@ Neglect secondary compression. For the arithmetic, γ_w = 9.81 kN/m³ and a year
 | `t_target` | 0.0699 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-05-7e29f3470b27
 
-- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1731,11 +1703,10 @@ Neglect secondary compression. Take γ_w = 9.81 kN/m³, a year of 365 days, and 
 | `t_target` | 0.339157 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-05-ac996de13d97
 
-- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1753,11 +1724,10 @@ For the arithmetic, γ_w = 9.81 kN/m³ and a year of 365 days; also treat the cl
 | `t_target` | 0.835815 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-05-d910f706a5bf
 
-- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1776,11 +1746,10 @@ Neglect secondary compression. Here treat the clay as one layer with its overbur
 | `t_target` | 0.825526 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-05-e39610f08347
 
-- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1799,11 +1768,10 @@ Here treat the clay as one layer with its overburden at mid-depth, with γ_w = 9
 | `t_target` | 2.77493 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-05-f0b8a64e27f6
 
-- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-05`; family: `v04_public.shallow_settlement.fill_degree_time`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1821,11 +1789,10 @@ For the arithmetic, γ_w = 9.81 kN/m³ and a year of 365 days; also treat the cl
 | `t_target` | 2.04877 | yr | ±2 % |
 
 ---
-
 ### T4P-ST-06-1e1e0146010a
 
-- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1838,15 +1805,14 @@ Apply Schmertmann's modified method with the stated E_s values with no further m
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `q_allow_settlement` | 374.974 | kPa | ±2 % |
-| `settlement_at_q` | 16.9333 | mm | ±2 % |
+| `q_allow_settlement` | 231.62 | kPa | ±2 % |
+| `settlement_at_q` | 30.0522 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-06-79e92f4e4197
 
-- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1859,15 +1825,14 @@ Discretise into eight sublayers B/4 thick from the base to 2B, I_z taken at each
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `q_allow_settlement` | 384.913 | kPa | ±2 % |
-| `settlement_at_q` | 5.4696 | mm | ±2 % |
+| `q_allow_settlement` | 231.075 | kPa | ±2 % |
+| `settlement_at_q` | 10.0617 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-06-92e31d573d6c
 
-- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1881,15 +1846,14 @@ Discretise into eight sublayers B/4 thick from the base to 2B, I_z taken at each
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `q_allow_settlement` | 412.069 | kPa | ±2 % |
-| `settlement_at_q` | 10.2709 | mm | ±2 % |
+| `q_allow_settlement` | 259.552 | kPa | ±2 % |
+| `settlement_at_q` | 17.8194 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-06-b282015bd42d
 
-- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1901,15 +1865,14 @@ By Schmertmann's modified method (C2 = 1; C1 = 1 − 0.5σ′_v0/Δp, not less t
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `q_allow_settlement` | 458.893 | kPa | ±2 % |
-| `settlement_at_q` | 5.48237 | mm | ±2 % |
+| `q_allow_settlement` | 228.253 | kPa | ±2 % |
+| `settlement_at_q` | 12.5898 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-06-b2d3e6ca9955
 
-- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1923,15 +1886,14 @@ Discretise into eight sublayers B/4 thick from the base to 2B, I_z taken at each
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `q_allow_settlement` | 459.971 | kPa | ±2 % |
-| `settlement_at_q` | 2.99876 | mm | ±2 % |
+| `q_allow_settlement` | 269.988 | kPa | ±2 % |
+| `settlement_at_q` | 5.64587 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-06-ccbd8ead3baa
 
-- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1945,15 +1907,14 @@ Apply Schmertmann's modified method with the stated E_s values with no further m
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `q_allow_settlement` | 408.842 | kPa | ±2 % |
-| `settlement_at_q` | 13.7894 | mm | ±2 % |
+| `q_allow_settlement` | 265.364 | kPa | ±2 % |
+| `settlement_at_q` | 23.1688 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-06-d1c5bda531e6
 
-- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1965,15 +1926,14 @@ Discretise into eight sublayers B/4 thick from the base to 2B, I_z taken at each
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `q_allow_settlement` | 278.228 | kPa | ±2 % |
-| `settlement_at_q` | 9.0889 | mm | ±2 % |
+| `q_allow_settlement` | 166.767 | kPa | ±2 % |
+| `settlement_at_q` | 16.7298 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-06-d3d94872e1bb
 
-- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1987,15 +1947,14 @@ Apply Schmertmann's modified method with the stated E_s values with no further m
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `q_allow_settlement` | 139.35 | kPa | ±2 % |
-| `settlement_at_q` | 26.7551 | mm | ±2 % |
+| `q_allow_settlement` | 90.0538 | kPa | ±2 % |
+| `settlement_at_q` | 46.5638 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-06-eccec61ef441
 
-- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-06`; family: `v04_public.shallow_settlement.two_sand_pressure`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2009,15 +1968,14 @@ Neglect secondary compression. Settlements follow Schmertmann's modified method.
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `q_allow_settlement` | 272.695 | kPa | ±2 % |
-| `settlement_at_q` | 11.692 | mm | ±2 % |
+| `q_allow_settlement` | 159.242 | kPa | ±2 % |
+| `settlement_at_q` | 22.2298 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-07-066da65ce45e
 
-- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2034,11 +1992,10 @@ Use C_r up to σ′_p and C_c beyond it, with the stated e0 in both terms, for o
 | `settlement` | 138.933 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-07-24e1edbb74e6
 
-- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2056,11 +2013,10 @@ Neglect secondary compression. Assume pore pressure hydrostatic below the water 
 | `settlement` | 17.9064 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-07-3f954456b17d
 
-- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2078,11 +2034,10 @@ Neglect secondary compression. With γ_w = 9.81 kN/m³ and pore pressure hydrost
 | `settlement` | 7.14444 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-07-58d226eea91c
 
-- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2099,11 +2054,10 @@ Take pore pressure hydrostatic below the water table, before and after pumping, 
 | `settlement` | 155.904 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-07-6e43da2723da
 
-- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2119,11 +2073,10 @@ Take pore pressure hydrostatic below the water table, before and after pumping, 
 | `settlement` | 12.0237 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-07-a919922a1f3a
 
-- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2140,11 +2093,10 @@ Use C_r up to σ′_p and C_c beyond it, with the stated e0 in both terms, for o
 | `settlement` | 114.044 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-07-e2d4cd2d8e88
 
-- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2162,11 +2114,10 @@ Assume pore pressure hydrostatic below the water table, before and after pumping
 | `settlement` | 10.7605 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-07-eb479861ebec
 
-- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2184,11 +2135,10 @@ Model one clay layer with its stresses taken at mid-depth. Pressures: pore press
 | `settlement` | 8.06554 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-07-fd1622332ba7
 
-- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-07`; family: `v04_public.shallow_settlement.drawdown_oc_clay`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2204,11 +2154,10 @@ Use C_r up to σ′_p and C_c beyond it, with the stated e0 in both terms, for o
 | `settlement` | 120.593 | mm | ±2 % |
 
 ---
-
 ### T4P-ST-08-079d3e9edb01
 
-- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2218,6 +2167,8 @@ To preload the site, a temporary surcharge will be added on top of the 2 m perma
 
 Here the surcharge fill has the unit weight of the permanent fill, and at the stated time the settlement under fill plus surcharge must equal the final settlement under the permanent fill alone. Also treat the clay as one layer with its overburden at mid-depth, with γ_w = 9.81 kN/m³, a year of 365 days, 12 months to the year. Casagrande and Taylor's approximations to the degree-time relation give, inverted, U = √(4T/π) while T stays below (π/4)·0.36, and otherwise U = 1 − 10^((1.781 − T)/0.933)/100. Neglect secondary compression.
 
+The clay drains freely at both its top and its bottom face.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2226,11 +2177,10 @@ Here the surcharge fill has the unit weight of the permanent fill, and at the st
 | `surcharge_height` | 0.570161 | m | ±3 % |
 
 ---
-
 ### T4P-ST-08-20bab4ae7d2f
 
-- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2238,6 +2188,8 @@ Oedometer tests give c_v = 0.000349 cm²/s for the clay. Preloading plan: perman
 Groundwater stands at grade. Profile: clean sand 5.5 m thick, saturated unit weight 19.5 kN/m³; soft normally consolidated clay 3 m thick with γ_sat 17.6 kN/m³, C_c 0.53, e0 1.31 and liquid limit 63 %; then dense gravel.
 
 Here the surcharge fill has the unit weight of the permanent fill, and at the stated time the settlement under fill plus surcharge must equal the final settlement under the permanent fill alone. Also treat the clay as one layer with its overburden at mid-depth, with γ_w = 9.81 kN/m³, a year of 365 days, 12 months to the year. Turn the time factor into a degree with Casagrande and Taylor's approximations to the degree-time relation solved for U: U = √(4T/π) while T stays below (π/4)·0.36, and otherwise U = 1 − 10^((1.781 − T)/0.933)/100. Report s_permanent, the final settlement in mm under the permanent fill alone, and surcharge_height, the extra fill height in m. Neglect secondary compression.
+
+The clay drains freely at both its top and its bottom face.
 
 **Answer**
 
@@ -2247,11 +2199,10 @@ Here the surcharge fill has the unit weight of the permanent fill, and at the st
 | `surcharge_height` | 0.995814 | m | ±3 % |
 
 ---
-
 ### T4P-ST-08-39dfc655257d
 
-- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2261,6 +2212,8 @@ Permanent fill: 2 m at 20 kN/m³, wide in plan. The programme allows 10 months, 
 
 Neglect secondary compression. Take a year of 365 days, 12 months to the year and γ_w = 9.81 kN/m³; treat the clay as one layer with its overburden at mid-depth; the surcharge fill has the unit weight of the permanent fill. The requirement: at the stated time the settlement under fill plus surcharge must equal the final settlement under the permanent fill alone. Casagrande and Taylor's approximations to the degree-time relation give, inverted, U = √(4T/π) while T stays below (π/4)·0.36, and otherwise U = 1 − 10^((1.781 − T)/0.933)/100. Compute how much extra fill (surcharge_height, m) gets the 2 m embankment's final settlement (s_permanent, mm) done by month 10.
 
+The clay drains freely at both its top and its bottom face.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2269,11 +2222,10 @@ Neglect secondary compression. Take a year of 365 days, 12 months to the year an
 | `surcharge_height` | 0.64588 | m | ±3 % |
 
 ---
-
 ### T4P-ST-08-5bf86bc6d474
 
-- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2281,6 +2233,8 @@ Take the coefficient of consolidation as 0.000349 cm²/s. A road embankment need
 Groundwater stands at grade. The soft clay (2 m thick, normally consolidated, γ_sat 16.4 kN/m³, C_c 0.63, e0 1.51, LL 74 %) is drained above by 4.5 m of sand (20.5 kN/m³) and below by dense gravel.
 
 Criterion for the surcharge: at the stated time the settlement under fill plus surcharge must equal the final settlement under the permanent fill alone. Further, the surcharge fill has the unit weight of the permanent fill, and treat the clay as one layer with its overburden at mid-depth. Constants: γ_w = 9.81 kN/m³; a year of 365 days; 12 months to the year. Get U from T by Casagrande and Taylor's approximations to the degree-time relation, inverted: U = √(4T/π) while T stays below (π/4)·0.36, and otherwise U = 1 − 10^((1.781 − T)/0.933)/100. Report two values: s_permanent in mm and surcharge_height in m. Neglect secondary compression.
+
+The clay drains freely at both its top and its bottom face.
 
 **Answer**
 
@@ -2290,11 +2244,10 @@ Criterion for the surcharge: at the stated time the settlement under fill plus s
 | `surcharge_height` | 1.00042 | m | ±3 % |
 
 ---
-
 ### T4P-ST-08-cbaeaa26782d
 
-- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2304,6 +2257,8 @@ An airfield apron needs 1.5 m of fill at 20.5 kN/m³. To finish consolidation in
 
 Here the surcharge fill has the unit weight of the permanent fill, and at the stated time the settlement under fill plus surcharge must equal the final settlement under the permanent fill alone. Also treat the clay as one layer with its overburden at mid-depth, with γ_w = 9.81 kN/m³, a year of 365 days, 12 months to the year. Casagrande and Taylor's approximations to the degree-time relation give, inverted, U = √(4T/π) while T stays below (π/4)·0.36, and otherwise U = 1 − 10^((1.781 − T)/0.933)/100. Neglect secondary compression.
 
+The clay drains freely at both its top and its bottom face.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2312,11 +2267,10 @@ Here the surcharge fill has the unit weight of the permanent fill, and at the st
 | `surcharge_height` | 1.2204 | m | ±3 % |
 
 ---
-
 ### T4P-ST-08-e615fda3dbf6
 
-- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2326,6 +2280,8 @@ The contractor has 3 months before the pavement goes down. He will overbuild the
 
 Criterion for the surcharge: at the stated time the settlement under fill plus surcharge must equal the final settlement under the permanent fill alone. Further, the surcharge fill has the unit weight of the permanent fill, and treat the clay as one layer with its overburden at mid-depth. Constants: γ_w = 9.81 kN/m³; a year of 365 days; 12 months to the year. Degree of consolidation: from Casagrande and Taylor's approximations to the degree-time relation written for U, U = √(4T/π) while T stays below (π/4)·0.36, and otherwise U = 1 − 10^((1.781 − T)/0.933)/100. Neglect secondary compression.
 
+The clay drains freely at both its top and its bottom face.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2334,11 +2290,10 @@ Criterion for the surcharge: at the stated time the settlement under fill plus s
 | `surcharge_height` | 3.35862 | m | ±3 % |
 
 ---
-
 ### T4P-ST-08-e708bc62d314
 
-- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2346,6 +2301,8 @@ Time-settlement readings in the laboratory gave c_v of 0.000381 cm²/s. Preloadi
 Every stratum is below the water table, which is at grade. Investigation found pervious sand to 7 m (21 kN/m³ saturated), soft normally consolidated clay to 9.5 m with LL = 61 %, C_c = 0.51, e0 = 1.3, γ_sat = 17.2 kN/m³, and dense gravel below.
 
 Design rule: at the stated time the settlement under fill plus surcharge must equal the final settlement under the permanent fill alone. Assume the surcharge fill has the unit weight of the permanent fill; treat the clay as one layer with its overburden at mid-depth; take γ_w = 9.81 kN/m³, a year of 365 days and 12 months to the year. Degree of consolidation: from Casagrande and Taylor's approximations to the degree-time relation written for U, U = √(4T/π) while T stays below (π/4)·0.36, and otherwise U = 1 − 10^((1.781 − T)/0.933)/100. Report s_permanent (mm) of the permanent 2 m fill, then the temporary height surcharge_height (m). Neglect secondary compression.
+
+The clay drains freely at both its top and its bottom face.
 
 **Answer**
 
@@ -2355,11 +2312,10 @@ Design rule: at the stated time the settlement under fill plus surcharge must eq
 | `surcharge_height` | 2.94075 | m | ±3 % |
 
 ---
-
 ### T4P-ST-08-e79ed15103db
 
-- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2367,6 +2323,8 @@ Oedometer tests give c_v = 0.000317 cm²/s for the clay. To preload the site, a 
 Every stratum is below the water table, which is at grade. Investigation found pervious sand to 6.5 m (19.5 kN/m³ saturated), soft normally consolidated clay to 9 m with LL = 89 %, C_c = 0.73, e0 = 1.51, γ_sat = 16.1 kN/m³, and dense gravel below.
 
 Here the surcharge fill has the unit weight of the permanent fill, and at the stated time the settlement under fill plus surcharge must equal the final settlement under the permanent fill alone. Also treat the clay as one layer with its overburden at mid-depth, with γ_w = 9.81 kN/m³, a year of 365 days, 12 months to the year. Turn the time factor into a degree with Casagrande and Taylor's approximations to the degree-time relation solved for U: U = √(4T/π) while T stays below (π/4)·0.36, and otherwise U = 1 − 10^((1.781 − T)/0.933)/100. Report the permanent fill's final consolidation settlement s_permanent (mm) and the surcharge height surcharge_height (m). Neglect secondary compression.
+
+The clay drains freely at both its top and its bottom face.
 
 **Answer**
 
@@ -2376,11 +2334,10 @@ Here the surcharge fill has the unit weight of the permanent fill, and at the st
 | `surcharge_height` | 1.46045 | m | ±3 % |
 
 ---
-
 ### T4P-ST-08-fb645ea25eca
 
-- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-ST-08`; family: `v04_public.shallow_settlement.preload_surcharge`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2389,6 +2346,8 @@ The soft clay (3 m thick, normally consolidated, γ_sat 16.8 kN/m³, C_c 0.51, e
 A road embankment needs 2 m of permanent fill (γ = 18.5 kN/m³) over a wide area, and paving starts 13 months after filling. Extra fill is to be placed as a temporary surcharge and removed just before paving. Take the coefficient of consolidation as 0.000349 cm²/s.
 
 Neglect secondary compression. Criterion for the surcharge: at the stated time the settlement under fill plus surcharge must equal the final settlement under the permanent fill alone. Further, the surcharge fill has the unit weight of the permanent fill, and treat the clay as one layer with its overburden at mid-depth. Constants: γ_w = 9.81 kN/m³; a year of 365 days; 12 months to the year. Get U from T by Casagrande and Taylor's approximations to the degree-time relation, inverted: U = √(4T/π) while T stays below (π/4)·0.36, and otherwise U = 1 − 10^((1.781 − T)/0.933)/100. Compute surcharge_height in metres for the 13-month programme, and s_permanent in mm.
+
+The clay drains freely at both its top and its bottom face.
 
 **Answer**
 

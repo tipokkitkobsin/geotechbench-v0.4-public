@@ -5,8 +5,8 @@
 ---
 ### M4P-311
 
-- Template: `usace-em-1110-2-1901__b-5f-example-2`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), B-5f Example 2, p. B-21, B-22, B-23, B-24
+- Template: `usace-em-1110-2-1901__b-5f-example-2`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), B-5f Example 2, p. B-21, B-22, B-23, B-24
 
 **Problem**
 
@@ -19,11 +19,10 @@ Example 2. This example will illustrate the method of fragment procedure for unc
 | `h_ft` | 28.9 | ft | ±5 % |
 
 ---
-
 ### M4P-312
 
-- Template: `usace-em-1110-2-1901__b-5f-example-2`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), B-5f Example 2, p. B-21, B-22, B-23, B-24
+- Template: `usace-em-1110-2-1901__b-5f-example-2`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), B-5f Example 2, p. B-21, B-22, B-23, B-24
 
 **Problem**
 
@@ -36,11 +35,10 @@ Example 2. This example will illustrate the method of fragment procedure for unc
 | `a2_ft` | 0.9 | ft | ±5.56 % |
 
 ---
-
 ### M4P-313
 
-- Template: `usace-em-1110-2-1901__b-5f-example-2`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), B-5f Example 2, p. B-21, B-22, B-23, B-24
+- Template: `usace-em-1110-2-1901__b-5f-example-2`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), B-5f Example 2, p. B-21, B-22, B-23, B-24
 
 **Problem**
 
@@ -53,11 +51,10 @@ Example 2. This example will illustrate the method of fragment procedure for unc
 | `q_over_k_ft` | 1.71 | ft | ±5 % |
 
 ---
-
 ### M4P-314
 
-- Template: `usace-em-1110-2-1901__b-5f-example-2`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), B-5f Example 2, p. B-21, B-22, B-23, B-24
+- Template: `usace-em-1110-2-1901__b-5f-example-2`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), B-5f Example 2, p. B-21, B-22, B-23, B-24
 
 **Problem**
 
@@ -70,11 +67,10 @@ Example 2. This example will illustrate the method of fragment procedure for unc
 | `q_ft3_per_day_per_ft` | 242.4 | ft3/day/ft | ±5 % |
 
 ---
-
 ### M4P-321
 
-- Template: `usace-em-1110-2-1901__fig-4-10`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 4-10, p. 4-16
+- Template: `usace-em-1110-2-1901__fig-4-10`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 4-10, p. 4-16
 
 **Problem**
 
@@ -87,11 +83,10 @@ Figure 4-10. Example of technique for developing a flow net for an anisotropic f
 | `q_over_k_prime_ft` | 23.9 | ft | ±0.5 % |
 
 ---
-
 ### M4P-322
 
-- Template: `usace-em-1110-2-1901__fig-4-10`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 4-10, p. 4-16
+- Template: `usace-em-1110-2-1901__fig-4-10`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 4-10, p. 4-16
 
 **Problem**
 
@@ -104,11 +99,10 @@ Figure 4-10. Example of technique for developing a flow net for an anisotropic f
 | `i_exit` | 1.2 | dimensionless | ±4.17 % |
 
 ---
-
 ### M4P-331
 
-- Template: `usace-em-1110-2-1901__fig-6-15`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-15, p. 6-14, 6-15, 6-16
+- Template: `usace-em-1110-2-1901__fig-6-15`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-15, p. 6-14, 6-15, 6-16
 
 **Problem**
 
@@ -121,11 +115,10 @@ A composite embankment section (Figure 6-15) has zone 1 with permeability k1 and
 | `k2_over_k1_trial1` | 8 | dimensionless | ±1 % |
 
 ---
-
 ### M4P-341
 
-- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
+- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
 
 **Problem**
 
@@ -138,11 +131,10 @@ Example: Determine the quantity of seepage, q, a0, and h1, using Pavlovsky's sol
 | `a0_ft` | 18.3 | ft | ±5 % |
 
 ---
-
 ### M4P-342
 
-- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
+- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
 
 **Problem**
 
@@ -155,11 +147,10 @@ Example: Determine the quantity of seepage, q, a0, and h1, using Pavlovsky's sol
 | `h1_ft` | 52.7 | ft | ±5 % |
 
 ---
-
 ### M4P-343
 
-- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
+- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
 
 **Problem**
 
@@ -172,11 +163,10 @@ Example: Determine the quantity of seepage, q, a0, and h1, using Pavlovsky's sol
 | `q_pavlovsky_ft3_per_min_per_ft` | 0.0122 | ft3/min/ft | ±5 % |
 
 ---
-
 ### M4P-344
 
-- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
+- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
 
 **Problem**
 
@@ -189,11 +179,10 @@ Example: Determine the quantity of seepage, q, a0, and h1, using Pavlovsky's sol
 | `d_ft` | 353 | ft | ±0.5 % |
 
 ---
-
 ### M4P-345
 
-- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
+- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
 
 **Problem**
 
@@ -206,11 +195,10 @@ Example: Determine the quantity of seepage, q, a0, and h1, using Pavlovsky's sol
 | `a_schaffernak_ft` | 73 | ft | ±1 % |
 
 ---
-
 ### M4P-346
 
-- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
+- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
 
 **Problem**
 
@@ -223,11 +211,10 @@ Example: Determine the quantity of seepage, q, a0, and h1, using Pavlovsky's sol
 | `q_schaffernak_ft3_per_min_per_ft` | 0.015 | ft3/min/ft | ±3.34 % |
 
 ---
-
 ### M4P-347
 
-- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
+- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
 
 **Problem**
 
@@ -240,11 +227,10 @@ Example: Determine the quantity of seepage, q, a0, and h1, using Pavlovsky's sol
 | `s0_ft` | 360 | ft | ±1.39 % |
 
 ---
-
 ### M4P-348
 
-- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
+- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
 
 **Problem**
 
@@ -257,11 +243,10 @@ Example: Determine the quantity of seepage, q, a0, and h1, using Pavlovsky's sol
 | `a_casagrande_ft` | 76 | ft | ±1 % |
 
 ---
-
 ### M4P-349
 
-- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
+- Template: `usace-em-1110-2-1901__fig-6-8`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 6-8, p. 6-2, 6-7, 6-8, 6-9
 
 **Problem**
 
@@ -274,11 +259,10 @@ Example: Determine the quantity of seepage, q, a0, and h1, using Pavlovsky's sol
 | `q_casagrande_ft3_per_min_per_ft` | 0.015 | ft3/min/ft | ±3.34 % |
 
 ---
-
 ### M4P-351
 
-- Template: `usace-em-1110-2-1901__fig-8-9`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 8-9, p. 8-11, 8-12, 8-13, 8-14
+- Template: `usace-em-1110-2-1901__fig-8-9`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 8-9, p. 8-11, 8-12, 8-13, 8-14
 
 **Problem**
 
@@ -291,11 +275,10 @@ Figure 8-9 shows an example of the design procedure for inclined and horizontal 
 | `k_c_ft_per_day` | 0.2 | ft/day | ±25 % |
 
 ---
-
 ### M4P-352
 
-- Template: `usace-em-1110-2-1901__fig-8-9`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 8-9, p. 8-11, 8-12, 8-13, 8-14
+- Template: `usace-em-1110-2-1901__fig-8-9`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 8-9, p. 8-11, 8-12, 8-13, 8-14
 
 **Problem**
 
@@ -308,11 +291,10 @@ Figure 8-9 shows an example of the design procedure for inclined and horizontal 
 | `k_c_design_ft_per_day` | 4 | ft/day | ±12.5 % |
 
 ---
-
 ### M4P-353
 
-- Template: `usace-em-1110-2-1901__fig-8-9`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 8-9, p. 8-11, 8-12, 8-13, 8-14
+- Template: `usace-em-1110-2-1901__fig-8-9`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 8-9, p. 8-11, 8-12, 8-13, 8-14
 
 **Problem**
 
@@ -325,11 +307,10 @@ Figure 8-9 shows an example of the design procedure for inclined and horizontal 
 | `k_b_ft_per_day` | 412.5 | ft/day | ±0.5 % |
 
 ---
-
 ### M4P-354
 
-- Template: `usace-em-1110-2-1901__fig-8-9`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 8-9, p. 8-11, 8-12, 8-13, 8-14
+- Template: `usace-em-1110-2-1901__fig-8-9`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 8-9, p. 8-11, 8-12, 8-13, 8-14
 
 **Problem**
 
@@ -342,11 +323,10 @@ Figure 8-9 shows an example of the design procedure for inclined and horizontal 
 | `k_b_design_ft_per_day` | 8250 | ft/day | ±0.5 % |
 
 ---
-
 ### M4P-361
 
-- Template: `usace-em-1110-2-1901__fig-9-1`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 9-1, p. 9-3
+- Template: `usace-em-1110-2-1901__fig-9-1`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 9-1, p. 9-3
 
 **Problem**
 
@@ -359,11 +339,10 @@ Figure 9-1. Influence of horizontal drain on uplift pressure. An impervious dam 
 | `shape_factor_without_drain` | 0.28 | dimensionless | ±2.6 % |
 
 ---
-
 ### M4P-362
 
-- Template: `usace-em-1110-2-1901__fig-9-1`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 9-1, p. 9-3
+- Template: `usace-em-1110-2-1901__fig-9-1`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 9-1, p. 9-3
 
 **Problem**
 
@@ -376,11 +355,10 @@ Figure 9-1. Influence of horizontal drain on uplift pressure. An impervious dam 
 | `shape_factor_with_drain` | 0.4 | dimensionless | ±1.25 % |
 
 ---
-
 ### M4P-371
 
-- Template: `usace-em-1110-2-1901__fig-9-21`; family: `manual_v04.usace-em-1110-2-1901`; dataset version 0.4.0
-- Source: tier `manual_v04`; EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 9-21, p. 9-58
+- Template: `usace-em-1110-2-1901__fig-9-21`; family: `manual_v04.usace-em-1110-2-1901`
+- Source: EM 1110-2-1901 Seepage Analysis and Control for Dams (1986), Fig 9-21, p. 9-58
 
 **Problem**
 
@@ -393,11 +371,10 @@ Figure 9-21. Effect of gap in upstream blanket on relative seepage and uplift at
 | `shape_factor` | 0.105 | dimensionless | ±0.5 % |
 
 ---
-
 ### SP-606-039b848416f7
 
-- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`
+- Source: published_example
 
 **Problem**
 
@@ -406,6 +383,8 @@ The excavation toe sits 5.1 m into the soil, under 3.6 m of excess head.
 Saturated unit weight at the toe: 19 kN/m3.
 
 Evaluate fs_seepage and fs_total for the two forms, with fs_governing marking the governing one, the smaller. Neglect anisotropy unless stated.
+
+Check heave over the embedment depth D, with h the excess head lost across it and γ′ = γ_sat − γ_w: the seepage-force form fs_seepage = γ′·D/(γ_w·h) and the total-stress form fs_total = γ_sat·D/(γ_w·(D + h)); fs_governing is the smaller of the two. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -416,17 +395,18 @@ Evaluate fs_seepage and fs_total for the two forms, with fs_governing marking th
 | `fs_governing` | 1.13537 | - | ±2 % |
 
 ---
-
 ### SP-606-3783e64db57b
 
-- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`
+- Source: published_example
 
 **Problem**
 
 Establish fs_seepage and fs_total for the two forms, with fs_governing marking the governing one, the smaller for the conditions below. Neglect anisotropy unless stated.
 
 The wall is embedded 5.3 m below formation level, with an excess head of 2.5 m driving flow upward at the toe. The excavation-toe soil tests at 18.9 kN/m3 saturated.
+
+Check heave over the embedment depth D, with h the excess head lost across it and γ′ = γ_sat − γ_w: the seepage-force form fs_seepage = γ′·D/(γ_w·h) and the total-stress form fs_total = γ_sat·D/(γ_w·(D + h)); fs_governing is the smaller of the two. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -437,17 +417,18 @@ The wall is embedded 5.3 m below formation level, with an excess head of 2.5 m d
 | `fs_governing` | 1.3091 | - | ±2 % |
 
 ---
-
 ### SP-606-3c94b34d16a1
 
-- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`
+- Source: published_example
 
 **Problem**
 
 Establish the seepage-force FS (fs_seepage), the total-stress FS (fs_total), and whichever governs as fs_governing, the smaller of the two for the conditions below. Neglect anisotropy unless stated.
 
 At 2 m of embedment, the toe column carries 1.3 m of excess head. The excavation-toe soil tests at 20.5 kN/m3 saturated.
+
+Check heave over the embedment depth D, with h the excess head lost across it and γ′ = γ_sat − γ_w: the seepage-force form fs_seepage = γ′·D/(γ_w·h) and the total-stress form fs_total = γ_sat·D/(γ_w·(D + h)); fs_governing is the smaller of the two. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -458,17 +439,18 @@ At 2 m of embedment, the toe column carries 1.3 m of excess head. The excavation
 | `fs_governing` | 1.26649 | - | ±2 % |
 
 ---
-
 ### SP-606-58b32df3fc5c
 
-- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`
+- Source: published_example
 
 **Problem**
 
 Establish both heave FS forms (fs_seepage, fs_total) and the governing fs_governing, the smaller of the two, unitless for the conditions below. Neglect anisotropy unless stated.
 
 The excavation toe sits 2.2 m into the soil, under 2.8 m of excess head. The soil at the toe has a saturated unit weight of 20.9 kN/m3.
+
+Check heave over the embedment depth D, with h the excess head lost across it and γ′ = γ_sat − γ_w: the seepage-force form fs_seepage = γ′·D/(γ_w·h) and the total-stress form fs_total = γ_sat·D/(γ_w·(D + h)); fs_governing is the smaller of the two. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -479,11 +461,10 @@ The excavation toe sits 2.2 m into the soil, under 2.8 m of excess head. The soi
 | `fs_governing` | 0.888234 | - | ±2 % |
 
 ---
-
 ### SP-606-5ec3b1f4e477
 
-- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`
+- Source: published_example
 
 **Problem**
 
@@ -492,6 +473,8 @@ The excavation toe sits 4.1 m into the soil, under 2.6 m of excess head.
 At the toe, the saturated soil weighs 20.3 kN/m3.
 
 Quantify fs_seepage and fs_total for the two forms, with fs_governing marking the governing one, the smaller. Neglect anisotropy unless stated.
+
+Check heave over the embedment depth D, with h the excess head lost across it and γ′ = γ_sat − γ_w: the seepage-force form fs_seepage = γ′·D/(γ_w·h) and the total-stress form fs_total = γ_sat·D/(γ_w·(D + h)); fs_governing is the smaller of the two. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -502,17 +485,18 @@ Quantify fs_seepage and fs_total for the two forms, with fs_governing marking th
 | `fs_governing` | 1.2663 | - | ±2 % |
 
 ---
-
 ### SP-606-6291888029f7
 
-- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`
+- Source: published_example
 
 **Problem**
 
 Establish the seepage-force FS (fs_seepage), the total-stress FS (fs_total), and whichever governs as fs_governing, the smaller of the two for the conditions below. Neglect anisotropy unless stated.
 
 The excavation toe sits 5.2 m into the soil, under 1.9 m of excess head. Saturated unit weight at the toe: 19.6 kN/m3.
+
+Check heave over the embedment depth D, with h the excess head lost across it and γ′ = γ_sat − γ_w: the seepage-force form fs_seepage = γ′·D/(γ_w·h) and the total-stress form fs_total = γ_sat·D/(γ_w·(D + h)); fs_governing is the smaller of the two. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -523,17 +507,18 @@ The excavation toe sits 5.2 m into the soil, under 1.9 m of excess head. Saturat
 | `fs_governing` | 1.4633 | - | ±2 % |
 
 ---
-
 ### SP-606-a7b75aa10afa
 
-- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`
+- Source: published_example
 
 **Problem**
 
 Establish the governing heave FS (fs_governing, the smaller of the two) alongside both named forms, fs_seepage and fs_total for the conditions below. Neglect anisotropy unless stated.
 
 The wall is embedded 3.3 m below formation level, with an excess head of 1.1 m driving flow upward at the toe. The soil at the toe has a saturated unit weight of 18 kN/m3.
+
+Check heave over the embedment depth D, with h the excess head lost across it and γ′ = γ_sat − γ_w: the seepage-force form fs_seepage = γ′·D/(γ_w·h) and the total-stress form fs_total = γ_sat·D/(γ_w·(D + h)); fs_governing is the smaller of the two. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -544,11 +529,10 @@ The wall is embedded 3.3 m below formation level, with an excess head of 1.1 m d
 | `fs_governing` | 1.37615 | - | ±2 % |
 
 ---
-
 ### SP-606-ee243b9e6923
 
-- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`
+- Source: published_example
 
 **Problem**
 
@@ -557,6 +541,8 @@ The wall is embedded 3.3 m below formation level, with an excess head of 1.1 m d
 The soil at the toe has a saturated unit weight of 18.8 kN/m3.
 
 Quantify the heave factor of safety in both reporting forms — fs_seepage (seepage-force) and fs_total (total-stress) — plus the governing value fs_governing, the smaller of the two. Neglect anisotropy unless stated.
+
+Check heave over the embedment depth D, with h the excess head lost across it and γ′ = γ_sat − γ_w: the seepage-force form fs_seepage = γ′·D/(γ_w·h) and the total-stress form fs_total = γ_sat·D/(γ_w·(D + h)); fs_governing is the smaller of the two. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -567,11 +553,10 @@ Quantify the heave factor of safety in both reporting forms — fs_seepage (seep
 | `fs_governing` | 1.48203 | - | ±2 % |
 
 ---
-
 ### SP-606-f112b769c49a
 
-- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-606`; family: `seepage_v03.excavation_toe_heave`
+- Source: published_example
 
 **Problem**
 
@@ -580,6 +565,8 @@ The wall is embedded 5.7 m below formation level, with an excess head of 1.7 m d
 18.9 kN/m3 is the saturated unit weight of the toe soil.
 
 Evaluate the seepage-force FS (fs_seepage), the total-stress FS (fs_total), and whichever governs as fs_governing, the smaller of the two. Neglect anisotropy unless stated.
+
+Check heave over the embedment depth D, with h the excess head lost across it and γ′ = γ_sat − γ_w: the seepage-force form fs_seepage = γ′·D/(γ_w·h) and the total-stress form fs_total = γ_sat·D/(γ_w·(D + h)); fs_governing is the smaller of the two. Take γ_w = 9.81 kN/m³.
 
 **Answer**
 
@@ -590,199 +577,207 @@ Evaluate the seepage-force FS (fs_seepage), the total-stress FS (fs_total), and 
 | `fs_governing` | 1.48401 | - | ±2 % |
 
 ---
-
 ### SP-607-19efe69d28f9
 
-- Template: `SP-607`; family: `seepage_v03.head_and_uplift`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-607`; family: `seepage_v03.head_and_uplift`
+- Source: published_example
 
 **Problem**
 
 A 5 m wide base founded at downstream ground level underlies the dam, upstream pool on one side, that ground on the other.
 
-The soil conducts water at k = 0.2 cm/s, consistent with silty sand to coarse sand. Upstream, the pool sits 10.5 m above the base level. The water table on the downstream side registers 2 m below grade — the datum from which heads are measured. The flow net drawn for the section has 4 flow channels and 12 equipotential drops. The point of interest sits 90% of the way from the heel to the toe, measured in equipotential drops.
+The soil conducts water at k = 0.2 cm/s, consistent with silty sand to coarse sand. Upstream, the pool sits 10.5 m above the base level. Downstream, the water table stands at the ground surface, and heads are measured from that level. The flow net drawn for the section has 4 flow channels and 12 equipotential drops. The point of interest sits 90% of the way from the heel to the toe, measured in equipotential drops.
 
 Evaluate the head remaining at the stated point (h_point_m) and the base uplift force (uplift_kn_m). Neglect anisotropy unless stated.
+
+Seepage exits at the downstream ground surface; take γ_w = 9.81 kN/m³ and the uplift pressure as varying linearly along the base from the heel to the toe.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `h_point_m` | 1.25 | m | ±2 % |
-| `uplift_kn_m` | 208.463 | kN/m | ±2 % |
+| `h_point_m` | 1.05 | m | ±2 % |
+| `uplift_kn_m` | 257.513 | kN/m | ±2 % |
 
 ---
-
 ### SP-607-749d9b74b3e0
 
-- Template: `SP-607`; family: `seepage_v03.head_and_uplift`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-607`; family: `seepage_v03.head_and_uplift`
+- Source: published_example
 
 **Problem**
 
 A dam base 5 m wide, founded level with the downstream ground surface, separates that surface from an upstream pool.
 
-The soil conducts water at k = 1.06 cm/s, consistent with silty sand to coarse sand. Above the base, the upstream pool reads 13 m deep. The phreatic surface downstream sits 2.5 m beneath the surface; heads are referred to it. The net has 4 channels of flow and 12 drops of head across it. The point in question is 75% of the equipotential drops downstream of the heel.
+The soil conducts water at k = 1.06 cm/s, consistent with silty sand to coarse sand. Above the base, the upstream pool reads 13 m deep. Downstream piezometers read water at the ground surface, and that level is the head datum. The net has 4 channels of flow and 12 drops of head across it. The point in question is 75% of the equipotential drops downstream of the heel.
 
 Evaluate h_point_m (the head at the stated point, m) and uplift_kn_m (the uplift force on the base, kN/m). Neglect anisotropy unless stated.
 
+Seepage exits at the downstream ground surface; take γ_w = 9.81 kN/m³ and the uplift pressure as varying linearly along the base from the heel to the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `h_point_m` | 3.875 | m | ±2 % |
-| `uplift_kn_m` | 257.513 | kN/m | ±2 % |
+| `h_point_m` | 3.25 | m | ±2 % |
+| `uplift_kn_m` | 318.825 | kN/m | ±2 % |
 
 ---
-
 ### SP-607-7ac2c0abdac7
 
-- Template: `SP-607`; family: `seepage_v03.head_and_uplift`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-607`; family: `seepage_v03.head_and_uplift`
+- Source: published_example
 
 **Problem**
 
-Falling-head tests give a permeability of 0.49 cm/s, typical of silty sand to coarse sand. Counted on the section: 4 flow channels, 12 equipotential drops. Head is wanted 90% along the flow net from the upstream heel. The reservoir stands 10.5 m deep above the base, upstream. Piezometers on the downstream side show the water table 1 m down, and it is the datum for all heads quoted here. Seepage passes beneath a 7 m wide dam base laid level with the downstream ground, from reservoir to that ground.
+Falling-head tests give a permeability of 0.49 cm/s, typical of silty sand to coarse sand. Counted on the section: 4 flow channels, 12 equipotential drops. Head is wanted 90% along the flow net from the upstream heel. The reservoir stands 10.5 m deep above the base, upstream. On the downstream side groundwater stands at the ground surface; take that level as the head datum. Seepage passes beneath a 7 m wide dam base laid level with the downstream ground, from reservoir to that ground.
 
 Find two figures: h_point_m at the stated point, uplift_kn_m on the base. Neglect anisotropy unless stated.
 
+Seepage exits at the downstream ground surface; take γ_w = 9.81 kN/m³ and the uplift pressure as varying linearly along the base from the heel to the toe.
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `h_point_m` | 1.15 | m | ±2 % |
-| `uplift_kn_m` | 326.183 | kN/m | ±2 % |
+| `h_point_m` | 1.05 | m | ±2 % |
+| `uplift_kn_m` | 360.518 | kN/m | ±2 % |
 
 ---
-
 ### SP-607-982a5d79566f
 
-- Template: `SP-607`; family: `seepage_v03.head_and_uplift`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-607`; family: `seepage_v03.head_and_uplift`
+- Source: published_example
 
 **Problem**
 
-A silty sand to coarse sand stratum here shows k = 1.42 cm/s in the lab. The seepage flow net carries 4 flow channels against 12 equipotential drops. The point in question is 90% of the equipotential drops downstream of the heel. Upstream, the pool sits 8.5 m above the base level. Piezometers on the downstream side show the water table 3.5 m down, and it is the datum for all heads quoted here. The structure's base, 5 m across, sits between the reservoir and the downstream ground, level with the latter.
+A silty sand to coarse sand stratum here shows k = 1.42 cm/s in the lab. The seepage flow net carries 4 flow channels against 12 equipotential drops. The point in question is 90% of the equipotential drops downstream of the heel. Upstream, the pool sits 8.5 m above the base level. Tailwater stands at the downstream ground surface, which is the datum for all heads here. The structure's base, 5 m across, sits between the reservoir and the downstream ground, level with the latter.
 
 Find the point head h_point_m (m) together with the base uplift force uplift_kn_m (kN/m). Neglect anisotropy unless stated.
+
+Seepage exits at the downstream ground surface; take γ_w = 9.81 kN/m³ and the uplift pressure as varying linearly along the base from the heel to the toe.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `h_point_m` | 1.2 | m | ±2 % |
-| `uplift_kn_m` | 122.625 | kN/m | ±2 % |
+| `h_point_m` | 0.85 | m | ±2 % |
+| `uplift_kn_m` | 208.463 | kN/m | ±2 % |
 
 ---
-
 ### SP-607-9f68ad9e8874
 
-- Template: `SP-607`; family: `seepage_v03.head_and_uplift`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-607`; family: `seepage_v03.head_and_uplift`
+- Source: published_example
 
 **Problem**
 
 Establish the total head at the stated point, h_point_m, in m, and the uplift force on the base, uplift_kn_m, in kN/m for the conditions below. Neglect anisotropy unless stated.
 
-Beneath a 6 m wide dam base — founded at the downstream ground surface — seepage runs from the pool to that surface. Falling-head tests give a permeability of 0.65 cm/s, typical of silty sand to coarse sand. Above the base, the upstream pool reads 8.5 m deep. Downstream, groundwater was struck 1 m below grade; take that water table as the datum for head. N_f = 3 flow channels and N_d = 8 head drops describe the flow net. Measured in drops from the heel, the point sits at 85% of the way to the toe.
+Beneath a 6 m wide dam base — founded at the downstream ground surface — seepage runs from the pool to that surface. Falling-head tests give a permeability of 0.65 cm/s, typical of silty sand to coarse sand. Above the base, the upstream pool reads 8.5 m deep. Tailwater stands at the downstream ground surface, which is the datum for all heads here. N_f = 3 flow channels and N_d = 8 head drops describe the flow net. Measured in drops from the heel, the point sits at 85% of the way to the toe.
+
+Seepage exits at the downstream ground surface; take γ_w = 9.81 kN/m³ and the uplift pressure as varying linearly along the base from the heel to the toe.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `h_point_m` | 1.425 | m | ±2 % |
-| `uplift_kn_m` | 220.725 | kN/m | ±2 % |
+| `h_point_m` | 1.275 | m | ±2 % |
+| `uplift_kn_m` | 250.155 | kN/m | ±2 % |
 
 ---
-
 ### SP-607-9fedb22dff06
 
-- Template: `SP-607`; family: `seepage_v03.head_and_uplift`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-607`; family: `seepage_v03.head_and_uplift`
+- Source: published_example
 
 **Problem**
 
 Establish the head remaining at the stated point (h_point_m) and the base uplift force (uplift_kn_m) for the conditions below. Neglect anisotropy unless stated.
 
-Seepage passes beneath a 6 m wide dam base laid level with the downstream ground, from reservoir to that ground. The silty sand to coarse sand tests at a permeability of 1.97 cm/s. The reservoir stands 8.5 m deep above the base, upstream. The phreatic surface downstream sits 1.5 m beneath the surface; heads are referred to it. The seepage flow net carries 5 flow channels against 12 equipotential drops. The point in question is 75% of the equipotential drops downstream of the heel.
+Seepage passes beneath a 6 m wide dam base laid level with the downstream ground, from reservoir to that ground. The silty sand to coarse sand tests at a permeability of 1.97 cm/s. The reservoir stands 8.5 m deep above the base, upstream. On the downstream side groundwater stands at the ground surface; take that level as the head datum. The seepage flow net carries 5 flow channels against 12 equipotential drops. The point in question is 75% of the equipotential drops downstream of the heel.
+
+Seepage exits at the downstream ground surface; take γ_w = 9.81 kN/m³ and the uplift pressure as varying linearly along the base from the heel to the toe.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `h_point_m` | 2.5 | m | ±2 % |
-| `uplift_kn_m` | 206.01 | kN/m | ±2 % |
+| `h_point_m` | 2.125 | m | ±2 % |
+| `uplift_kn_m` | 250.155 | kN/m | ±2 % |
 
 ---
-
 ### SP-607-a457e7f605a9
 
-- Template: `SP-607`; family: `seepage_v03.head_and_uplift`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-607`; family: `seepage_v03.head_and_uplift`
+- Source: published_example
 
 **Problem**
 
 The dam's base, 9.5 m wide, is founded at the downstream ground surface and separates the reservoir from it.
 
-Lab permeameter results: k = 0.97 cm/s, silty sand to coarse sand throughout. Above the base, the upstream pool reads 11 m deep. The water table on the downstream side registers 4 m below grade — the datum from which heads are measured. 3 flow channels and 8 head drops make up the stated flow net. Measured in drops from the heel, the point sits at 90% of the way to the toe.
+Lab permeameter results: k = 0.97 cm/s, silty sand to coarse sand throughout. Above the base, the upstream pool reads 11 m deep. The phreatic surface downstream lies at the ground surface; heads are referred to it. 3 flow channels and 8 head drops make up the stated flow net. Measured in drops from the heel, the point sits at 90% of the way to the toe.
 
 Evaluate the total head at the stated point, h_point_m, in m, and the uplift force on the base, uplift_kn_m, in kN/m. Neglect anisotropy unless stated.
+
+Seepage exits at the downstream ground surface; take γ_w = 9.81 kN/m³ and the uplift pressure as varying linearly along the base from the heel to the toe.
+
+**Answer**
+
+| Quantity | Value | Unit | Tolerance |
+|---|---|---|---|
+| `h_point_m` | 1.1 | m | ±2 % |
+| `uplift_kn_m` | 512.573 | kN/m | ±2 % |
+
+---
+### SP-607-b69cd7f12ba6
+
+- Template: `SP-607`; family: `seepage_v03.head_and_uplift`
+- Source: published_example
+
+**Problem**
+
+Establish h_point_m (the head at the stated point, m) and uplift_kn_m (the uplift force on the base, kN/m) for the conditions below. Neglect anisotropy unless stated.
+
+A dam base 4.5 m wide, founded level with the downstream ground surface, separates that surface from an upstream pool. The hydraulic conductivity is 0.33 cm/s, the value expected of silty sand to coarse sand. The upstream pool stands 10 m above the base. The downstream water table is at grade, level with the base, and it is the datum for head. 3 flow channels and 10 head drops make up the stated flow net. The point in question is 85% of the equipotential drops downstream of the heel.
+
+Seepage exits at the downstream ground surface; take γ_w = 9.81 kN/m³ and the uplift pressure as varying linearly along the base from the heel to the toe.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
 | `h_point_m` | 1.5 | m | ±2 % |
-| `uplift_kn_m` | 326.183 | kN/m | ±2 % |
+| `uplift_kn_m` | 220.725 | kN/m | ±2 % |
 
 ---
-
-### SP-607-b69cd7f12ba6
-
-- Template: `SP-607`; family: `seepage_v03.head_and_uplift`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
-
-**Problem**
-
-Establish h_point_m (the head at the stated point, m) and uplift_kn_m (the uplift force on the base, kN/m) for the conditions below. Neglect anisotropy unless stated.
-
-A dam base 4.5 m wide, founded level with the downstream ground surface, separates that surface from an upstream pool. The hydraulic conductivity is 0.33 cm/s, the value expected of silty sand to coarse sand. The upstream pool stands 10 m above the base. Downstream, groundwater was struck 1.5 m below grade; take that water table as the datum for head. 3 flow channels and 10 head drops make up the stated flow net. The point in question is 85% of the equipotential drops downstream of the heel.
-
-**Answer**
-
-| Quantity | Value | Unit | Tolerance |
-|---|---|---|---|
-| `h_point_m` | 1.725 | m | ±2 % |
-| `uplift_kn_m` | 187.616 | kN/m | ±2 % |
-
----
-
 ### SP-607-b6d75758af1e
 
-- Template: `SP-607`; family: `seepage_v03.head_and_uplift`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-607`; family: `seepage_v03.head_and_uplift`
+- Source: published_example
 
 **Problem**
 
 The base of the dam spans 8 m between the upstream pool and the downstream surface, and is founded flush with that surface.
 
-The hydraulic conductivity is 0.47 cm/s, the value expected of silty sand to coarse sand. 9.5 m of pool depth stands above the base upstream. The downstream water table lies 3.5 m below the ground surface, and heads are measured from it. Counted on the section: 3 flow channels, 10 equipotential drops. Head is wanted 80% along the flow net from the upstream heel.
+The hydraulic conductivity is 0.47 cm/s, the value expected of silty sand to coarse sand. 9.5 m of pool depth stands above the base upstream. On the downstream side groundwater stands at the ground surface; take that level as the head datum. Counted on the section: 3 flow channels, 10 equipotential drops. Head is wanted 80% along the flow net from the upstream heel.
 
 Evaluate the head remaining at the stated point (h_point_m) and the base uplift force (uplift_kn_m). Neglect anisotropy unless stated.
+
+Seepage exits at the downstream ground surface; take γ_w = 9.81 kN/m³ and the uplift pressure as varying linearly along the base from the heel to the toe.
 
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
 |---|---|---|---|
-| `h_point_m` | 2.6 | m | ±2 % |
-| `uplift_kn_m` | 235.44 | kN/m | ±2 % |
+| `h_point_m` | 1.9 | m | ±2 % |
+| `uplift_kn_m` | 372.78 | kN/m | ±2 % |
 
 ---
-
 ### SP-608-2719f994f20a
 
-- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -800,11 +795,10 @@ Evaluate fs_piping, the piping factor of safety, plus the adequacy verdict at FS
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### SP-608-27f87de11fba
 
-- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -820,11 +814,10 @@ Find the piping factor of safety fs_piping and the verdict at FS >= 2.9. Neglect
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### SP-608-3c401e1687d7
 
-- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -842,11 +835,10 @@ Evaluate fs_piping together with the verdict against a criterion of FS >= 5.44. 
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### SP-608-4a8fd178a2f6
 
-- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -862,11 +854,10 @@ Excavation proceeds behind a sheet-pile cofferdam; the retained soil has a satur
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### SP-608-651df89e5232
 
-- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -884,11 +875,10 @@ Quantify the piping FS (fs_piping) and whether the cofferdam passes at FS >= 0.8
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### SP-608-867cc9c5010b
 
-- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -906,11 +896,10 @@ Quantify the piping FS (fs_piping) and whether the cofferdam passes at FS >= 2.6
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### SP-608-8a7c3d15eec3
 
-- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -928,11 +917,10 @@ Evaluate the factor of safety against piping and its verdict, criterion FS >= 2.
 | `verdict` | `not adequate` | - | exact match |
 
 ---
-
 ### SP-608-e1dc40ffadce
 
-- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -948,11 +936,10 @@ A sheet-pile cofferdam retains water on one side while excavation proceeds behin
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### SP-608-fc7105a2c2d2
 
-- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`; dataset version 0.3.4
-- Source: tier `v0.3 (tier not recorded)`; anchor `published_example`
+- Template: `SP-608`; family: `seepage_v03.us_piping_verdict`
+- Source: published_example
 
 **Problem**
 
@@ -968,11 +955,10 @@ Find a piping verdict at FS >= 1.35, alongside the computed fs_piping. Neglect a
 | `verdict` | `adequate` | - | exact match |
 
 ---
-
 ### T4P-SP-01-01390d726ae5
 
-- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`
+- Source: dual_implementation
 
 **Problem**
 
@@ -991,11 +977,10 @@ Neglect anisotropy unless stated. Compute in kPa the pore pressures at points 1 
 | `u_point_3` | 110.359 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-01-160b2c1e9c7a
 
-- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1012,11 +997,10 @@ Convert feet at 0.3048 m and take γ_w = 9.81 kN/m³. Determine u_point_1, u_poi
 | `u_point_3` | 163.208 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-01-4a39722c6f6c
 
-- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1035,11 +1019,10 @@ Neglect anisotropy unless stated. Compute the pore water pressures u_point_1, u_
 | `u_point_3` | 158.786 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-01-4cd9d8ab3685
 
-- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1056,11 +1039,10 @@ The wall's flow net: 14 head drops, 6 flow channels. Counting drops from the ups
 | `u_point_3` | 117.459 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-01-8a0303c59615
 
-- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1077,11 +1059,10 @@ Work in SI with γ_w = 9.81 kN/m³ (1 ft = 0.3048 m). Determine the pore water p
 | `u_point_3` | 156.946 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-01-93782617fbb1
 
-- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1099,11 +1080,10 @@ Neglect anisotropy unless stated. Water weighs γ_w = 9.81 kN/m³; a foot is 0.3
 | `u_point_3` | 133.301 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-01-970b1cad5d6e
 
-- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1122,11 +1102,10 @@ Neglect anisotropy unless stated. Compute the pore water pressures u_point_1, u_
 | `u_point_3` | 154.625 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-01-d6cd5c1d7a39
 
-- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1143,11 +1122,10 @@ The wall's flow net: 10 head drops, 6 flow channels. Counting drops from the ups
 | `u_point_3` | 118.906 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-01-e436f1cf7a39
 
-- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-01`; family: `v04_public.seepage.sheet_pile_pore_pressures`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1165,11 +1143,10 @@ Neglect anisotropy unless stated. Water weighs γ_w = 9.81 kN/m³; a foot is 0.3
 | `u_point_3` | 159.117 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-02-25859a68a2ad
 
-- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1187,11 +1164,10 @@ Neglect anisotropy unless stated. Compute both the gradient i_avg along G-F and 
 | `seepage_force` | 6.83932 | kN/m3 | ±2 % |
 
 ---
-
 ### T4P-SP-02-2ce231cb1aa1
 
-- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1209,11 +1185,10 @@ Neglect anisotropy unless stated. Compute i_avg between the two points and the d
 | `seepage_force` | 1.43443 | kN/m3 | ±2 % |
 
 ---
-
 ### T4P-SP-02-3c565ae90c41
 
-- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1230,11 +1205,10 @@ Evaluate how steep the flow is between G and F (i_avg) and how hard it pushes on
 | `seepage_force` | 2.78462 | kN/m3 | ±2 % |
 
 ---
-
 ### T4P-SP-02-4bb9da061b8b
 
-- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1251,11 +1225,10 @@ Evaluate i_avg (dimensionless) and seepage_force (kN/m³) for the stretch of flo
 | `seepage_force` | 8.04626 | kN/m3 | ±2 % |
 
 ---
-
 ### T4P-SP-02-5442534b852e
 
-- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1272,11 +1245,10 @@ Neglect anisotropy unless stated. For j use i γ_w (γ_w = 9.81 kN/m³) and conv
 | `seepage_force` | 2.98734 | kN/m3 | ±2 % |
 
 ---
-
 ### T4P-SP-02-626182094be8
 
-- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1292,11 +1264,10 @@ From the drawn net (3 channels, 12 drops), take the flow line through G, which h
 | `seepage_force` | 6.15092 | kN/m3 | ±2 % |
 
 ---
-
 ### T4P-SP-02-6658d4e8a0a6
 
-- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1312,11 +1283,10 @@ The distance from G to F along their shared flow line is 18.2 ft; the net, with 
 | `seepage_force` | 2.12209 | kN/m3 | ±2 % |
 
 ---
-
 ### T4P-SP-02-b5a34b371cda
 
-- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1333,11 +1303,10 @@ Neglect anisotropy unless stated. With γ_w = 9.81 kN/m³ and 0.3048 m to the fo
 | `seepage_force` | 3.31373 | kN/m3 | ±2 % |
 
 ---
-
 ### T4P-SP-02-da828ef025c8
 
-- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-02`; family: `v04_public.seepage.flow_line_gradient`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1354,11 +1323,10 @@ Evaluate the mean gradient i_avg over G-F and seepage_force, the resulting force
 | `seepage_force` | 3.57612 | kN/m3 | ±2 % |
 
 ---
-
 ### T4P-SP-03-00975eb3412e
 
-- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1376,11 +1344,10 @@ Neglect anisotropy unless stated. Heads are referred to a datum at the tailwater
 | `u_base` | 176.72 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-03-0892182eae85
 
-- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1398,11 +1365,10 @@ Neglect anisotropy unless stated. Adopt a datum at the tailwater surface (elevat
 | `u_base` | 251.556 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-03-3b7e472d00b3
 
-- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1420,11 +1386,10 @@ Evaluate three numbers: pressure head hp_points and total head h_points at the t
 | `u_base` | 58.7199 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-03-55b51a3422fa
 
-- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1443,11 +1408,10 @@ Neglect anisotropy unless stated. Compute the piezometer's pressure head hp_poin
 | `u_base` | 209.934 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-03-7a60e929ac77
 
-- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1465,11 +1429,10 @@ Neglect anisotropy unless stated. All heads relative to a datum at the tailwater
 | `u_base` | 279.585 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-03-9d2b474b6a2b
 
-- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1486,11 +1449,10 @@ Use a datum at the tailwater surface for elevations and total heads, with γ_w =
 | `u_base` | 133.539 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-03-c08290d8a1ba
 
-- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1508,11 +1470,10 @@ Evaluate the piezometer's pressure head hp_points (m), its total head h_points (
 | `u_base` | 153.363 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-03-f5735920b21a
 
-- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1529,11 +1490,10 @@ The flow net under the dam has N_d = 12 and N_f = 5. A standpipe piezometer with
 | `u_base` | 243.778 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-03-f870fc3f93c5
 
-- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-03`; family: `v04_public.seepage.dam_piezometers`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1551,11 +1511,10 @@ Evaluate the piezometer's pressure head hp_points (m), its total head h_points (
 | `u_base` | 106.929 | kPa | ±2 % |
 
 ---
-
 ### T4P-SP-04-1b4ef58221f4
 
-- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1574,11 +1533,10 @@ Evaluate the seepage loss under the whole dam q_total in m³/day, the exit gradi
 | `FS_piping` | 3.62067 | - | ±2 % |
 
 ---
-
 ### T4P-SP-04-2349cd0e7dd7
 
-- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1597,11 +1555,10 @@ Evaluate q_total in cubic metres per day for the entire dam, i_exit at the toe, 
 | `FS_piping` | 1.73343 | - | ±2 % |
 
 ---
-
 ### T4P-SP-04-465dd52b58d7
 
-- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1619,11 +1576,10 @@ A hand-drawn net gives 3 channels and 12.7 drops; its exit element, beside the d
 | `FS_piping` | 2.76413 | - | ±2 % |
 
 ---
-
 ### T4P-SP-04-5e5d0228f22c
 
-- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1641,11 +1597,10 @@ A hand-drawn net gives 5 channels and 13.3 drops; its exit element, beside the d
 | `FS_piping` | 2.0571 | - | ±2 % |
 
 ---
-
 ### T4P-SP-04-67b7dac041ac
 
-- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1665,11 +1620,10 @@ Neglect anisotropy unless stated. Compute how much water passes under the dam pe
 | `FS_piping` | 1.4761 | - | ±2 % |
 
 ---
-
 ### T4P-SP-04-c87259b378f1
 
-- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1687,11 +1641,10 @@ Refer heads to the datum at the tailwater surface with γ_w = 9.81 kN/m³; judge
 | `FS_piping` | 3.33028 | - | ±2 % |
 
 ---
-
 ### T4P-SP-04-d3ea8227e4dd
 
-- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1710,11 +1663,10 @@ Evaluate q_total in cubic metres per day for the entire dam, i_exit at the toe, 
 | `FS_piping` | 4.98678 | - | ±2 % |
 
 ---
-
 ### T4P-SP-04-d482252081e1
 
-- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1732,11 +1684,10 @@ Take i_c = (γ_sat − γ_w)/γ_w; the safety against piping is the ratio of i_c
 | `FS_piping` | 3.75344 | - | ±2 % |
 
 ---
-
 ### T4P-SP-04-d75e82017aaa
 
-- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-04`; family: `v04_public.seepage.two_pile_dam`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1754,11 +1705,10 @@ Heads from the datum at the tailwater surface; γ_w = 9.81 kN/m³; piping safety
 | `FS_piping` | 1.95254 | - | ±2 % |
 
 ---
-
 ### T4P-SP-05-03989001d409
 
-- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1775,11 +1725,10 @@ For q, use horizontal flow through all three layers under a gradient of head ove
 | `q` | 7.7488 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-05-321f233f2680
 
-- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1796,11 +1745,10 @@ An earth embankment 71 m across its base separates the flooded river from land 6
 | `q` | 2.86234 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-05-545e84fdb5ba
 
-- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1819,11 +1767,10 @@ Neglect anisotropy unless stated. Compute the layered foundation's k_h_eq and k_
 | `q` | 1.07121 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-05-6c2bbe1aa2d7
 
-- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1841,11 +1788,10 @@ Evaluate k_h_eq and k_v_eq of the layered ground (m/s), and how much water q pas
 | `q` | 25.7932 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-05-6d494a15c26c
 
-- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1863,11 +1809,10 @@ Neglect anisotropy unless stated. Take horizontal flow through all three layers 
 | `q` | 17.968 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-05-7a1da25922e5
 
-- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1884,11 +1829,10 @@ Take horizontal flow through all three layers under a gradient of head over base
 | `q` | 5.06545 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-05-9004ab5c281d
 
-- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1907,11 +1851,10 @@ Neglect anisotropy unless stated. Compute k_h_eq (horizontal) and k_v_eq (vertic
 | `q` | 6.13811 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-05-b0f0ed5c1972
 
-- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1928,11 +1871,10 @@ The levee's footprint is 76 m wide; at design flood the head across it is 6.4 m.
 | `q` | 4.30829 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-05-f261667f291d
 
-- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-05`; family: `v04_public.seepage.layered_levee`
+- Source: dual_implementation
 
 **Problem**
 
@@ -1951,17 +1893,18 @@ Neglect anisotropy unless stated. Compute the equivalent permeabilities k_h_eq a
 | `q` | 1.38723 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-06-0588215d6276
 
-- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`
+- Source: dual_implementation
 
 **Problem**
 
 Excavation inside the sheeted enclosure has reached 2.5 m under the original bed, with 5.5 m of river water standing outside. Site data for the medium sand: thickness 23 m from bed to clay, γ_sat = 19.8 kN/m³, φ′ = 33°. Tips of the piles: 3.8 m under the excavated surface. Penetrations and thicknesses count from the bed on the river side and from the floor on the dry side. The design calls for a factor of safety of 2 against heave of the excavation floor.
 
 Pumping is continuous: the water inside the cofferdam is pumped down to the excavation floor. Method: Harr's method of fragments with two type II fragments, exit on the pit side. Criterion: FS = i_c / i_E, i_c = (γ_sat − γ_w)/γ_w. Water: γ_w = 9.81 kN/m³. Determine two values: i_exit now, and the embedment d_required in m below the floor for the required safety. Neglect anisotropy unless stated.
+
+For each type II fragment, m = sin(πs/2T) and Φ = K(m)/K(√(1 − m²)), where K is the complete elliptic integral of the first kind with modulus m; a fragment's head loss is Φ_i·h/ΣΦ, and the exit gradient of the inside fragment is i_E = h_exit·π/(2·K(m)·T·m).
 
 **Answer**
 
@@ -1971,17 +1914,18 @@ Pumping is continuous: the water inside the cofferdam is pumped down to the exca
 | `d_required` | 4.58683 | m | ±2 % |
 
 ---
-
 ### T4P-SP-06-091ad024ed3d
 
-- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`
+- Source: dual_implementation
 
 **Problem**
 
 Wanted: the present exit gradient i_exit, then the pile embedment d_required (m below the floor) meeting the heave criterion exactly. Pumping is continuous: the water inside the cofferdam is pumped down to the excavation floor. With γ_w = 9.81 kN/m³, i_c = (γ_sat − γ_w)/γ_w and FS = i_c / i_E, evaluate i_E by Harr's method of fragments with two type II fragments.
 
 The piles now reach 6.9 m below the excavation floor. On the river side a fragment's penetration and layer thickness are measured from the river bed; on the excavation side, from the floor. The cofferdam's sheet piles hold back 7.9 m of river water while the enclosed sand is removed to 1.5 m below bed level and the floor kept free of water. Dense clean sand with saturated unit weight 21.4 kN/m³ and friction angle 39° extends 23.5 m beneath the bed to clay that passes no water. Target: FS 1.5 against boiling of the excavation floor. Neglect anisotropy unless stated.
+
+For each type II fragment, m = sin(πs/2T) and Φ = K(m)/K(√(1 − m²)), where K is the complete elliptic integral of the first kind with modulus m; a fragment's head loss is Φ_i·h/ΣΦ, and the exit gradient of the inside fragment is i_E = h_exit·π/(2·K(m)·T·m).
 
 **Answer**
 
@@ -1991,11 +1935,10 @@ The piles now reach 6.9 m below the excavation floor. On the river side a fragme
 | `d_required` | 3.56819 | m | ±2 % |
 
 ---
-
 ### T4P-SP-06-210c9babef9d
 
-- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2003,6 +1946,8 @@ Target: FS 2 against boiling of the excavation floor. Excavation inside the shee
 At present the pile tips are 3 m under the excavation floor. Measure the outside fragment from the river bed and the inside fragment from the floor of the pit.
 
 Neglect anisotropy unless stated. Pumping is continuous: the water inside the cofferdam is pumped down to the excavation floor. With γ_w = 9.81 kN/m³, i_c = (γ_sat − γ_w)/γ_w and FS = i_c / i_E, evaluate i_E by Harr's method of fragments with two type II fragments. Report the exit gradient i_exit at the present embedment and the embedment d_required below the floor (m) that just gives the required factor of safety.
+
+For each type II fragment, m = sin(πs/2T) and Φ = K(m)/K(√(1 − m²)), where K is the complete elliptic integral of the first kind with modulus m; a fragment's head loss is Φ_i·h/ΣΦ, and the exit gradient of the inside fragment is i_E = h_exit·π/(2·K(m)·T·m).
 
 **Answer**
 
@@ -2012,11 +1957,10 @@ Neglect anisotropy unless stated. Pumping is continuous: the water inside the co
 | `d_required` | 2.90732 | m | ±2 % |
 
 ---
-
 ### T4P-SP-06-517e9e214ca7
 
-- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2024,6 +1968,8 @@ The owner requires FS = 2 for the bottom of the cofferdam pit. Pumps keep the fl
 The piles now reach 4.9 m below the excavation floor. On the river side a fragment's penetration and layer thickness are measured from the river bed; on the excavation side, from the floor.
 
 Neglect anisotropy unless stated. During the work the water inside the cofferdam is pumped down to the excavation floor. Exit gradients come from Harr's method of fragments with two type II fragments; i_c = (γ_sat − γ_w)/γ_w; FS = i_c / i_E; γ_w = 9.81 kN/m³. Report the present exit gradient i_exit, then the pile embedment d_required (m below the floor) meeting the heave criterion exactly.
+
+For each type II fragment, m = sin(πs/2T) and Φ = K(m)/K(√(1 − m²)), where K is the complete elliptic integral of the first kind with modulus m; a fragment's head loss is Φ_i·h/ΣΦ, and the exit gradient of the inside fragment is i_E = h_exit·π/(2·K(m)·T·m).
 
 **Answer**
 
@@ -2033,11 +1979,10 @@ Neglect anisotropy unless stated. During the work the water inside the cofferdam
 | `d_required` | 3.73702 | m | ±2 % |
 
 ---
-
 ### T4P-SP-06-7c0a5768d19d
 
-- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2047,6 +1992,8 @@ Safety against heave of at least 1.5 is specified. Pumping is continuous: the wa
 
 Neglect anisotropy unless stated. Compute the present exit gradient i_exit, then the pile embedment d_required (m below the floor) meeting the heave criterion exactly.
 
+For each type II fragment, m = sin(πs/2T) and Φ = K(m)/K(√(1 − m²)), where K is the complete elliptic integral of the first kind with modulus m; a fragment's head loss is Φ_i·h/ΣΦ, and the exit gradient of the inside fragment is i_E = h_exit·π/(2·K(m)·T·m).
+
 **Answer**
 
 | Quantity | Value | Unit | Tolerance |
@@ -2055,17 +2002,18 @@ Neglect anisotropy unless stated. Compute the present exit gradient i_exit, then
 | `d_required` | 3.86061 | m | ±2 % |
 
 ---
-
 ### T4P-SP-06-7d2427295115
 
-- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`
+- Source: dual_implementation
 
 **Problem**
 
 Outside the piles the river is 3.4 m over the bed; inside, the dewatered pit bottoms out 2.5 m into the sand. Below the river bed lies 17.5 m of dense sand over impermeable clay; the sand has γ_sat = 23.1 kN/m³ and φ′ = 41°. The sheet piles penetrate 2.9 m beneath the pit floor; each fragment takes its depths from its own soil surface, bed outside and floor inside. Heave of the cofferdam's excavation floor must be resisted with FS = 1.5.
 
 Take it that the water inside the cofferdam is pumped down to the excavation floor. With γ_w = 9.81 kN/m³, i_c = (γ_sat − γ_w)/γ_w and FS = i_c / i_E, evaluate i_E by Harr's method of fragments with two type II fragments. Determine the exit gradient i_exit at the present embedment and the embedment d_required below the floor (m) that just gives the required factor of safety. Neglect anisotropy unless stated.
+
+For each type II fragment, m = sin(πs/2T) and Φ = K(m)/K(√(1 − m²)), where K is the complete elliptic integral of the first kind with modulus m; a fragment's head loss is Φ_i·h/ΣΦ, and the exit gradient of the inside fragment is i_E = h_exit·π/(2·K(m)·T·m).
 
 **Answer**
 
@@ -2075,17 +2023,18 @@ Take it that the water inside the cofferdam is pumped down to the excavation flo
 | `d_required` | 1.79258 | m | ±2 % |
 
 ---
-
 ### T4P-SP-06-ae51660b74ef
 
-- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`
+- Source: dual_implementation
 
 **Problem**
 
 Wanted: i_exit for the piles as driven, and d_required, the depth below the excavation floor in m at which the factor of safety equals the requirement. Pumping is continuous: the water inside the cofferdam is pumped down to the excavation floor. Compute the gradient where flow emerges inside by Harr's method of fragments with two type II fragments, then FS = i_c / i_E (i_c = (γ_sat − γ_w)/γ_w, γ_w = 9.81 kN/m³).
 
 Current embedment: 2.7 m below the excavated level. The outer fragment is referred to the river bed, the inner one to the excavation floor. Pumps keep the floor of a cofferdam dry after 2 m of bed material is excavated; the river around it runs 4.3 m deep. Soil: clean medium sand, γ_sat 20.1 kN/m³, φ′ 34°, over a watertight stratum at 24 m depth. Target: FS 1.5 against boiling of the excavation floor. Neglect anisotropy unless stated.
+
+For each type II fragment, m = sin(πs/2T) and Φ = K(m)/K(√(1 − m²)), where K is the complete elliptic integral of the first kind with modulus m; a fragment's head loss is Φ_i·h/ΣΦ, and the exit gradient of the inside fragment is i_E = h_exit·π/(2·K(m)·T·m).
 
 **Answer**
 
@@ -2095,17 +2044,18 @@ Current embedment: 2.7 m below the excavated level. The outer fragment is referr
 | `d_required` | 2.61279 | m | ±2 % |
 
 ---
-
 ### T4P-SP-06-e5283f99b978
 
-- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`
+- Source: dual_implementation
 
 **Problem**
 
 Inside the cofferdam the floor is 2 m below the river bed and dewatered; outside, the river is 6.8 m deep over the bed. Below the river bed lies 22 m of clean medium sand over impermeable clay; the sand has γ_sat = 20.4 kN/m³ and φ′ = 36°. The sheeting extends 3.3 m below the bottom of the excavation; outer depths are taken from the bed, inner ones from the excavation bottom. The owner requires FS = 1.5 for the bottom of the cofferdam pit.
 
 Throughout, the water inside the cofferdam is pumped down to the excavation floor. Compute the gradient where flow emerges inside by Harr's method of fragments with two type II fragments, then FS = i_c / i_E (i_c = (γ_sat − γ_w)/γ_w, γ_w = 9.81 kN/m³). Determine how steep the exit gradient is now (i_exit), and how deep below the floor the tips must go (d_required, m). Neglect anisotropy unless stated.
+
+For each type II fragment, m = sin(πs/2T) and Φ = K(m)/K(√(1 − m²)), where K is the complete elliptic integral of the first kind with modulus m; a fragment's head loss is Φ_i·h/ΣΦ, and the exit gradient of the inside fragment is i_E = h_exit·π/(2·K(m)·T·m).
 
 **Answer**
 
@@ -2115,11 +2065,10 @@ Throughout, the water inside the cofferdam is pumped down to the excavation floo
 | `d_required` | 3.5884 | m | ±2 % |
 
 ---
-
 ### T4P-SP-06-f85a930410f6
 
-- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-06`; family: `v04_public.seepage.cofferdam_embedment`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2127,6 +2076,8 @@ Target: FS 2 against boiling of the excavation floor. Work proceeds in the dry i
 Tips of the piles: 3.4 m under the excavated surface. Penetrations and thicknesses count from the bed on the river side and from the floor on the dry side.
 
 Neglect anisotropy unless stated. During the work the water inside the cofferdam is pumped down to the excavation floor. With γ_w = 9.81 kN/m³, i_c = (γ_sat − γ_w)/γ_w and FS = i_c / i_E, evaluate i_E by Harr's method of fragments with two type II fragments. Report the exit gradient i_exit at the present embedment and the embedment d_required below the floor (m) that just gives the required factor of safety.
+
+For each type II fragment, m = sin(πs/2T) and Φ = K(m)/K(√(1 − m²)), where K is the complete elliptic integral of the first kind with modulus m; a fragment's head loss is Φ_i·h/ΣΦ, and the exit gradient of the inside fragment is i_E = h_exit·π/(2·K(m)·T·m).
 
 **Answer**
 
@@ -2136,11 +2087,10 @@ Neglect anisotropy unless stated. During the work the water inside the cofferdam
 | `d_required` | 3.68871 | m | ±2 % |
 
 ---
-
 ### T4P-SP-07-01617c28156a
 
-- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2149,6 +2099,8 @@ The flow net has 14 drops and 4 channels; the heel lies 2 drops and the toe 12 d
 With the datum at the tailwater surface and γ_w = 9.81 kN/m³: a working drain holds the pressure at the drain line to u_t + (u_heel − u_t)/3, u_t being the tailwater pressure at base level (a blocked drain is ignored); the pressure varies linearly between heel, drain line and toe; FS_uplift = W / U.
 
 Neglect anisotropy unless stated. Compute the pressure under the heel u_heel (kPa), the resultant uplift_force per metre (kN/m), and how safe the dam is against uplift, FS_uplift.
+
+Equipotentials are numbered from 0 at the upstream face, so an equipotential's number is the number of drops between it and that face.
 
 **Answer**
 
@@ -2159,11 +2111,10 @@ Neglect anisotropy unless stated. Compute the pressure under the heel u_heel (kP
 | `FS_uplift` | 3.08295 | - | ±2 % |
 
 ---
-
 ### T4P-SP-07-26cb47e6fd11
 
-- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2172,6 +2123,8 @@ The flow net has 12 drops and 4 channels; the heel lies 1 drops and the toe 11 d
 With the datum at the tailwater surface and γ_w = 9.81 kN/m³: a working drain holds the pressure at the drain line to u_t + (u_heel − u_t)/3, u_t being the tailwater pressure at base level (a blocked drain is ignored); the pressure varies linearly between heel, drain line and toe; FS_uplift = W / U.
 
 Neglect anisotropy unless stated. Compute u_heel, uplift_force and FS_uplift (kPa, kN/m, dimensionless) with the drain in its reported state.
+
+Equipotentials are numbered from 0 at the upstream face, so an equipotential's number is the number of drops between it and that face.
 
 **Answer**
 
@@ -2182,11 +2135,10 @@ Neglect anisotropy unless stated. Compute u_heel, uplift_force and FS_uplift (kP
 | `FS_uplift` | 3.73453 | - | ±2 % |
 
 ---
-
 ### T4P-SP-07-70f52f566732
 
-- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2194,6 +2146,8 @@ Headwater 33.5 m over tailwater acts on a concrete dam of base width 30 m and we
 The base is 2.8 m below the downstream ground, whose surface the tailwater just reaches. A drain sits under the base 6 m from the heel. The net shows 5 channels and 12 drops, with the heel on equipotential 1 and the toe on equipotential 10. The drain is functioning as designed.
 
 Neglect anisotropy unless stated. Use the datum at the tailwater surface and γ_w = 9.81 kN/m³; a working drain holds the pressure at the drain line to u_t + (u_heel − u_t)/3, u_t being the tailwater pressure at base level, a blocked drain has no effect, and the pressure varies linearly between heel, drain line and toe. Take FS_uplift = W / U. Report the uplift pressure u_heel at the heel (kPa), the uplift force uplift_force on the base (kN/m) and FS_uplift.
+
+Equipotentials are numbered from 0 at the upstream face, so an equipotential's number is the number of drops between it and that face.
 
 **Answer**
 
@@ -2204,11 +2158,10 @@ Neglect anisotropy unless stated. Use the datum at the tailwater surface and γ_
 | `FS_uplift` | 3.96783 | - | ±2 % |
 
 ---
-
 ### T4P-SP-07-8de17d76fab5
 
-- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2217,6 +2170,8 @@ From the net (N_d = 12, N_f = 6) the heel is reached after 2 drops and the toe a
 With the datum at the tailwater surface and γ_w = 9.81 kN/m³: a working drain holds the pressure at the drain line to u_t + (u_heel − u_t)/3, u_t being the tailwater pressure at base level (a blocked drain is ignored); the pressure varies linearly between heel, drain line and toe; FS_uplift = W / U.
 
 Neglect anisotropy unless stated. Compute the uplift pressure u_heel at the heel (kPa), the uplift force uplift_force on the base (kN/m) and FS_uplift.
+
+Equipotentials are numbered from 0 at the upstream face, so an equipotential's number is the number of drops between it and that face.
 
 **Answer**
 
@@ -2227,11 +2182,10 @@ Neglect anisotropy unless stated. Compute the uplift pressure u_heel at the heel
 | `FS_uplift` | 3.1365 | - | ±2 % |
 
 ---
-
 ### T4P-SP-07-b27cd31d034c
 
-- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2240,6 +2194,8 @@ The drains, 7 m from the heel, cross a net whose 14 drops and 6 channels put the
 FS_uplift = W / U, with the datum at the tailwater surface and γ_w = 9.81 kN/m³. Where it works, a working drain holds the pressure at the drain line to u_t + (u_heel − u_t)/3, u_t being the tailwater pressure at base level; if blocked, ignore it. Between the points the pressure varies linearly between heel, drain line and toe.
 
 Neglect anisotropy unless stated. Compute the pressure under the heel u_heel (kPa), the resultant uplift_force per metre (kN/m), and how safe the dam is against uplift, FS_uplift.
+
+Equipotentials are numbered from 0 at the upstream face, so an equipotential's number is the number of drops between it and that face.
 
 **Answer**
 
@@ -2250,11 +2206,10 @@ Neglect anisotropy unless stated. Compute the pressure under the heel u_heel (kP
 | `FS_uplift` | 2.6926 | - | ±2 % |
 
 ---
-
 ### T4P-SP-07-c5ca9f9e73dd
 
-- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2262,6 +2217,8 @@ Headwater 35.5 m over tailwater acts on a concrete dam of base width 31 m and we
 The base is 2.8 m below the downstream ground, whose surface the tailwater just reaches. Equipotentials: 14 drops in 5 channels, the heel on drop 1 and the toe on drop 12. The drain line lies 7 m inside the heel. Silt has sealed the drain, so it is not working.
 
 Neglect anisotropy unless stated. Take: a working drain holds the pressure at the drain line to u_t + (u_heel − u_t)/3, u_t being the tailwater pressure at base level; a blocked drain counts for nothing; pressure varies linearly between heel, drain line and toe; FS_uplift = W / U; datum at the tailwater surface; γ_w = 9.81 kN/m³. Report the heel pressure u_heel (kPa), total uplift uplift_force (kN/m) and safety FS_uplift against uplift.
+
+Equipotentials are numbered from 0 at the upstream face, so an equipotential's number is the number of drops between it and that face.
 
 **Answer**
 
@@ -2272,11 +2229,10 @@ Neglect anisotropy unless stated. Take: a working drain holds the pressure at th
 | `FS_uplift` | 2.64957 | - | ±2 % |
 
 ---
-
 ### T4P-SP-07-f30da47c1c3d
 
-- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2284,6 +2240,8 @@ A concrete dam 26.5 m wide at the foundation, weighing 13830 kN per metre, dams 
 The underside of the dam is embedded 1.3 m beneath the downstream ground, which is flush with the tailwater. Net: 14 head drops over 6 channels; heel at drop 2, toe at drop 13. The base drain is 8 m from the heel. The drain runs freely.
 
 Neglect anisotropy unless stated. Assume that a working drain holds the pressure at the drain line to u_t + (u_heel − u_t)/3, u_t being the tailwater pressure at base level, that a blocked drain changes nothing, and that the pressure varies linearly between heel, drain line and toe; FS_uplift = W / U; γ_w = 9.81 kN/m³; datum at the tailwater surface. Report the heel uplift u_heel in kPa, then uplift_force in kN/m and FS_uplift.
+
+Equipotentials are numbered from 0 at the upstream face, so an equipotential's number is the number of drops between it and that face.
 
 **Answer**
 
@@ -2294,11 +2252,10 @@ Neglect anisotropy unless stated. Assume that a working drain holds the pressure
 | `FS_uplift` | 5.06071 | - | ±2 % |
 
 ---
-
 ### T4P-SP-07-f66f3af6c9bc
 
-- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2306,6 +2263,8 @@ The dam is concrete, 30.5 m across at the base, 17080 kN/m in weight, retaining 
 Beneath lies sandy gravel, porosity 0.41, conductivity 0.01 m/s. Downstream the water surface meets the ground; the base is set 2.8 m deeper.
 
 Evaluate the heel pressure u_heel (kPa), total uplift uplift_force (kN/m) and safety FS_uplift against uplift, given that: Assume that a working drain holds the pressure at the drain line to u_t + (u_heel − u_t)/3, u_t being the tailwater pressure at base level, that a blocked drain changes nothing, and that the pressure varies linearly between heel, drain line and toe; FS_uplift = W / U; γ_w = 9.81 kN/m³; datum at the tailwater surface. Neglect anisotropy unless stated.
+
+Equipotentials are numbered from 0 at the upstream face, so an equipotential's number is the number of drops between it and that face.
 
 **Answer**
 
@@ -2316,11 +2275,10 @@ Evaluate the heel pressure u_heel (kPa), total uplift uplift_force (kN/m) and sa
 | `FS_uplift` | 4.40102 | - | ±2 % |
 
 ---
-
 ### T4P-SP-07-ffc981cde061
 
-- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-07`; family: `v04_public.seepage.dam_drain_uplift`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2328,6 +2286,8 @@ Headwater 36 m over tailwater acts on a concrete dam of base width 30.5 m and we
 Downstream the water surface meets the ground; the base is set 1 m deeper. Net: 16 head drops over 5 channels; heel at drop 2, toe at drop 14. The base drain is 6.5 m from the heel. The drain has failed: it is blocked.
 
 Neglect anisotropy unless stated. Use the datum at the tailwater surface and γ_w = 9.81 kN/m³; a working drain holds the pressure at the drain line to u_t + (u_heel − u_t)/3, u_t being the tailwater pressure at base level, a blocked drain has no effect, and the pressure varies linearly between heel, drain line and toe. Take FS_uplift = W / U. Report u_heel in kPa, the resultant uplift_force per metre (kN/m), and the factor of safety FS_uplift.
+
+Equipotentials are numbered from 0 at the upstream face, so an equipotential's number is the number of drops between it and that face.
 
 **Answer**
 
@@ -2338,11 +2298,10 @@ Neglect anisotropy unless stated. Use the datum at the tailwater surface and γ_
 | `FS_uplift` | 2.99918 | - | ±2 % |
 
 ---
-
 ### T4P-SP-08-1f1a1f949502
 
-- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2360,11 +2319,10 @@ Neglect anisotropy unless stated. Compute the specimen's permeability k_test in 
 | `q` | 0.0170016 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-08-38f7fc461bf1
 
-- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2381,11 +2339,10 @@ Neglect anisotropy unless stated. The field seepage is horizontal Darcy flow thr
 | `q` | 0.0616778 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-08-5052045fea0c
 
-- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2401,11 +2358,10 @@ The standpipe (0.5 cm diameter) reads 133 cm at the start and 67 cm after 53.5 s
 | `q` | 1.81478 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-08-682375bd767f
 
-- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2422,11 +2378,10 @@ Evaluate the specimen's permeability k_test in m/s and the field flow q in m³/d
 | `q` | 0.45762 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-08-939a176e70b1
 
-- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2442,11 +2397,10 @@ The supply reservoir maintains 66 cm of head; 989 mL is caught in the measuring 
 | `q` | 2.14342 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-08-a472cfa6d77b
 
-- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2462,11 +2416,10 @@ Under a head held steady at 62 cm the outflow collected over 899 s totals 1350 m
 | `q` | 0.211234 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-08-bec565a0f030
 
-- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2483,11 +2436,10 @@ Neglect anisotropy unless stated. For q, take horizontal Darcy flow through the 
 | `q` | 0.162135 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-08-da2683b439b6
 
-- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`
+- Source: dual_implementation
 
 **Problem**
 
@@ -2505,11 +2457,10 @@ Neglect anisotropy unless stated. Compute k_test (m/s) from the test, and q, the
 | `q` | 0.0978964 | m3/day/m | ±2 % |
 
 ---
-
 ### T4P-SP-08-e1ecfec1ee00
 
-- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`; dataset version 0.4.0
-- Source: tier `template_v04`; anchor `dual_implementation`
+- Template: `T4P-SP-08`; family: `v04_public.seepage.lab_test_field_flow`
+- Source: dual_implementation
 
 **Problem**
 
